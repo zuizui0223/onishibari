@@ -1,0 +1,164 @@
+{
+  "source": {
+    "repo": "echandle2228/Silene_SexRatio_Mechanisms",
+    "commit": "a531a970286a31af254fe9c706d9c964e49af06e",
+    "files": [
+      {
+        "path": "Raw_Data/Data/Pollen_Deposition.csv",
+        "blob_sha": "481c85b6187096fb988c991abb3f94f0049b9cfa"
+      },
+      {
+        "path": "Raw_Data/Data/Pollen_Deposition_Data_all.csv",
+        "blob_sha": "ba1fe45f0a6bfb1159ae364f474f5a332d1750e7"
+      },
+      {
+        "path": "Raw_Data/Data/Pollination_Experiment.csv",
+        "blob_sha": "a3548b7c2d57d602fc591a6c7e09e5f4eed51898"
+      },
+      {
+        "path": "Raw_Data/Data/Pollination_Experiment_Seeds.csv",
+        "blob_sha": "6d4fb0413743d3fdf08662301ba2a67d958932d0"
+      }
+    ]
+  },
+  "source_rows": {
+    "meta": 175,
+    "dep": 525,
+    "experiment_meta": 118,
+    "experiment_seeds": 405
+  },
+  "drop": {
+    "nonunique_tube": 15,
+    "missing_join_or_counts": 12,
+    "invalid_or_damaged": 45
+  },
+  "counts": {
+    "rows": 453,
+    "plants": 115,
+    "plots": 102,
+    "rows_by_sex": [
+      224,
+      229
+    ],
+    "plants_by_sex": [
+      61,
+      54
+    ],
+    "plants_by_site": [
+      59,
+      56
+    ],
+    "pollen_present": 230
+  },
+  "cv": {
+    "splits": 10,
+    "folds": 5,
+    "metrics": {
+      "baseline": 0.6493696963159121,
+      "ratio": 0.6601267422937805,
+      "ratio_density": 0.6675978620326654,
+      "counts": 0.6559014361249453
+    },
+    "comparisons": {
+      "ratio": {
+        "gain": -0.010757045977867587,
+        "relative": -0.016565364905224016,
+        "plot_bootstrap_conditional_95": [
+          -0.02463411332365366,
+          0.0017495640734599982
+        ],
+        "positive_plants": 50
+      },
+      "ratio_density": {
+        "gain": -0.018228165716752738,
+        "relative": -0.028070551829207795,
+        "plot_bootstrap_conditional_95": [
+          -0.03281187369775206,
+          -0.005395489221374356
+        ],
+        "positive_plants": 44
+      },
+      "counts": {
+        "gain": -0.0065317398090327505,
+        "relative": -0.010058584264232623,
+        "plot_bootstrap_conditional_95": [
+          -0.016490283146810447,
+          0.0028454540294823526
+        ],
+        "positive_plants": 54
+      }
+    },
+    "scope": "grouped by plot across repeated weeks and flowers; loss plant equal; conditional bootstrap of OOF losses, not full refitting"
+  },
+  "experimental": {
+    "pairs": 111,
+    "drop": {
+      "unmatched": 2,
+      "nonunique_treatment": 3,
+      "incomplete_fruit": 0
+    },
+    "results": {
+      "H": {
+        "fruit": {
+          "n": 57,
+          "open": 0.017543859649122806,
+          "cross": 0.45614035087719296,
+          "difference": 0.43859649122807015,
+          "paired_plant_bootstrap_95": [
+            0.3157894736842105,
+            0.5789473684210527
+          ]
+        },
+        "germinable_seed": {
+          "n": 57,
+          "open": 0.017543859649122806,
+          "cross": 1.789587005791992,
+          "difference": 1.7720431461428692,
+          "paired_plant_bootstrap_95": [
+            0.3955701754385965,
+            3.529387643750522
+          ]
+        },
+        "local_H_gradient_of_cross_minus_open": {
+          "coefficient": -0.13094869608118348,
+          "stratified_plant_bootstrap_95": [
+            -0.3321456696996033,
+            0.07976112132751709
+          ],
+          "bootstrap_success": 9999
+        }
+      },
+      "F": {
+        "fruit": {
+          "n": 54,
+          "open": 0.14814814814814814,
+          "cross": 0.7777777777777778,
+          "difference": 0.6296296296296297,
+          "paired_plant_bootstrap_95": [
+            0.48148148148148145,
+            0.7592592592592593
+          ]
+        },
+        "germinable_seed": {
+          "n": 54,
+          "open": 0.16666666666666666,
+          "cross": 3.1278152352558957,
+          "difference": 2.961148568589229,
+          "paired_plant_bootstrap_95": [
+            1.607305131929315,
+            4.482463924881192
+          ]
+        },
+        "local_H_gradient_of_cross_minus_open": {
+          "coefficient": 0.08665011910199921,
+          "stratified_plant_bootstrap_95": [
+            -0.10555134633389654,
+            0.2860784901658716
+          ],
+          "bootstrap_success": 9999
+        }
+      }
+    },
+    "scope": "plant complete-case, cross vs open, only two sites; no inference about adult recruitment"
+  }
+}
