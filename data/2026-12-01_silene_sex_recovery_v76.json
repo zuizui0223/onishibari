@@ -1,0 +1,1403 @@
+{
+  "source": {
+    "repo": "echandle2228/Silene_SexRatio_Mechanisms",
+    "ref": "a531a970286a31af254fe9c706d9c964e49af06e",
+    "files": [
+      {
+        "path": "Raw_Data/Data/Pollination_Experiment.csv",
+        "sha": "a3548b7c2d57d602fc591a6c7e09e5f4eed51898"
+      },
+      {
+        "path": "Raw_Data/Data/Pollination_Experiment_Seeds.csv",
+        "sha": "6d4fb0413743d3fdf08662301ba2a67d958932d0"
+      },
+      {
+        "path": "Raw_Data/Data/Pollen_Deposition.csv",
+        "sha": "481c85b6187096fb988c991abb3f94f0049b9cfa"
+      }
+    ]
+  },
+  "source_rows": [
+    118,
+    405,
+    175
+  ],
+  "mapped_plants": 114,
+  "excluded": {
+    "metadata": 2,
+    "ambiguous_treatments": 1
+  },
+  "treatlabels": {
+    "O": 112,
+    "G": 114,
+    "R": 59,
+    "B": 113
+  },
+  "comparisons": {
+    "primary_neighbors": {
+      "fruit": {
+        "point": {
+          "F_open": 0.14835164835164835,
+          "F_cross": 0.7788461538461539,
+          "H_open": 0.018518518518518517,
+          "H_cross": 0.45185185185185184,
+          "F_gain": 0.6304945054945055,
+          "H_gain": 0.43333333333333335,
+          "open_gap": 0.12983312983312983,
+          "cross_gap": 0.326994301994302,
+          "difference_in_gains": 0.19716117216117213,
+          "H_cross_fraction_of_F": 0.5801554641060813,
+          "open_H_fraction_of_F": 0.12482853223593963,
+          "open_F_over_H": 8.010989010989011,
+          "cross_F_over_H": 1.723675914249685,
+          "log_relative_advantage_change": -1.5363550556956236,
+          "open_to_cross_F": 0.19047619047619047,
+          "open_to_cross_H": 0.040983606557377046
+        },
+        "interval": {
+          "F_open": {
+            "valid": 19999,
+            "conditional_95": [
+              0.05631868131868132,
+              0.2445054945054945
+            ]
+          },
+          "F_cross": {
+            "valid": 19999,
+            "conditional_95": [
+              0.6662087912087913,
+              0.8873626373626373
+            ]
+          },
+          "H_open": {
+            "valid": 19999,
+            "conditional_95": [
+              0,
+              0.05555555555555555
+            ]
+          },
+          "H_cross": {
+            "valid": 19999,
+            "conditional_95": [
+              0.3277777777777778,
+              0.5777777777777777
+            ]
+          },
+          "F_gain": {
+            "valid": 19999,
+            "conditional_95": [
+              0.4835164835164836,
+              0.7623626373626373
+            ]
+          },
+          "H_gain": {
+            "valid": 19999,
+            "conditional_95": [
+              0.3111111111111111,
+              0.5592592592592592
+            ]
+          },
+          "open_gap": {
+            "valid": 19999,
+            "conditional_95": [
+              0.03576516076516076,
+              0.2403846153846154
+            ]
+          },
+          "cross_gap": {
+            "valid": 19999,
+            "conditional_95": [
+              0.15447446072446078,
+              0.4900615588115588
+            ]
+          },
+          "difference_in_gains": {
+            "valid": 19999,
+            "conditional_95": [
+              0.007567155067155043,
+              0.3785663410663411
+            ]
+          },
+          "H_cross_fraction_of_F": {
+            "valid": 19999,
+            "conditional_95": [
+              0.40904043494405185,
+              0.7806584494321139
+            ]
+          },
+          "open_H_fraction_of_F": {
+            "valid": 19997,
+            "conditional_95": [
+              0,
+              0.5736800630417652
+            ]
+          },
+          "open_F_over_H": {
+            "valid": 12702,
+            "conditional_95": [
+              1.5206043956043958,
+              12.906593406593407
+            ]
+          },
+          "cross_F_over_H": {
+            "valid": 19999,
+            "conditional_95": [
+              1.2809699322706438,
+              2.4447460823200466
+            ]
+          },
+          "log_relative_advantage_change": {
+            "valid": 12700,
+            "conditional_95": [
+              -2.0534210484630075,
+              0.09164534124274801
+            ]
+          },
+          "open_to_cross_F": {
+            "valid": 19999,
+            "conditional_95": [
+              0.07427216934204513,
+              0.3252827736065033
+            ]
+          },
+          "open_to_cross_H": {
+            "valid": 19999,
+            "conditional_95": [
+              0,
+              0.1327433628318584
+            ]
+          }
+        },
+        "strata": [
+          {
+            "group": "E|H",
+            "n": 27
+          },
+          {
+            "group": "E|F",
+            "n": 26
+          },
+          {
+            "group": "W|H",
+            "n": 30
+          },
+          {
+            "group": "W|F",
+            "n": 28
+          }
+        ],
+        "site_results": {
+          "E": {
+            "F": {
+              "n": 26,
+              "O": 0.15384615384615385,
+              "G": 0.8076923076923077
+            },
+            "H": {
+              "n": 27,
+              "O": 0.037037037037037035,
+              "G": 0.37037037037037035
+            }
+          },
+          "W": {
+            "F": {
+              "n": 28,
+              "O": 0.14285714285714285,
+              "G": 0.75
+            },
+            "H": {
+              "n": 30,
+              "O": 0,
+              "G": 0.5333333333333333
+            }
+          }
+        }
+      },
+      "seeds": {
+        "point": {
+          "F_open": 0.6373626373626373,
+          "F_cross": 8.623626373626374,
+          "H_open": 0.05555555555555555,
+          "H_cross": 4.207407407407407,
+          "F_gain": 7.986263736263737,
+          "H_gain": 4.151851851851852,
+          "open_gap": 0.5818070818070817,
+          "cross_gap": 4.416218966218967,
+          "difference_in_gains": 3.8344118844118853,
+          "H_cross_fraction_of_F": 0.48789305393319404,
+          "open_H_fraction_of_F": 0.0871647509578544,
+          "open_F_over_H": 11.472527472527473,
+          "cross_F_over_H": 2.0496295078161277,
+          "log_relative_advantage_change": -1.7222962130032426,
+          "open_to_cross_F": 0.07390888818094934,
+          "open_to_cross_H": 0.013204225352112676
+        },
+        "interval": {
+          "F_open": {
+            "valid": 19999,
+            "conditional_95": [
+              0.16620879120879123,
+              1.260989010989011
+            ]
+          },
+          "F_cross": {
+            "valid": 19999,
+            "conditional_95": [
+              6.6812499999999995,
+              10.586538461538462
+            ]
+          },
+          "H_open": {
+            "valid": 19999,
+            "conditional_95": [
+              0,
+              0.16666666666666666
+            ]
+          },
+          "H_cross": {
+            "valid": 19999,
+            "conditional_95": [
+              2.598148148148148,
+              6.0168518518518495
+            ]
+          },
+          "F_gain": {
+            "valid": 19999,
+            "conditional_95": [
+              6.06456043956044,
+              9.902472527472527
+            ]
+          },
+          "H_gain": {
+            "valid": 19999,
+            "conditional_95": [
+              2.551851851851852,
+              5.961111111111111
+            ]
+          },
+          "open_gap": {
+            "valid": 19999,
+            "conditional_95": [
+              0.09416971916971917,
+              1.2193452380952376
+            ]
+          },
+          "cross_gap": {
+            "valid": 19999,
+            "conditional_95": [
+              1.7530662393162395,
+              6.972046194546195
+            ]
+          },
+          "difference_in_gains": {
+            "valid": 19999,
+            "conditional_95": [
+              1.1988726088726083,
+              6.356517602767603
+            ]
+          },
+          "H_cross_fraction_of_F": {
+            "valid": 19999,
+            "conditional_95": [
+              0.29020940696289754,
+              0.7630395632664133
+            ]
+          },
+          "open_H_fraction_of_F": {
+            "valid": 19997,
+            "conditional_95": [
+              0,
+              0.5321637426900585
+            ]
+          },
+          "open_F_over_H": {
+            "valid": 12702,
+            "conditional_95": [
+              1.5702609890109895,
+              21.041208791208792
+            ]
+          },
+          "cross_F_over_H": {
+            "valid": 19999,
+            "conditional_95": [
+              1.3105480348266052,
+              3.44578779578949
+            ]
+          },
+          "log_relative_advantage_change": {
+            "valid": 12700,
+            "conditional_95": [
+              -2.404691449459331,
+              0.3030207426693436
+            ]
+          },
+          "open_to_cross_F": {
+            "valid": 19999,
+            "conditional_95": [
+              0.01952188253572783,
+              0.14704837761714964
+            ]
+          },
+          "open_to_cross_H": {
+            "valid": 19999,
+            "conditional_95": [
+              0,
+              0.04779607010090281
+            ]
+          }
+        },
+        "strata": [
+          {
+            "group": "E|H",
+            "n": 27
+          },
+          {
+            "group": "E|F",
+            "n": 26
+          },
+          {
+            "group": "W|H",
+            "n": 30
+          },
+          {
+            "group": "W|F",
+            "n": 28
+          }
+        ],
+        "site_results": {
+          "E": {
+            "F": {
+              "n": 26,
+              "O": 0.34615384615384615,
+              "G": 10.961538461538462
+            },
+            "H": {
+              "n": 27,
+              "O": 0.1111111111111111,
+              "G": 1.4814814814814814
+            }
+          },
+          "W": {
+            "F": {
+              "n": 28,
+              "O": 0.9285714285714286,
+              "G": 6.285714285714286
+            },
+            "H": {
+              "n": 30,
+              "O": 0,
+              "G": 6.933333333333334
+            }
+          }
+        }
+      },
+      "germinable": {
+        "point": {
+          "F_open": 0.16071428571428573,
+          "F_cross": 3.22125379436525,
+          "H_open": 0.018518518518518517,
+          "H_cross": 1.7101076555023924,
+          "F_gain": 3.0605395086509644,
+          "H_gain": 1.6915891369838738,
+          "open_gap": 0.1421957671957672,
+          "cross_gap": 1.5111461388628575,
+          "difference_in_gains": 1.3689503716670905,
+          "H_cross_fraction_of_F": 0.5308826204547382,
+          "open_H_fraction_of_F": 0.11522633744855966,
+          "open_F_over_H": 8.678571428571429,
+          "cross_F_over_H": 1.883655560514356,
+          "log_relative_advantage_change": -1.527642597231608,
+          "open_to_cross_F": 0.04989184211297284,
+          "open_to_cross_H": 0.010828861246795706
+        },
+        "interval": {
+          "F_open": {
+            "valid": 19999,
+            "conditional_95": [
+              0,
+              0.4642857142857143
+            ]
+          },
+          "F_cross": {
+            "valid": 19999,
+            "conditional_95": [
+              1.9438696099222417,
+              4.590711562087723
+            ]
+          },
+          "H_open": {
+            "valid": 19999,
+            "conditional_95": [
+              0,
+              0.05555555555555555
+            ]
+          },
+          "H_cross": {
+            "valid": 19999,
+            "conditional_95": [
+              0.4499768518518518,
+              3.2913366117313476
+            ]
+          },
+          "F_gain": {
+            "valid": 19999,
+            "conditional_95": [
+              1.8244682539682542,
+              4.390523043090378
+            ]
+          },
+          "H_gain": {
+            "valid": 19999,
+            "conditional_95": [
+              0.4310185185185186,
+              3.271328194222931
+            ]
+          },
+          "open_gap": {
+            "valid": 19999,
+            "conditional_95": [
+              -0.037037037037037035,
+              0.44642857142857145
+            ]
+          },
+          "cross_gap": {
+            "valid": 19999,
+            "conditional_95": [
+              -0.5440825873329742,
+              3.402149666194944
+            ]
+          },
+          "difference_in_gains": {
+            "valid": 19999,
+            "conditional_95": [
+              -0.6601631670273309,
+              3.2165294261408803
+            ]
+          },
+          "H_cross_fraction_of_F": {
+            "valid": 19999,
+            "conditional_95": [
+              0.1361640352122329,
+              1.226179922410325
+            ]
+          },
+          "open_H_fraction_of_F": {
+            "valid": 17482,
+            "conditional_95": [
+              0,
+              2.074074074074074
+            ]
+          },
+          "open_F_over_H": {
+            "valid": 12702,
+            "conditional_95": [
+              0,
+              24.10714285714286
+            ]
+          },
+          "cross_F_over_H": {
+            "valid": 19999,
+            "conditional_95": [
+              0.8155410003006914,
+              7.344084962391591
+            ]
+          },
+          "log_relative_advantage_change": {
+            "valid": 11065,
+            "conditional_95": [
+              -2.6863192349919798,
+              1.8217351815446734
+            ]
+          },
+          "open_to_cross_F": {
+            "valid": 19999,
+            "conditional_95": [
+              0,
+              0.15068943229677284
+            ]
+          },
+          "open_to_cross_H": {
+            "valid": 19999,
+            "conditional_95": [
+              0,
+              0.06134969325153375
+            ]
+          }
+        },
+        "strata": [
+          {
+            "group": "E|H",
+            "n": 27
+          },
+          {
+            "group": "E|F",
+            "n": 26
+          },
+          {
+            "group": "W|H",
+            "n": 30
+          },
+          {
+            "group": "W|F",
+            "n": 28
+          }
+        ],
+        "site_results": {
+          "E": {
+            "F": {
+              "n": 26,
+              "O": 0,
+              "G": 5.744094890317801
+            },
+            "H": {
+              "n": 27,
+              "O": 0.037037037037037035,
+              "G": 0.2
+            }
+          },
+          "W": {
+            "F": {
+              "n": 28,
+              "O": 0.32142857142857145,
+              "G": 0.6984126984126985
+            },
+            "H": {
+              "n": 30,
+              "O": 0,
+              "G": 3.2202153110047846
+            }
+          }
+        }
+      }
+    },
+    "all_mapped": {
+      "fruit": {
+        "point": {
+          "F_open": 0.14835164835164835,
+          "F_cross": 0.7788461538461539,
+          "H_open": 0.018518518518518517,
+          "H_cross": 0.45185185185185184,
+          "F_gain": 0.6304945054945055,
+          "H_gain": 0.43333333333333335,
+          "open_gap": 0.12983312983312983,
+          "cross_gap": 0.326994301994302,
+          "difference_in_gains": 0.19716117216117213,
+          "H_cross_fraction_of_F": 0.5801554641060813,
+          "open_H_fraction_of_F": 0.12482853223593963,
+          "open_F_over_H": 8.010989010989011,
+          "cross_F_over_H": 1.723675914249685,
+          "log_relative_advantage_change": -1.5363550556956236,
+          "open_to_cross_F": 0.19047619047619047,
+          "open_to_cross_H": 0.040983606557377046
+        },
+        "interval": {
+          "F_open": {
+            "valid": 19999,
+            "conditional_95": [
+              0.05631868131868132,
+              0.2445054945054945
+            ]
+          },
+          "F_cross": {
+            "valid": 19999,
+            "conditional_95": [
+              0.6662087912087913,
+              0.8873626373626373
+            ]
+          },
+          "H_open": {
+            "valid": 19999,
+            "conditional_95": [
+              0,
+              0.05555555555555555
+            ]
+          },
+          "H_cross": {
+            "valid": 19999,
+            "conditional_95": [
+              0.3277777777777778,
+              0.5777777777777777
+            ]
+          },
+          "F_gain": {
+            "valid": 19999,
+            "conditional_95": [
+              0.4835164835164836,
+              0.7623626373626373
+            ]
+          },
+          "H_gain": {
+            "valid": 19999,
+            "conditional_95": [
+              0.3111111111111111,
+              0.5592592592592592
+            ]
+          },
+          "open_gap": {
+            "valid": 19999,
+            "conditional_95": [
+              0.03576516076516076,
+              0.2403846153846154
+            ]
+          },
+          "cross_gap": {
+            "valid": 19999,
+            "conditional_95": [
+              0.15447446072446078,
+              0.4900615588115588
+            ]
+          },
+          "difference_in_gains": {
+            "valid": 19999,
+            "conditional_95": [
+              0.007567155067155043,
+              0.3785663410663411
+            ]
+          },
+          "H_cross_fraction_of_F": {
+            "valid": 19999,
+            "conditional_95": [
+              0.40904043494405185,
+              0.7806584494321139
+            ]
+          },
+          "open_H_fraction_of_F": {
+            "valid": 19997,
+            "conditional_95": [
+              0,
+              0.5736800630417652
+            ]
+          },
+          "open_F_over_H": {
+            "valid": 12702,
+            "conditional_95": [
+              1.5206043956043958,
+              12.906593406593407
+            ]
+          },
+          "cross_F_over_H": {
+            "valid": 19999,
+            "conditional_95": [
+              1.2809699322706438,
+              2.4447460823200466
+            ]
+          },
+          "log_relative_advantage_change": {
+            "valid": 12700,
+            "conditional_95": [
+              -2.0534210484630075,
+              0.09164534124274801
+            ]
+          },
+          "open_to_cross_F": {
+            "valid": 19999,
+            "conditional_95": [
+              0.07427216934204513,
+              0.3252827736065033
+            ]
+          },
+          "open_to_cross_H": {
+            "valid": 19999,
+            "conditional_95": [
+              0,
+              0.1327433628318584
+            ]
+          }
+        },
+        "strata": [
+          {
+            "group": "E|H",
+            "n": 27
+          },
+          {
+            "group": "E|F",
+            "n": 26
+          },
+          {
+            "group": "W|H",
+            "n": 30
+          },
+          {
+            "group": "W|F",
+            "n": 28
+          }
+        ],
+        "site_results": {
+          "E": {
+            "F": {
+              "n": 26,
+              "O": 0.15384615384615385,
+              "G": 0.8076923076923077
+            },
+            "H": {
+              "n": 27,
+              "O": 0.037037037037037035,
+              "G": 0.37037037037037035
+            }
+          },
+          "W": {
+            "F": {
+              "n": 28,
+              "O": 0.14285714285714285,
+              "G": 0.75
+            },
+            "H": {
+              "n": 30,
+              "O": 0,
+              "G": 0.5333333333333333
+            }
+          }
+        }
+      },
+      "seeds": {
+        "point": {
+          "F_open": 0.6373626373626373,
+          "F_cross": 8.623626373626374,
+          "H_open": 0.05555555555555555,
+          "H_cross": 4.207407407407407,
+          "F_gain": 7.986263736263737,
+          "H_gain": 4.151851851851852,
+          "open_gap": 0.5818070818070817,
+          "cross_gap": 4.416218966218967,
+          "difference_in_gains": 3.8344118844118853,
+          "H_cross_fraction_of_F": 0.48789305393319404,
+          "open_H_fraction_of_F": 0.0871647509578544,
+          "open_F_over_H": 11.472527472527473,
+          "cross_F_over_H": 2.0496295078161277,
+          "log_relative_advantage_change": -1.7222962130032426,
+          "open_to_cross_F": 0.07390888818094934,
+          "open_to_cross_H": 0.013204225352112676
+        },
+        "interval": {
+          "F_open": {
+            "valid": 19999,
+            "conditional_95": [
+              0.16620879120879123,
+              1.260989010989011
+            ]
+          },
+          "F_cross": {
+            "valid": 19999,
+            "conditional_95": [
+              6.6812499999999995,
+              10.586538461538462
+            ]
+          },
+          "H_open": {
+            "valid": 19999,
+            "conditional_95": [
+              0,
+              0.16666666666666666
+            ]
+          },
+          "H_cross": {
+            "valid": 19999,
+            "conditional_95": [
+              2.598148148148148,
+              6.0168518518518495
+            ]
+          },
+          "F_gain": {
+            "valid": 19999,
+            "conditional_95": [
+              6.06456043956044,
+              9.902472527472527
+            ]
+          },
+          "H_gain": {
+            "valid": 19999,
+            "conditional_95": [
+              2.551851851851852,
+              5.961111111111111
+            ]
+          },
+          "open_gap": {
+            "valid": 19999,
+            "conditional_95": [
+              0.09416971916971917,
+              1.2193452380952376
+            ]
+          },
+          "cross_gap": {
+            "valid": 19999,
+            "conditional_95": [
+              1.7530662393162395,
+              6.972046194546195
+            ]
+          },
+          "difference_in_gains": {
+            "valid": 19999,
+            "conditional_95": [
+              1.1988726088726083,
+              6.356517602767603
+            ]
+          },
+          "H_cross_fraction_of_F": {
+            "valid": 19999,
+            "conditional_95": [
+              0.29020940696289754,
+              0.7630395632664133
+            ]
+          },
+          "open_H_fraction_of_F": {
+            "valid": 19997,
+            "conditional_95": [
+              0,
+              0.5321637426900585
+            ]
+          },
+          "open_F_over_H": {
+            "valid": 12702,
+            "conditional_95": [
+              1.5702609890109895,
+              21.041208791208792
+            ]
+          },
+          "cross_F_over_H": {
+            "valid": 19999,
+            "conditional_95": [
+              1.3105480348266052,
+              3.44578779578949
+            ]
+          },
+          "log_relative_advantage_change": {
+            "valid": 12700,
+            "conditional_95": [
+              -2.404691449459331,
+              0.3030207426693436
+            ]
+          },
+          "open_to_cross_F": {
+            "valid": 19999,
+            "conditional_95": [
+              0.01952188253572783,
+              0.14704837761714964
+            ]
+          },
+          "open_to_cross_H": {
+            "valid": 19999,
+            "conditional_95": [
+              0,
+              0.04779607010090281
+            ]
+          }
+        },
+        "strata": [
+          {
+            "group": "E|H",
+            "n": 27
+          },
+          {
+            "group": "E|F",
+            "n": 26
+          },
+          {
+            "group": "W|H",
+            "n": 30
+          },
+          {
+            "group": "W|F",
+            "n": 28
+          }
+        ],
+        "site_results": {
+          "E": {
+            "F": {
+              "n": 26,
+              "O": 0.34615384615384615,
+              "G": 10.961538461538462
+            },
+            "H": {
+              "n": 27,
+              "O": 0.1111111111111111,
+              "G": 1.4814814814814814
+            }
+          },
+          "W": {
+            "F": {
+              "n": 28,
+              "O": 0.9285714285714286,
+              "G": 6.285714285714286
+            },
+            "H": {
+              "n": 30,
+              "O": 0,
+              "G": 6.933333333333334
+            }
+          }
+        }
+      },
+      "germinable": {
+        "point": {
+          "F_open": 0.16071428571428573,
+          "F_cross": 3.22125379436525,
+          "H_open": 0.018518518518518517,
+          "H_cross": 1.7101076555023924,
+          "F_gain": 3.0605395086509644,
+          "H_gain": 1.6915891369838738,
+          "open_gap": 0.1421957671957672,
+          "cross_gap": 1.5111461388628575,
+          "difference_in_gains": 1.3689503716670905,
+          "H_cross_fraction_of_F": 0.5308826204547382,
+          "open_H_fraction_of_F": 0.11522633744855966,
+          "open_F_over_H": 8.678571428571429,
+          "cross_F_over_H": 1.883655560514356,
+          "log_relative_advantage_change": -1.527642597231608,
+          "open_to_cross_F": 0.04989184211297284,
+          "open_to_cross_H": 0.010828861246795706
+        },
+        "interval": {
+          "F_open": {
+            "valid": 19999,
+            "conditional_95": [
+              0,
+              0.4642857142857143
+            ]
+          },
+          "F_cross": {
+            "valid": 19999,
+            "conditional_95": [
+              1.9438696099222417,
+              4.590711562087723
+            ]
+          },
+          "H_open": {
+            "valid": 19999,
+            "conditional_95": [
+              0,
+              0.05555555555555555
+            ]
+          },
+          "H_cross": {
+            "valid": 19999,
+            "conditional_95": [
+              0.4499768518518518,
+              3.2913366117313476
+            ]
+          },
+          "F_gain": {
+            "valid": 19999,
+            "conditional_95": [
+              1.8244682539682542,
+              4.390523043090378
+            ]
+          },
+          "H_gain": {
+            "valid": 19999,
+            "conditional_95": [
+              0.4310185185185186,
+              3.271328194222931
+            ]
+          },
+          "open_gap": {
+            "valid": 19999,
+            "conditional_95": [
+              -0.037037037037037035,
+              0.44642857142857145
+            ]
+          },
+          "cross_gap": {
+            "valid": 19999,
+            "conditional_95": [
+              -0.5440825873329742,
+              3.402149666194944
+            ]
+          },
+          "difference_in_gains": {
+            "valid": 19999,
+            "conditional_95": [
+              -0.6601631670273309,
+              3.2165294261408803
+            ]
+          },
+          "H_cross_fraction_of_F": {
+            "valid": 19999,
+            "conditional_95": [
+              0.1361640352122329,
+              1.226179922410325
+            ]
+          },
+          "open_H_fraction_of_F": {
+            "valid": 17482,
+            "conditional_95": [
+              0,
+              2.074074074074074
+            ]
+          },
+          "open_F_over_H": {
+            "valid": 12702,
+            "conditional_95": [
+              0,
+              24.10714285714286
+            ]
+          },
+          "cross_F_over_H": {
+            "valid": 19999,
+            "conditional_95": [
+              0.8155410003006914,
+              7.344084962391591
+            ]
+          },
+          "log_relative_advantage_change": {
+            "valid": 11065,
+            "conditional_95": [
+              -2.6863192349919798,
+              1.8217351815446734
+            ]
+          },
+          "open_to_cross_F": {
+            "valid": 19999,
+            "conditional_95": [
+              0,
+              0.15068943229677284
+            ]
+          },
+          "open_to_cross_H": {
+            "valid": 19999,
+            "conditional_95": [
+              0,
+              0.06134969325153375
+            ]
+          }
+        },
+        "strata": [
+          {
+            "group": "E|H",
+            "n": 27
+          },
+          {
+            "group": "E|F",
+            "n": 26
+          },
+          {
+            "group": "W|H",
+            "n": 30
+          },
+          {
+            "group": "W|F",
+            "n": 28
+          }
+        ],
+        "site_results": {
+          "E": {
+            "F": {
+              "n": 26,
+              "O": 0,
+              "G": 5.744094890317801
+            },
+            "H": {
+              "n": 27,
+              "O": 0.037037037037037035,
+              "G": 0.2
+            }
+          },
+          "W": {
+            "F": {
+              "n": 28,
+              "O": 0.32142857142857145,
+              "G": 0.6984126984126985
+            },
+            "H": {
+              "n": 30,
+              "O": 0,
+              "G": 3.2202153110047846
+            }
+          }
+        }
+      }
+    }
+  },
+  "selfing": {
+    "primary_neighbors": {
+      "fruit": {
+        "point": {
+          "cross": 0.45185185185185184,
+          "self": 0.2759259259259259,
+          "no_pollen": 0.12037037037037036,
+          "cross_minus_self": 0.17592592592592593,
+          "self_minus_no_pollen": 0.15555555555555556,
+          "self_over_cross": 0.610655737704918
+        },
+        "interval": {
+          "cross": {
+            "valid": 19999,
+            "conditional_95": [
+              0.32592592592592595,
+              0.575925925925926
+            ]
+          },
+          "self": {
+            "valid": 19999,
+            "conditional_95": [
+              0.17037037037037037,
+              0.39444444444444443
+            ]
+          },
+          "no_pollen": {
+            "valid": 19999,
+            "conditional_95": [
+              0.05,
+              0.2074074074074074
+            ]
+          },
+          "cross_minus_self": {
+            "valid": 19999,
+            "conditional_95": [
+              0.007407407407407418,
+              0.337037037037037
+            ]
+          },
+          "self_minus_no_pollen": {
+            "valid": 19999,
+            "conditional_95": [
+              0.016666666666666663,
+              0.29444444444444445
+            ]
+          },
+          "self_over_cross": {
+            "valid": 19999,
+            "conditional_95": [
+              0.3536121673003802,
+              0.9787412089379504
+            ]
+          }
+        },
+        "strata": [
+          {
+            "group": "E|H",
+            "n": 27
+          },
+          {
+            "group": "W|H",
+            "n": 30
+          }
+        ]
+      },
+      "germinable": {
+        "point": {
+          "cross": 1.7101076555023924,
+          "self": 0.06604938271604939,
+          "no_pollen": 0,
+          "cross_minus_self": 1.644058272786343,
+          "self_minus_no_pollen": 0.06604938271604939,
+          "self_over_cross": 0.03862293844690469
+        },
+        "interval": {
+          "cross": {
+            "valid": 19999,
+            "conditional_95": [
+              0.46199317738791423,
+              3.2529776936026926
+            ]
+          },
+          "self": {
+            "valid": 19999,
+            "conditional_95": [
+              0,
+              0.18209876543209877
+            ]
+          },
+          "no_pollen": {
+            "valid": 19999,
+            "conditional_95": [
+              0,
+              0
+            ]
+          },
+          "cross_minus_self": {
+            "valid": 19999,
+            "conditional_95": [
+              0.3830632716049383,
+              3.2066887072479173
+            ]
+          },
+          "self_minus_no_pollen": {
+            "valid": 19999,
+            "conditional_95": [
+              0,
+              0.18209876543209877
+            ]
+          },
+          "self_over_cross": {
+            "valid": 19997,
+            "conditional_95": [
+              0,
+              0.2112716862628069
+            ]
+          }
+        },
+        "strata": [
+          {
+            "group": "E|H",
+            "n": 27
+          },
+          {
+            "group": "W|H",
+            "n": 30
+          }
+        ]
+      },
+      "female_no_pollen_control": {
+        "n": 55,
+        "fruited": 1
+      }
+    },
+    "all_mapped": {
+      "fruit": {
+        "point": {
+          "cross": 0.45185185185185184,
+          "self": 0.2759259259259259,
+          "no_pollen": 0.12037037037037036,
+          "cross_minus_self": 0.17592592592592593,
+          "self_minus_no_pollen": 0.15555555555555556,
+          "self_over_cross": 0.610655737704918
+        },
+        "interval": {
+          "cross": {
+            "valid": 19999,
+            "conditional_95": [
+              0.32592592592592595,
+              0.575925925925926
+            ]
+          },
+          "self": {
+            "valid": 19999,
+            "conditional_95": [
+              0.17037037037037037,
+              0.39444444444444443
+            ]
+          },
+          "no_pollen": {
+            "valid": 19999,
+            "conditional_95": [
+              0.05,
+              0.2074074074074074
+            ]
+          },
+          "cross_minus_self": {
+            "valid": 19999,
+            "conditional_95": [
+              0.007407407407407418,
+              0.337037037037037
+            ]
+          },
+          "self_minus_no_pollen": {
+            "valid": 19999,
+            "conditional_95": [
+              0.016666666666666663,
+              0.29444444444444445
+            ]
+          },
+          "self_over_cross": {
+            "valid": 19999,
+            "conditional_95": [
+              0.3536121673003802,
+              0.9787412089379504
+            ]
+          }
+        },
+        "strata": [
+          {
+            "group": "E|H",
+            "n": 27
+          },
+          {
+            "group": "W|H",
+            "n": 30
+          }
+        ]
+      },
+      "germinable": {
+        "point": {
+          "cross": 1.7101076555023924,
+          "self": 0.06604938271604939,
+          "no_pollen": 0,
+          "cross_minus_self": 1.644058272786343,
+          "self_minus_no_pollen": 0.06604938271604939,
+          "self_over_cross": 0.03862293844690469
+        },
+        "interval": {
+          "cross": {
+            "valid": 19999,
+            "conditional_95": [
+              0.46199317738791423,
+              3.2529776936026926
+            ]
+          },
+          "self": {
+            "valid": 19999,
+            "conditional_95": [
+              0,
+              0.18209876543209877
+            ]
+          },
+          "no_pollen": {
+            "valid": 19999,
+            "conditional_95": [
+              0,
+              0
+            ]
+          },
+          "cross_minus_self": {
+            "valid": 19999,
+            "conditional_95": [
+              0.3830632716049383,
+              3.2066887072479173
+            ]
+          },
+          "self_minus_no_pollen": {
+            "valid": 19999,
+            "conditional_95": [
+              0,
+              0.18209876543209877
+            ]
+          },
+          "self_over_cross": {
+            "valid": 19997,
+            "conditional_95": [
+              0,
+              0.2112716862628069
+            ]
+          }
+        },
+        "strata": [
+          {
+            "group": "E|H",
+            "n": 27
+          },
+          {
+            "group": "W|H",
+            "n": 30
+          }
+        ]
+      },
+      "female_no_pollen_control": {
+        "n": 55,
+        "fruited": 1
+      }
+    }
+  },
+  "published_anchors": {
+    "Daphne_jezoensis": {
+      "F_open": 0.084,
+      "H_open": 0.015,
+      "F_cross": 0.604,
+      "H_cross": 0.211,
+      "scope": "published summary means from Shibata & Kudo 2017, different cohorts possible, not individual paired reanalysis",
+      "open_F_over_H": 5.6000000000000005,
+      "cross_F_over_H": 2.862559241706161,
+      "open_gap": 0.069,
+      "cross_gap": 0.393,
+      "log_relative_advantage_change": -0.6710505332823552,
+      "H_cross_fraction_of_F": 0.34933774834437087,
+      "open_to_cross_F": 0.13907284768211922,
+      "open_to_cross_H": 0.07109004739336493
+    },
+    "Sidalcea_campestris": {
+      "open_F_over_H": 1.7,
+      "cross_F_over_H": 2,
+      "log_relative_advantage_change": 0.16251892949777494,
+      "scope": "published model-estimated seed set ratios, not direct fruit set or paired reanalysis; Richards et al 2026 DOI 10.1002/ajb2.70154"
+    }
+  }
+}
