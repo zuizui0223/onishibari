@@ -1,0 +1,420 @@
+{
+  "source": {
+    "repo": "echandle2228/Silene_SexRatio_Mechanisms",
+    "ref": "a531a970286a31af254fe9c706d9c964e49af06e",
+    "files": [
+      {
+        "path": "Raw_Data/Data/Pollination_Experiment.csv",
+        "sha": "a3548b7c2d57d602fc591a6c7e09e5f4eed51898"
+      },
+      {
+        "path": "Raw_Data/Data/Pollination_Experiment_Seeds.csv",
+        "sha": "6d4fb0413743d3fdf08662301ba2a67d958932d0"
+      },
+      {
+        "path": "Raw_Data/Data/Pollen_Deposition.csv",
+        "sha": "481c85b6187096fb988c991abb3f94f0049b9cfa"
+      }
+    ]
+  },
+  "source_rows": [
+    118,
+    405,
+    175
+  ],
+  "reject": {
+    "meta": 2,
+    "neighbor": 0,
+    "ambiguous": 1,
+    "fruit_seed_inconsistent": 0,
+    "positive_seed_germ_missing": 0
+  },
+  "comparisons": {
+    "H_self_vs_cross": {
+      "point": {
+        "a": {
+          "fruit": 0.2726190476190476,
+          "seed_per_fruit": 9.44978165938865,
+          "germ_fraction": 0.025415896487985208,
+          "seed_per_flower": 2.576190476190477,
+          "germ_per_flower": 0.06547619047619048
+        },
+        "b": {
+          "fruit": 0.44523809523809516,
+          "seed_per_fruit": 9.390374331550804,
+          "germ_fraction": 0.40816925701082274,
+          "seed_per_flower": 4.180952380952381,
+          "germ_per_flower": 1.7065362269309639
+        },
+        "r": {
+          "fruit": 0.6122994652406417,
+          "seed_per_fruit": 1.0063264067799984,
+          "germ_fraction": 0.06226803232099202,
+          "seed_per_flower": 0.6161731207289295,
+          "germ_per_flower": 0.03836788779687549,
+          "postfruit_ratio": 0.06266196522284469,
+          "fruit_minus_final": 0.5739315774437662,
+          "postfruit_ratio_minus_one": -0.9373380347771553,
+          "postfruit_share_log_loss": 0.8495541742577065
+        }
+      },
+      "interval": {
+        "fruit": {
+          "valid": 19999,
+          "conditional_95": [
+            0.3537604456824513,
+            0.9913056044232219
+          ]
+        },
+        "seed_per_fruit": {
+          "valid": 19999,
+          "conditional_95": [
+            0.5819924442138263,
+            1.6335075489034059
+          ]
+        },
+        "germ_fraction": {
+          "valid": 19999,
+          "conditional_95": [
+            0,
+            0.22522185401942676
+          ]
+        },
+        "seed_per_flower": {
+          "valid": 19999,
+          "conditional_95": [
+            0.2827112794612795,
+            1.1912219652486804
+          ]
+        },
+        "germ_per_flower": {
+          "valid": 19999,
+          "conditional_95": [
+            0,
+            0.2047847851471444
+          ]
+        },
+        "postfruit_ratio": {
+          "valid": 19999,
+          "conditional_95": [
+            0,
+            0.3228390459828561
+          ]
+        },
+        "fruit_minus_final": {
+          "valid": 19999,
+          "conditional_95": [
+            0.3005148666743963,
+            0.9272238822698895
+          ]
+        },
+        "postfruit_ratio_minus_one": {
+          "valid": 19999,
+          "conditional_95": [
+            -1,
+            -0.6771609540171439
+          ]
+        },
+        "postfruit_share_log_loss": {
+          "valid": 17357,
+          "conditional_95": [
+            0.6317583995861155,
+            0.997552792370485
+          ]
+        }
+      },
+      "strata": [
+        {
+          "group": "E|H",
+          "n": 28
+        },
+        {
+          "group": "W|H",
+          "n": 30
+        }
+      ]
+    },
+    "H_vs_F_cross": {
+      "point": {
+        "a": {
+          "fruit": 0.4518518518518518,
+          "seed_per_fruit": 9.311475409836067,
+          "germ_fraction": 0.4064516434732799,
+          "seed_per_flower": 4.207407407407407,
+          "germ_per_flower": 1.7101076555023924
+        },
+        "b": {
+          "fruit": 0.7788461538461544,
+          "seed_per_fruit": 11.072310405643732,
+          "germ_fraction": 0.37353819087255524,
+          "seed_per_flower": 8.623626373626374,
+          "germ_per_flower": 3.22125379436525
+        },
+        "r": {
+          "fruit": 0.5801554641060809,
+          "seed_per_fruit": 0.8409695057943698,
+          "germ_fraction": 1.0881126840707813,
+          "seed_per_flower": 0.48789305393319404,
+          "germ_per_flower": 0.5308826204547382,
+          "postfruit_ratio": 0.9150695861715901,
+          "fruit_minus_final": 0.04927284365134266,
+          "postfruit_ratio_minus_one": -0.08493041382840993,
+          "postfruit_share_log_loss": 0.14016607189834557
+        }
+      },
+      "interval": {
+        "fruit": {
+          "valid": 19999,
+          "conditional_95": [
+            0.4121998014714305,
+            0.7785531816824599
+          ]
+        },
+        "seed_per_fruit": {
+          "valid": 19999,
+          "conditional_95": [
+            0.5673383532938577,
+            1.2047220214706726
+          ]
+        },
+        "germ_fraction": {
+          "valid": 19999,
+          "conditional_95": [
+            0.4052826841634046,
+            1.879998446903268
+          ]
+        },
+        "seed_per_flower": {
+          "valid": 19999,
+          "conditional_95": [
+            0.29008520233873797,
+            0.7596572634890312
+          ]
+        },
+        "germ_per_flower": {
+          "valid": 19999,
+          "conditional_95": [
+            0.1404731942516469,
+            1.213901296261468
+          ]
+        },
+        "postfruit_ratio": {
+          "valid": 19999,
+          "conditional_95": [
+            0.2555766592019635,
+            2.0243438723845224
+          ]
+        },
+        "fruit_minus_final": {
+          "valid": 19999,
+          "conditional_95": [
+            -0.5824218273913293,
+            0.4462526073670032
+          ]
+        },
+        "postfruit_ratio_minus_one": {
+          "valid": 19999,
+          "conditional_95": [
+            -0.7444233407980365,
+            1.0243438723845226
+          ]
+        },
+        "postfruit_share_log_loss": {
+          "valid": 19999,
+          "conditional_95": [
+            -6.124664137460532,
+            6.317089951420234
+          ]
+        }
+      },
+      "strata": [
+        {
+          "group": "E|H",
+          "n": 27
+        },
+        {
+          "group": "E|F",
+          "n": 26
+        },
+        {
+          "group": "W|H",
+          "n": 30
+        },
+        {
+          "group": "W|F",
+          "n": 28
+        }
+      ]
+    },
+    "H_vs_F_open": {
+      "point": {
+        "a": {
+          "fruit": 0.018518518518518517,
+          "seed_per_fruit": 3,
+          "germ_fraction": 0.3333333333333333,
+          "seed_per_flower": 0.05555555555555555,
+          "germ_per_flower": 0.018518518518518517
+        },
+        "b": {
+          "fruit": 0.14835164835164832,
+          "seed_per_fruit": 4.296296296296297,
+          "germ_fraction": 0.2521551724137931,
+          "seed_per_flower": 0.6373626373626373,
+          "germ_per_flower": 0.1607142857142857
+        },
+        "r": {
+          "fruit": 0.12482853223593966,
+          "seed_per_fruit": 0.6982758620689654,
+          "germ_fraction": 1.3219373219373218,
+          "seed_per_flower": 0.0871647509578544,
+          "germ_per_flower": 0.11522633744855967,
+          "postfruit_ratio": 0.9230769230769229,
+          "fruit_minus_final": 0.009602194787379989,
+          "postfruit_ratio_minus_one": -0.0769230769230771,
+          "postfruit_share_log_loss": 0.03704211345277984
+        }
+      },
+      "interval": {
+        "fruit": {
+          "valid": 19993,
+          "conditional_95": [
+            0,
+            0.5626724763979701
+          ]
+        },
+        "seed_per_fruit": {
+          "valid": 12708,
+          "conditional_95": [
+            0.4067628155289483,
+            1.5
+          ]
+        },
+        "germ_fraction": {
+          "valid": 11155,
+          "conditional_95": [
+            0.6452991452991453,
+            9.769230769230768
+          ]
+        },
+        "seed_per_flower": {
+          "valid": 19993,
+          "conditional_95": [
+            0,
+            0.5076708507670851
+          ]
+        },
+        "germ_per_flower": {
+          "valid": 17564,
+          "conditional_95": [
+            0,
+            2.074074074074074
+          ]
+        },
+        "postfruit_ratio": {
+          "valid": 11155,
+          "conditional_95": [
+            0.2986425339366516,
+            9.538461538461538
+          ]
+        },
+        "fruit_minus_final": {
+          "valid": 17564,
+          "conditional_95": [
+            -1.7932098765432098,
+            0.22181069958847735
+          ]
+        },
+        "postfruit_ratio_minus_one": {
+          "valid": 11155,
+          "conditional_95": [
+            -0.7013574660633484,
+            8.538461538461538
+          ]
+        },
+        "postfruit_share_log_loss": {
+          "valid": 11155,
+          "conditional_95": [
+            -2.328627979442044,
+            61.11318002556908
+          ]
+        }
+      },
+      "strata": [
+        {
+          "group": "E|H",
+          "n": 27
+        },
+        {
+          "group": "E|F",
+          "n": 26
+        },
+        {
+          "group": "W|H",
+          "n": 30
+        },
+        {
+          "group": "W|F",
+          "n": 28
+        }
+      ]
+    }
+  },
+  "self_by_site": {
+    "E": {
+      "n": 28,
+      "a": {
+        "fruit": 0.17857142857142855,
+        "seed_per_fruit": 7.2,
+        "germ_fraction": 0.024074074074074078,
+        "seed_per_flower": 1.2857142857142856,
+        "germ_per_flower": 0.030952380952380953
+      },
+      "b": {
+        "fruit": 0.35714285714285704,
+        "seed_per_fruit": 4.000000000000001,
+        "germ_fraction": 0.13499999999999998,
+        "seed_per_flower": 1.4285714285714286,
+        "germ_per_flower": 0.19285714285714284
+      },
+      "r": {
+        "fruit": 0.5000000000000001,
+        "seed_per_fruit": 1.7999999999999996,
+        "germ_fraction": 0.17832647462277096,
+        "seed_per_flower": 0.8999999999999999,
+        "germ_per_flower": 0.16049382716049385,
+        "postfruit_ratio": 0.32098765432098764,
+        "fruit_minus_final": 0.33950617283950624,
+        "postfruit_ratio_minus_one": -0.6790123456790124,
+        "postfruit_share_log_loss": 0.6211274898107899
+      }
+    },
+    "W": {
+      "n": 30,
+      "a": {
+        "fruit": 0.36666666666666664,
+        "seed_per_fruit": 10.545454545454545,
+        "germ_fraction": 0.025862068965517244,
+        "seed_per_flower": 3.8666666666666663,
+        "germ_per_flower": 0.1
+      },
+      "b": {
+        "fruit": 0.5333333333333333,
+        "seed_per_fruit": 13,
+        "germ_fraction": 0.46445413139492087,
+        "seed_per_flower": 6.933333333333334,
+        "germ_per_flower": 3.2202153110047846
+      },
+      "r": {
+        "fruit": 0.6875,
+        "seed_per_fruit": 0.8111888111888111,
+        "germ_fraction": 0.05568271916937041,
+        "seed_per_flower": 0.5576923076923076,
+        "germ_per_flower": 0.03105382415214888,
+        "postfruit_ratio": 0.04516919876676201,
+        "fruit_minus_final": 0.6564461758478511,
+        "postfruit_ratio_minus_one": -0.954830801233238,
+        "postfruit_share_log_loss": 0.892082415339314
+      }
+    }
+  }
+}
