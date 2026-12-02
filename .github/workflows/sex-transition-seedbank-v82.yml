@@ -1,0 +1,50 @@
+name: v81 seed-bank recurrence reproduction and v82 public predation data audit
+on:
+  push:
+    branches: [research/sex-function-transition-v68-20261127]
+    paths:
+      - scripts/sex_transition_seedbank_v81.js
+      - scripts/sidalcea_predation_source_v82.py
+      - .github/workflows/sex-transition-seedbank-v82.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  recurrence:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p analysis_results_seedbank_v81
+          node scripts/sex_transition_seedbank_v81.js > analysis_results_seedbank_v81/rerun.json
+          python - <<'PY'
+          import json,math
+          a=json.load(open('data/2026-12-02_sex_transition_seedbank_v81.json'))
+          b=json.load(open('analysis_results_seedbank_v81/rerun.json'))
+          def eq(a,b):
+              if isinstance(a,dict):return a.keys()==b.keys() and all(eq(v,b[k]) for k,v in a.items())
+              if isinstance(a,list):return len(a)==len(b) and all(eq(x,y) for x,y in zip(a,b))
+              if isinstance(a,(int,float)):return math.isclose(a,b,rel_tol=1e-9,abs_tol=1e-10)
+              return a==b
+          assert eq(a,b)
+          print('V81_RECURRENCE_REPRODUCTION_SUCCESS')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: seedbank-v81-reproduction
+          path: analysis_results_seedbank_v81/
+  predation-source:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install pandas==2.2.3 openpyxl==3.1.5 xlrd==2.0.1
+      - run: python scripts/sidalcea_predation_source_v82.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: predation-v82-source-audit
+          path: analysis_results_predation_v82/

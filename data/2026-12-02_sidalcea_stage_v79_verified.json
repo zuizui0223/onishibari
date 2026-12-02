@@ -1,0 +1,286 @@
+{
+  "run": 46825297824,
+  "seed": {
+    "qc": {
+      "rows": 550,
+      "recognized_complete": 550,
+      "valid_nested_counts": 550,
+      "nonmonotonic": 0,
+      "duplicate_fruit_keys": 0,
+      "pollinated_equals_developed_plus_underdeveloped_rows": 550,
+      "ovules_equals_pollinated_plus_unfertilized_rows": 517,
+      "stem_count": 196,
+      "stem_id_shared_between_treatments": 24,
+      "stems_with_nonconstant_initiated_or_filled": 1
+    },
+    "matched_sites": 20,
+    "point": {
+      "F_O_pollinated": 0.3014565713130495,
+      "F_O_developed": 0.2290308642407552,
+      "F_O_developed_given_pollinated": 0.759747459619703,
+      "F_X_pollinated": 0.48258368450266015,
+      "F_X_developed": 0.39908315829164676,
+      "F_X_developed_given_pollinated": 0.8269719244713647,
+      "H_O_pollinated": 0.24849922161492674,
+      "H_O_developed": 0.2025260533648147,
+      "H_O_developed_given_pollinated": 0.8149967313726565,
+      "H_X_pollinated": 0.39456310085350504,
+      "H_X_developed": 0.3037003989205652,
+      "H_X_developed_given_pollinated": 0.7697131289358057,
+      "pollinated_FminusH_open": 0.05295734969812274,
+      "pollinated_FminusH_hand": 0.0880205836491551,
+      "pollinated_sex_by_treatment_RD": 0.03506323395103236,
+      "pollinated_F_over_H_open": 1.2131087146026767,
+      "pollinated_F_over_H_hand": 1.2230836676281995,
+      "pollinated_log_RR_change": 0.008189015647171366,
+      "developed_FminusH_open": 0.026504810875940504,
+      "developed_FminusH_hand": 0.09538275937108154,
+      "developed_sex_by_treatment_RD": 0.06887794849514103,
+      "developed_F_over_H_open": 1.1308711172492796,
+      "developed_F_over_H_hand": 1.3140686008648592,
+      "developed_log_RR_change": 0.15013989040545725,
+      "developed_given_pollinated_FminusH_open": -0.055249271752953466,
+      "developed_given_pollinated_FminusH_hand": 0.057258795535559015,
+      "developed_given_pollinated_sex_by_treatment_RD": 0.11250806728851248,
+      "developed_given_pollinated_F_over_H_open": 0.9322092106309433,
+      "developed_given_pollinated_F_over_H_hand": 1.0743897867699415,
+      "developed_given_pollinated_log_RR_change": 0.14195087475828594
+    },
+    "site_bootstrap": {
+      "F_O_pollinated": {
+        "95": [
+          0.22160748140036843,
+          0.3884891417673597
+        ],
+        "n_defined": 9999
+      },
+      "F_O_developed": {
+        "95": [
+          0.16419213972186794,
+          0.29969255382251503
+        ],
+        "n_defined": 9999
+      },
+      "F_O_developed_given_pollinated": {
+        "95": [
+          0.5904093629404307,
+          0.8948420320348672
+        ],
+        "n_defined": 9999
+      },
+      "F_X_pollinated": {
+        "95": [
+          0.4031054284143062,
+          0.5590681272884247
+        ],
+        "n_defined": 9999
+      },
+      "F_X_developed": {
+        "95": [
+          0.31361857135502896,
+          0.48128874917323955
+        ],
+        "n_defined": 9999
+      },
+      "F_X_developed_given_pollinated": {
+        "95": [
+          0.6793721703747982,
+          0.9305678097669399
+        ],
+        "n_defined": 9999
+      },
+      "H_O_pollinated": {
+        "95": [
+          0.16460969368596293,
+          0.3389732559631681
+        ],
+        "n_defined": 9999
+      },
+      "H_O_developed": {
+        "95": [
+          0.1350208331633682,
+          0.2737420447219097
+        ],
+        "n_defined": 9999
+      },
+      "H_O_developed_given_pollinated": {
+        "95": [
+          0.7374169828031495,
+          0.8960862517807904
+        ],
+        "n_defined": 9999
+      },
+      "H_X_pollinated": {
+        "95": [
+          0.26817153512539427,
+          0.5233752259021379
+        ],
+        "n_defined": 9999
+      },
+      "H_X_developed": {
+        "95": [
+          0.20522918496543602,
+          0.40529329436128114
+        ],
+        "n_defined": 9999
+      },
+      "H_X_developed_given_pollinated": {
+        "95": [
+          0.6753323942667905,
+          0.8643100918931271
+        ],
+        "n_defined": 9999
+      },
+      "pollinated_FminusH_open": {
+        "95": [
+          -0.03401666921535187,
+          0.14117357357682409
+        ],
+        "n_defined": 9999
+      },
+      "pollinated_FminusH_hand": {
+        "95": [
+          -0.054649550905319894,
+          0.22082687982316637
+        ],
+        "n_defined": 9999
+      },
+      "pollinated_sex_by_treatment_RD": {
+        "95": [
+          -0.08896597866380539,
+          0.13990063720158719
+        ],
+        "n_defined": 9999
+      },
+      "pollinated_F_over_H_open": {
+        "95": [
+          0.8831421608435142,
+          1.7427175540351936
+        ],
+        "n_defined": 9999
+      },
+      "pollinated_F_over_H_hand": {
+        "95": [
+          0.8921651234110869,
+          1.7844998965930596
+        ],
+        "n_defined": 9999
+      },
+      "pollinated_log_RR_change": {
+        "95": [
+          -0.27197593267548,
+          0.3141904493643052
+        ],
+        "n_defined": 9999
+      },
+      "developed_FminusH_open": {
+        "95": [
+          -0.030591829117545936,
+          0.08338853339111219
+        ],
+        "n_defined": 9999
+      },
+      "developed_FminusH_hand": {
+        "95": [
+          -0.010883713127203664,
+          0.19363858313122534
+        ],
+        "n_defined": 9999
+      },
+      "developed_sex_by_treatment_RD": {
+        "95": [
+          -0.026238023742274956,
+          0.1540562940634035
+        ],
+        "n_defined": 9999
+      },
+      "developed_F_over_H_open": {
+        "95": [
+          0.8676163703940484,
+          1.5093477732537441
+        ],
+        "n_defined": 9999
+      },
+      "developed_F_over_H_hand": {
+        "95": [
+          0.9716016201549565,
+          1.866274379607903
+        ],
+        "n_defined": 9999
+      },
+      "developed_log_RR_change": {
+        "95": [
+          -0.13119201174723052,
+          0.4608778780355437
+        ],
+        "n_defined": 9999
+      },
+      "developed_given_pollinated_FminusH_open": {
+        "95": [
+          -0.22854436727144298,
+          0.09742909544209613
+        ],
+        "n_defined": 9999
+      },
+      "developed_given_pollinated_FminusH_hand": {
+        "95": [
+          -0.11428200306052891,
+          0.18876922840591392
+        ],
+        "n_defined": 9999
+      },
+      "developed_given_pollinated_sex_by_treatment_RD": {
+        "95": [
+          0.016311972179775827,
+          0.2062627590678113
+        ],
+        "n_defined": 9999
+      },
+      "developed_given_pollinated_F_over_H_open": {
+        "95": [
+          0.7253061106883849,
+          1.1260855003058194
+        ],
+        "n_defined": 9999
+      },
+      "developed_given_pollinated_F_over_H_hand": {
+        "95": [
+          0.8569640122100275,
+          1.2699175284824458
+        ],
+        "n_defined": 9999
+      },
+      "developed_given_pollinated_log_RR_change": {
+        "95": [
+          0.02154143566848099,
+          0.27026182329071063
+        ],
+        "n_defined": 9999
+      }
+    },
+    "direction_counts": {
+      "F_developed_gt_H_open": 11,
+      "F_developed_gt_H_hand": 15,
+      "absolute_gap_increases_hand": 13,
+      "absolute_gap_decreases_hand": 7
+    },
+    "scope": "ovule-weighted sampled fruit rates within site-sex-treatment, equal site weighting; conditional on sampled fruits, not per initiated flower, plant, or lifetime success. Site cluster bootstrap, not randomized sex or proof of fertilization stage."
+  },
+  "visitation": {
+    "matched_visit_events": 38,
+    "sites": 27,
+    "F_visits_per_open_flower": 0.2443110387554832,
+    "H_visits_per_open_flower": 0.450762895594767,
+    "H_minus_F": 0.20645185683928377,
+    "site_bootstrap_95": [
+      0.09874400096329924,
+      0.3128969415223069
+    ],
+    "H_more_visits_sites": 21,
+    "F_more_visits_sites": 5,
+    "seed_join_sites": 20,
+    "H_more_visits_and_F_more_developed_sites": 9,
+    "opposite_direction_reversal_sites": 1,
+    "scope": "paired observational survey events, per flower per survey, equal event within site and equal site weights; seed sample not same flower or date; no inferred per-visit conversion"
+  }
+}
