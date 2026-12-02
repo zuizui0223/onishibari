@@ -42,7 +42,7 @@ def key(s):
 def name_map(d):
     m=d[["_site","_name"]].dropna().drop_duplicates()
     a=m.groupby("_site")._name.nunique()
-    return m[m._site.isin(a[a==1].index)].drop_duplicates("_site").set_index("_site")._name.to_dict()
+    return m[m._site.isin(a[a==1].index)].drop_duplicates("_site").set_index("_site")["_name"].to_dict()
 def years(d,col):
     x=pd.to_datetime(d[col],errors="coerce",format="mixed").dt.year
     return {str(int(k)):int(v) for k,v in x.value_counts().items()}
@@ -143,6 +143,67 @@ def alignment(z):
                 "opposed_directions":int((x*y<0).sum()),"one_or_both_zero":int((x*y==0).sum())},
             "rho_open_developed_vs_predation":corr(x,y),"rho_open_pollinated_vs_predation":corr(p,y),
             "scope":"different samples and possibly collection periods; association of site-level sex differences only. No multiplication or individual stage tracking."}
+
+def author_accounting(q):
+    # Original R code explicitly defines total_fertilized=developed_ovule+underdeveloped_seed.
+    # Do not assume developed_ovule alone represents surviving seeds.
+    d=q.copy()
+    d["_T"]=d.developed_ovule+d.underdeveloped_seed
+    good=(d._T>=d.seeds_predated)&(d._T<=d.ovule_number)
+    nbad=int((~good).sum());d=d[good].copy()
+    d["_U"]=d._T-d.seeds_predated
+    cols=["ovule_number","_T","_U","seeds_predated"]
+    agg=d.groupby(["_site","_sex"])[cols].sum()
+    arr=[];keys=[]
+    for k in sorted(set(d._site)):
+        if not all((k,s) in agg.index for s in ["F","H"]):continue
+        a=np.array([agg.loc[(k,s)].to_numpy(float) for s in ["F","H"]])
+        if min(a[:,0])<=0:continue
+        arr.append(a);keys.append(k)
+    if len(arr)<8:return {"sites":len(arr),"invalid_author_counts":nbad},pd.DataFrame()
+    a=np.asarray(arr)
+    def metric(x):
+        T=(x[:,:,1]/x[:,:,0]).mean(0);U=(x[:,:,2]/x[:,:,0]).mean(0)
+        P=(x[:,:,3]/x[:,:,0]).mean(0)
+        assert np.allclose(T-P,U)
+        E=np.divide(U,T,out=np.zeros_like(U),where=T>0)
+        out={"fertilized_F":float(T[0]),"fertilized_H":float(T[1]),
+             "unpredated_fertilized_F":float(U[0]),"unpredated_fertilized_H":float(U[1]),
+             "predated_per_ovule_F":float(P[0]),"predated_per_ovule_H":float(P[1]),
+             "FminusH_before_predation":float(T[0]-T[1]),"FminusH_after_predation":float(U[0]-U[1]),
+             "amplification_RD":float(P[1]-P[0])}
+        if min(T)>0:
+            out.update({"escape_F":float(E[0]),"escape_H":float(E[1]),"escape_FminusH":float(E[0]-E[1])})
+            if E[1]>0 and U[1]>0:
+                out.update({"initial_F_over_H":float(T[0]/T[1]),"escape_F_over_H":float(E[0]/E[1]),"remaining_F_over_H":float(U[0]/U[1])})
+                assert abs(out["initial_F_over_H"]*out["escape_F_over_H"]-out["remaining_F_over_H"])<1e-10
+        return out
+    point=metric(a);bs={k:[] for k in point};rng=np.random.default_rng(839)
+    for _ in range(9999):
+        r=metric(a[rng.integers(len(a),size=len(a))])
+        for k,v in r.items():
+            if k in bs:bs[k].append(v)
+    P=a[:,:,3]/a[:,:,0];T=a[:,:,1]/a[:,:,0];U=a[:,:,2]/a[:,:,0]
+    delta=T[:,0]-T[:,1];rem=U[:,0]-U[:,1]
+    # Rate among the author-defined fertilized proxy, site equal-weight, only positive denominators.
+    both=(a[:,:,1]>0).all(1)
+    predcond=np.divide(a[:,:,3],a[:,:,1],out=np.zeros_like(P),where=a[:,:,1]>0)
+    pair=predcond[both]
+    result={"sites":len(a),"invalid_author_counts":nbad,"point":point,
+            "site_bootstrap":{k:{"n_defined":len(v),"95":ci(v)} for k,v in bs.items()},
+            "paired_fertilized_proxy_positive_sites":int(both.sum()),
+            "count_Fadvantage_before":int((delta>0).sum()),"count_Fadvantage_after":int((rem>0).sum()),
+            "H_to_F_advantage_after_accounting":int(((delta<0)&(rem>0)).sum()),
+            "F_to_H_advantage_after_accounting":int(((delta>0)&(rem<0)).sum()),
+            "scope":"author-defined fertilized-class count minus recorded predation. Exact descriptive accounting, not viable seeds, observed prior/post individual transitions, or causal no-predator effect. No multiplication with v79."}
+    if len(pair)>=8:
+        result["site_equal_predation_given_fertilized_proxy"]={"F":float(pair[:,0].mean()),"H":float(pair[:,1].mean()),
+           "HminusF":mean_ci(pair[:,1]-pair[:,0],840)}
+    zz=pd.DataFrame({"site":keys,"author_initial_gap":delta,"author_remaining_gap":rem,
+       "author_predation_gap":P[:,1]-P[:,0]}).set_index("site")
+    return result,zz
+
+
 def main():
     with concurrent.futures.ThreadPoolExecutor(max_workers=2) as ex:
         pa=ex.submit(retry,acquire_pred);pb=ex.submit(retry,pollsrc.acquire)
@@ -155,6 +216,9 @@ def main():
     q,qc=prepare_pred(raw)
     pred=pred_sites(q)
     excl=pred_sites(q,True)
+    author,author_sites=author_accounting(q)
+    print("PREDATION_QC",json.dumps(qc,allow_nan=False),flush=True)
+    print("AUTHOR_ACCOUNTING",json.dumps(author,allow_nan=False),flush=True)
     pbook=pd.read_excel(io.BytesIO(g["SIDCAM_pollinator_publication_data.xlsx"]),sheet_name=None)
     ps,oq=poll_sites(pbook["Seed_set"])
     pn=name_map(q);on=name_map(oq)
@@ -163,10 +227,13 @@ def main():
     py=by_year(q,"date_harvested");oy=by_year(oq,"date_initiated")
     date_match=sum(bool(py.get(i,set())&oy.get(i,set())) for i in agree)
     out={"source_hashes":PFILES,"pollination_hashes":pollsrc.FILES,"qc":qc,"predation_all_complete":summarize_pred(pred,False),
-         "predation_exclusive_closure":summarize_pred(excl,True),
+         "predation_exclusive_closure_sensitivity":summarize_pred(excl,True),"author_denominator_accounting":author,
          "joins":{"predation_sites":len(pred),"pollination_open_sites":len(ps),"same_code_sites":len(joined),"same_code_and_name_sites":len(agree),
                   "same_code_name_and_overlapping_year_sites":date_match,"pollination_initiation_years":years(oq,"date_initiated")},
          "alignment_code_only":alignment(joined),"alignment_code_and_name":alignment(joined.loc[agree])}
+    if len(author_sites):
+        a=ps.join(author_sites,how="inner").loc[lambda d:d.index.isin(agree)]
+        out["author_matched_same_code_name"]={"sites":len(a),"pollination_developed_gap_vs_predation_gap":corr(a.open_developed_gap,a.author_predation_gap),"pollination_gap_vs_unpredated_fertilized_gap":corr(a.open_pollinated_gap,a.author_remaining_gap)}
     (OUT/"summary.json").write_text(json.dumps(out,indent=2,allow_nan=False)+"\n")
     print("RESULT",json.dumps(out,allow_nan=False),flush=True)
 if __name__=="__main__":main()
