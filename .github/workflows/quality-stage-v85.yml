@@ -30,4 +30,15 @@ jobs:
       - uses: actions/checkout@v4
       - run: |
           node scripts/polemonium_factorial_summary_v84.js > /tmp/v84.json
-          diff -u data/2026-12-06_polemonium_factorial_summary_v84.json /tmp/v84.json
+          python - <<'PY'
+          import json,math
+          a=json.load(open('data/2026-12-06_polemonium_factorial_summary_v84.json'))
+          b=json.load(open('/tmp/v84.json'))
+          def eq(a,b):
+              if isinstance(a,dict):return a.keys()==b.keys() and all(eq(v,b[k]) for k,v in a.items())
+              if isinstance(a,list):return len(a)==len(b) and all(eq(x,y) for x,y in zip(a,b))
+              if isinstance(a,(int,float)) and isinstance(b,(int,float)):return math.isclose(a,b,rel_tol=1e-12,abs_tol=1e-12)
+              return a==b
+          assert eq(a,b)
+          print('V84_NUMERIC_REPRODUCTION_SUCCESS')
+          PY

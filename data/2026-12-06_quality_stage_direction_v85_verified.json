@@ -1,0 +1,415 @@
+{
+  "run": 47631075232,
+  "source_sha256": "faea1cab456c4165e0ea58ffacd3c81545d1dfcce8272dd98aeb004ad3270458",
+  "valid_effects": 196,
+  "paired_studies": 11,
+  "paired_species": 11,
+  "point_signs": {
+    "pre_positive_post_positive": 6,
+    "pre_negative_post_negative": 3,
+    "pre_positive_post_negative": 1,
+    "pre_negative_post_positive": 1,
+    "at_least_one_zero": 0
+  },
+  "robust_difference_unadjusted": 2,
+  "robust_difference_holm": 1,
+  "robust_reversal_unadjusted": 1,
+  "robust_reversal_holm": 1,
+  "pairs": [
+    {
+      "reference_id": "9",
+      "species_as_published": "Plantago_coronopus_L",
+      "pre": {
+        "n": 1,
+        "mean": 0.661664971623959,
+        "se_independent": 0.08838992178323499,
+        "se_upper_arbitrary_psd": 0.08838992178323499,
+        "sign_positive": 1,
+        "sign_negative": 0
+      },
+      "post": {
+        "n": 1,
+        "mean": 0.998605191744953,
+        "se_independent": 0.09127295413463345,
+        "se_upper_arbitrary_psd": 0.09127295413463345,
+        "sign_positive": 1,
+        "sign_negative": 0
+      },
+      "difference_post_minus_pre": 0.336940220120994,
+      "se_upper": 0.17966287591786845,
+      "se_independent": 0.12705719353625478,
+      "difference_ci_upper_assumed_normal": [
+        -0.015199016678028143,
+        0.6890794569200162
+      ],
+      "difference_p_upper_assumed_normal": 0.06073736116477445,
+      "reversal_conjunction_p_upper": 1,
+      "opposite_point_estimate_signs": false,
+      "difference_holm_p_upper": 0.54663625048297,
+      "reversal_holm_p_upper": 1
+    },
+    {
+      "reference_id": "104",
+      "species_as_published": "Plantago_maritima",
+      "pre": {
+        "n": 1,
+        "mean": -0.615834912,
+        "se_independent": 0.19880839167281975,
+        "se_upper_arbitrary_psd": 0.19880839167281975,
+        "sign_positive": 0,
+        "sign_negative": 1
+      },
+      "post": {
+        "n": 1,
+        "mean": -0.244796235,
+        "se_independent": 0.19498337128943638,
+        "se_upper_arbitrary_psd": 0.19498337128943638,
+        "sign_positive": 0,
+        "sign_negative": 1
+      },
+      "difference_post_minus_pre": 0.37103867699999993,
+      "se_upper": 0.39379176296225615,
+      "se_independent": 0.278465961436811,
+      "difference_ci_upper_assumed_normal": [
+        -0.40079317840602213,
+        1.142870532406022
+      ],
+      "difference_p_upper_assumed_normal": 0.3460797536886172,
+      "reversal_conjunction_p_upper": 1,
+      "opposite_point_estimate_signs": false,
+      "difference_holm_p_upper": 1,
+      "reversal_holm_p_upper": 1
+    },
+    {
+      "reference_id": "288",
+      "species_as_published": "Trifolium_hirtum",
+      "pre": {
+        "n": 2,
+        "mean": 0.280653335015618,
+        "se_independent": 0.11205175972930256,
+        "se_upper_arbitrary_psd": 0.15785284397196012,
+        "sign_positive": 2,
+        "sign_negative": 0
+      },
+      "post": {
+        "n": 2,
+        "mean": -0.020257022887745002,
+        "se_independent": 0.112248020608281,
+        "se_upper_arbitrary_psd": 0.15816404137124707,
+        "sign_positive": 1,
+        "sign_negative": 1
+      },
+      "difference_post_minus_pre": -0.300910357903363,
+      "se_upper": 0.31601688534320715,
+      "se_independent": 0.15860395641001654,
+      "difference_ci_upper_assumed_normal": [
+        -0.920303453176049,
+        0.31848273736932303
+      ],
+      "difference_p_upper_assumed_normal": 0.34099703769536205,
+      "reversal_conjunction_p_upper": 0.8980888031915967,
+      "opposite_point_estimate_signs": true,
+      "difference_holm_p_upper": 1,
+      "reversal_holm_p_upper": 1
+    },
+    {
+      "reference_id": "404",
+      "species_as_published": "Prunus_mahaleb",
+      "pre": {
+        "n": 2,
+        "mean": -0.224640262453837,
+        "se_independent": 0.1011988166500172,
+        "se_upper_arbitrary_psd": 0.14310372310028957,
+        "sign_positive": 1,
+        "sign_negative": 1
+      },
+      "post": {
+        "n": 1,
+        "mean": -0.054540783,
+        "se_independent": 0.1677358900447358,
+        "se_upper_arbitrary_psd": 0.1677358900447358,
+        "sign_positive": 0,
+        "sign_negative": 1
+      },
+      "difference_post_minus_pre": 0.170099479453837,
+      "se_upper": 0.3108396131450254,
+      "se_independent": 0.1958992835629153,
+      "difference_ci_upper_assumed_normal": [
+        -0.4391461623104128,
+        0.7793451212180867
+      ],
+      "difference_p_upper_assumed_normal": 0.5842235613182147,
+      "reversal_conjunction_p_upper": 1,
+      "opposite_point_estimate_signs": false,
+      "difference_holm_p_upper": 1,
+      "reversal_holm_p_upper": 1
+    },
+    {
+      "reference_id": "421",
+      "species_as_published": "Schiedea_salicaria",
+      "pre": {
+        "n": 8,
+        "mean": 0.5109260433973919,
+        "se_independent": 0.19833125301349877,
+        "se_upper_arbitrary_psd": 0.5441223748898729,
+        "sign_positive": 5,
+        "sign_negative": 2
+      },
+      "post": {
+        "n": 8,
+        "mean": 3.0474650331811706,
+        "se_independent": 0.23984343541609926,
+        "se_upper_arbitrary_psd": 0.5884490178072521,
+        "sign_positive": 8,
+        "sign_negative": 0
+      },
+      "difference_post_minus_pre": 2.5365389897837787,
+      "se_upper": 1.132571392697125,
+      "se_independent": 0.3112236485778371,
+      "difference_ci_upper_assumed_normal": [
+        0.31669906009741355,
+        4.756378919470144
+      ],
+      "difference_p_upper_assumed_normal": 0.02511506118915332,
+      "reversal_conjunction_p_upper": 1,
+      "opposite_point_estimate_signs": false,
+      "difference_holm_p_upper": 0.2511506118915332,
+      "reversal_holm_p_upper": 1
+    },
+    {
+      "reference_id": "439",
+      "species_as_published": "Daphne_jezoensis",
+      "pre": {
+        "n": 3,
+        "mean": 0.11162687521191934,
+        "se_independent": 0.10549822744128985,
+        "se_upper_arbitrary_psd": 0.18202477009907594,
+        "sign_positive": 2,
+        "sign_negative": 1
+      },
+      "post": {
+        "n": 3,
+        "mean": 0.5425594378834647,
+        "se_independent": 0.10824000469402628,
+        "se_upper_arbitrary_psd": 0.1864931289812692,
+        "sign_positive": 2,
+        "sign_negative": 1
+      },
+      "difference_post_minus_pre": 0.4309325626715454,
+      "se_upper": 0.36851789908034516,
+      "se_independent": 0.15114818758230927,
+      "difference_ci_upper_assumed_normal": [
+        -0.2913625195259311,
+        1.153227644869022
+      ],
+      "difference_p_upper_assumed_normal": 0.24225591691726978,
+      "reversal_conjunction_p_upper": 1,
+      "opposite_point_estimate_signs": false,
+      "difference_holm_p_upper": 1,
+      "reversal_holm_p_upper": 1
+    },
+    {
+      "reference_id": "483",
+      "species_as_published": "Lobelia_spicata",
+      "pre": {
+        "n": 22,
+        "mean": 0.05013853098052737,
+        "se_independent": 0.030317121357752833,
+        "se_upper_arbitrary_psd": 0.14219643063489923,
+        "sign_positive": 11,
+        "sign_negative": 11
+      },
+      "post": {
+        "n": 22,
+        "mean": 0.003603820688251264,
+        "se_independent": 0.030635599276192346,
+        "se_upper_arbitrary_psd": 0.1436099629473901,
+        "sign_positive": 15,
+        "sign_negative": 7
+      },
+      "difference_post_minus_pre": -0.046534710292276106,
+      "se_upper": 0.2858063935822893,
+      "se_independent": 0.0431006704174326,
+      "difference_ci_upper_assumed_normal": [
+        -0.6067152417135632,
+        0.513645821129011
+      ],
+      "difference_p_upper_assumed_normal": 0.870660950547462,
+      "reversal_conjunction_p_upper": 1,
+      "opposite_point_estimate_signs": false,
+      "difference_holm_p_upper": 1,
+      "reversal_holm_p_upper": 1
+    },
+    {
+      "reference_id": "488",
+      "species_as_published": "Geranium_sylvaticum",
+      "pre": {
+        "n": 1,
+        "mean": -0.023971622,
+        "se_independent": 0.14421301825491345,
+        "se_upper_arbitrary_psd": 0.14421301825491345,
+        "sign_positive": 0,
+        "sign_negative": 1
+      },
+      "post": {
+        "n": 1,
+        "mean": -0.015540852,
+        "se_independent": 0.14421025516558003,
+        "se_upper_arbitrary_psd": 0.14421025516558003,
+        "sign_positive": 0,
+        "sign_negative": 1
+      },
+      "difference_post_minus_pre": 0.00843077,
+      "se_upper": 0.28842327342049345,
+      "se_independent": 0.20394605249701134,
+      "difference_ci_upper_assumed_normal": [
+        -0.5568788459041671,
+        0.5737403859041672
+      ],
+      "difference_p_upper_assumed_normal": 0.9766807187916939,
+      "reversal_conjunction_p_upper": 1,
+      "opposite_point_estimate_signs": false,
+      "difference_holm_p_upper": 1,
+      "reversal_holm_p_upper": 1
+    },
+    {
+      "reference_id": "497",
+      "species_as_published": "Dianthus_sylvestris",
+      "pre": {
+        "n": 1,
+        "mean": 1.10699659159964,
+        "se_independent": 0.34861047931682576,
+        "se_upper_arbitrary_psd": 0.34861047931682576,
+        "sign_positive": 1,
+        "sign_negative": 0
+      },
+      "post": {
+        "n": 1,
+        "mean": 0.152174380852472,
+        "se_independent": 0.26907313748491285,
+        "se_upper_arbitrary_psd": 0.26907313748491285,
+        "sign_positive": 1,
+        "sign_negative": 0
+      },
+      "difference_post_minus_pre": -0.954822210747168,
+      "se_upper": 0.6176836168017386,
+      "se_independent": 0.4403744084361418,
+      "difference_ci_upper_assumed_normal": [
+        -2.1654820996785755,
+        0.2558376781842395
+      ],
+      "difference_p_upper_assumed_normal": 0.12215018782778517,
+      "reversal_conjunction_p_upper": 1,
+      "opposite_point_estimate_signs": false,
+      "difference_holm_p_upper": 0.9772015026222813,
+      "reversal_holm_p_upper": 1
+    },
+    {
+      "reference_id": "498",
+      "species_as_published": "Wurmbea_biglandulosa",
+      "pre": {
+        "n": 1,
+        "mean": -0.665549868,
+        "se_independent": 0.09685588737304873,
+        "se_upper_arbitrary_psd": 0.09685588737304873,
+        "sign_positive": 0,
+        "sign_negative": 1
+      },
+      "post": {
+        "n": 2,
+        "mean": 0.4277170528527915,
+        "se_independent": 0.0478884114115388,
+        "se_upper_arbitrary_psd": 0.06771781016474623,
+        "sign_positive": 2,
+        "sign_negative": 0
+      },
+      "difference_post_minus_pre": 1.0932669208527916,
+      "se_upper": 0.16457369753779497,
+      "se_independent": 0.10804796558168737,
+      "difference_ci_upper_assumed_normal": [
+        0.7707024736787136,
+        1.4158313680268697
+      ],
+      "difference_p_upper_assumed_normal": 3.073130638473267e-11,
+      "reversal_conjunction_p_upper": 2.6812889105493234e-10,
+      "opposite_point_estimate_signs": true,
+      "difference_holm_p_upper": 3.3804437023205935e-10,
+      "reversal_holm_p_upper": 2.9494178016042556e-9
+    },
+    {
+      "reference_id": "500",
+      "species_as_published": "Ochradenus_baccatus",
+      "pre": {
+        "n": 2,
+        "mean": 2.039599952028655,
+        "se_independent": 0.3559347046085016,
+        "se_upper_arbitrary_psd": 0.5033519337468446,
+        "sign_positive": 2,
+        "sign_negative": 0
+      },
+      "post": {
+        "n": 2,
+        "mean": 1.44163471586235,
+        "se_independent": 0.3249409082603459,
+        "se_upper_arbitrary_psd": 0.45926586446092077,
+        "sign_positive": 2,
+        "sign_negative": 0
+      },
+      "difference_post_minus_pre": -0.597965236166305,
+      "se_upper": 0.9626177982077654,
+      "se_independent": 0.481950316740014,
+      "difference_ci_upper_assumed_normal": [
+        -2.484696120653525,
+        1.2887656483209151
+      ],
+      "difference_p_upper_assumed_normal": 0.5344768830654193,
+      "reversal_conjunction_p_upper": 1,
+      "opposite_point_estimate_signs": false,
+      "difference_holm_p_upper": 1,
+      "reversal_holm_p_upper": 1
+    }
+  ],
+  "descriptive_within_cross_sign_disagreement": [
+    {
+      "species": "Trifolium_hirtum",
+      "n_pre": 2,
+      "n_post": 2,
+      "cross_disagreement": 0.5,
+      "within_pre": 0,
+      "within_post": 1
+    },
+    {
+      "species": "Schiedea_salicaria",
+      "n_pre": 8,
+      "n_post": 8,
+      "cross_disagreement": 0.25,
+      "within_pre": 0.35714285714285715,
+      "within_post": 0
+    },
+    {
+      "species": "Daphne_jezoensis",
+      "n_pre": 3,
+      "n_post": 3,
+      "cross_disagreement": 0.4444444444444444,
+      "within_pre": 0.6666666666666666,
+      "within_post": 0.6666666666666666
+    },
+    {
+      "species": "Lobelia_spicata",
+      "n_pre": 22,
+      "n_post": 22,
+      "cross_disagreement": 0.5,
+      "within_pre": 0.5238095238095238,
+      "within_post": 0.45454545454545453
+    },
+    {
+      "species": "Ochradenus_baccatus",
+      "n_pre": 2,
+      "n_post": 2,
+      "cross_disagreement": 0,
+      "within_pre": 0,
+      "within_post": 0
+    }
+  ],
+  "scope": "equal outcome-weighted published Hedges-type effects, same reference/species but possibly different samples and traits. Marginal variances treated as known; Gaussian approximation. Worst-case covariance bound is not a test of sequential lifecycle transitions. Pair/study not individual, no phylogenetic or publication bias correction, no new systematic search."
+}
