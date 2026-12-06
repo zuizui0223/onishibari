@@ -1,0 +1,798 @@
+{
+  "run": 47640658157,
+  "source_commit": "3ace9cb6d528deafc11fa112d56236e7fa1f73cc",
+  "panels": {
+    "primary_TPL_accepted": {
+      "qc": {
+        "source_rows": 25121,
+        "eligible_angiosperm_rows": 20946,
+        "accepted_only": true,
+        "unresolved_or_polymorphic_species": 202,
+        "conflicting_species": 1,
+        "species": 8503,
+        "state_counts": {
+          "H": 4228,
+          "M": 2284,
+          "D": 1538,
+          "GD": 220,
+          "AM": 113,
+          "PD": 79,
+          "AD": 24,
+          "GM": 13,
+          "PM": 4
+        },
+        "traits_nonmissing": {
+          "wood": 6167,
+          "growth": 5577,
+          "wood_explicit": 1432,
+          "annual": 3486
+        }
+      },
+      "wang_overlap": 7218,
+      "coarse_agreement": 6995,
+      "fine_by_coarse": {
+        "D": {
+          "AD": 17,
+          "AM": 2,
+          "D": 1279,
+          "GD": 147,
+          "GM": 0,
+          "H": 13,
+          "M": 8,
+          "PD": 67,
+          "PM": 0
+        },
+        "H": {
+          "AD": 0,
+          "AM": 38,
+          "D": 44,
+          "GD": 33,
+          "GM": 10,
+          "H": 3432,
+          "M": 3,
+          "PD": 5,
+          "PM": 2
+        },
+        "M": {
+          "AD": 0,
+          "AM": 57,
+          "D": 26,
+          "GD": 1,
+          "GM": 1,
+          "H": 38,
+          "M": 1993,
+          "PD": 0,
+          "PM": 2
+        }
+      },
+      "tests": {
+        "all_hierarchies": {
+          "wood": {
+            "genus": {
+              "status": "exploratory",
+              "complete_species": 2994,
+              "informative_species": 1636,
+              "informative_blocks": 12,
+              "individual_count": 1244,
+              "flower_count": 1750,
+              "trait_positive": "W",
+              "OR_individual_vs_flower": 1.6782100299348353,
+              "conditional_block_bootstrap_95": [
+                0.5200925744830387,
+                4.805125306747618
+              ],
+              "bootstrap_defined": 9999,
+              "conditional_permutation_p_two_sided": 0.0877,
+              "scope": "within block association conditional on trait and hierarchy margins; not phylogenetic regression or causal effect. Informative blocks only; genus/family bootstrap conditional on sampled species."
+            },
+            "family": {
+              "status": "exploratory",
+              "complete_species": 2994,
+              "informative_species": 2024,
+              "informative_blocks": 11,
+              "individual_count": 1244,
+              "flower_count": 1750,
+              "trait_positive": "W",
+              "OR_individual_vs_flower": 1.8819498362329583,
+              "conditional_block_bootstrap_95": [
+                0.9367157262081043,
+                4.2999628642392995
+              ],
+              "bootstrap_defined": 9999,
+              "conditional_permutation_p_two_sided": 0.0099,
+              "scope": "within block association conditional on trait and hierarchy margins; not phylogenetic regression or causal effect. Informative blocks only; genus/family bootstrap conditional on sampled species."
+            }
+          },
+          "growth": {
+            "genus": {
+              "status": "exploratory",
+              "complete_species": 2608,
+              "informative_species": 1534,
+              "informative_blocks": 10,
+              "individual_count": 1022,
+              "flower_count": 1586,
+              "trait_positive": "W",
+              "OR_individual_vs_flower": 1.1297870855703478,
+              "conditional_block_bootstrap_95": [
+                0.35348954428240953,
+                3.354136512876908
+              ],
+              "bootstrap_defined": 9997,
+              "conditional_permutation_p_two_sided": 0.8312,
+              "scope": "within block association conditional on trait and hierarchy margins; not phylogenetic regression or causal effect. Informative blocks only; genus/family bootstrap conditional on sampled species."
+            },
+            "family": {
+              "status": "exploratory",
+              "complete_species": 2608,
+              "informative_species": 1824,
+              "informative_blocks": 8,
+              "individual_count": 1022,
+              "flower_count": 1586,
+              "trait_positive": "W",
+              "OR_individual_vs_flower": 2.063164234805003,
+              "conditional_block_bootstrap_95": [
+                0.8103215053120998,
+                6.232595270124841
+              ],
+              "bootstrap_defined": 9994,
+              "conditional_permutation_p_two_sided": 0.0131,
+              "scope": "within block association conditional on trait and hierarchy margins; not phylogenetic regression or causal effect. Informative blocks only; genus/family bootstrap conditional on sampled species."
+            }
+          },
+          "wood_explicit": {
+            "genus": {
+              "status": "exploratory",
+              "complete_species": 831,
+              "informative_species": 209,
+              "informative_blocks": 7,
+              "individual_count": 487,
+              "flower_count": 344,
+              "trait_positive": "W",
+              "OR_individual_vs_flower": 1.460398427329109,
+              "conditional_block_bootstrap_95": [
+                0.1632493428559207,
+                6.44256678493483
+              ],
+              "bootstrap_defined": 9968,
+              "conditional_permutation_p_two_sided": 0.3446,
+              "scope": "within block association conditional on trait and hierarchy margins; not phylogenetic regression or causal effect. Informative blocks only; genus/family bootstrap conditional on sampled species."
+            },
+            "family": {
+              "status": "exploratory",
+              "complete_species": 831,
+              "informative_species": 289,
+              "informative_blocks": 8,
+              "individual_count": 487,
+              "flower_count": 344,
+              "trait_positive": "W",
+              "OR_individual_vs_flower": 1.4131917425510032,
+              "conditional_block_bootstrap_95": [
+                0.277457332187996,
+                3.7287581273583186
+              ],
+              "bootstrap_defined": 9999,
+              "conditional_permutation_p_two_sided": 0.3341,
+              "scope": "within block association conditional on trait and hierarchy margins; not phylogenetic regression or causal effect. Informative blocks only; genus/family bootstrap conditional on sampled species."
+            }
+          },
+          "annual": {
+            "genus": {
+              "status": "exploratory",
+              "complete_species": 1802,
+              "informative_species": 964,
+              "informative_blocks": 9,
+              "individual_count": 706,
+              "flower_count": 1096,
+              "trait_positive": "annual",
+              "OR_individual_vs_flower": 0.247109315663213,
+              "conditional_block_bootstrap_95": [
+                0.025883755195917537,
+                1.6033686701614185
+              ],
+              "bootstrap_defined": 9960,
+              "conditional_permutation_p_two_sided": 0.003,
+              "scope": "within block association conditional on trait and hierarchy margins; not phylogenetic regression or causal effect. Informative blocks only; genus/family bootstrap conditional on sampled species."
+            },
+            "family": {
+              "status": "exploratory",
+              "complete_species": 1802,
+              "informative_species": 1400,
+              "informative_blocks": 10,
+              "individual_count": 706,
+              "flower_count": 1096,
+              "trait_positive": "annual",
+              "OR_individual_vs_flower": 0.3591322857735428,
+              "conditional_block_bootstrap_95": [
+                0.08606093042608687,
+                1.5956028892149172
+              ],
+              "bootstrap_defined": 9990,
+              "conditional_permutation_p_two_sided": 0.0135,
+              "scope": "within block association conditional on trait and hierarchy margins; not phylogenetic regression or causal effect. Informative blocks only; genus/family bootstrap conditional on sampled species."
+            }
+          }
+        },
+        "mixed_sex_only": {
+          "wood": {
+            "genus": {
+              "status": "coverage_gate",
+              "complete_species": 253,
+              "informative_blocks": 1
+            },
+            "family": {
+              "status": "coverage_gate",
+              "complete_species": 253,
+              "informative_blocks": 2
+            }
+          },
+          "growth": {
+            "genus": {
+              "status": "coverage_gate",
+              "complete_species": 196,
+              "informative_blocks": 0
+            },
+            "family": {
+              "status": "coverage_gate",
+              "complete_species": 196,
+              "informative_blocks": 1
+            }
+          },
+          "wood_explicit": {
+            "genus": {
+              "status": "coverage_gate",
+              "complete_species": 124,
+              "informative_blocks": 1
+            },
+            "family": {
+              "status": "coverage_gate",
+              "complete_species": 124,
+              "informative_blocks": 2
+            }
+          },
+          "annual": {
+            "genus": {
+              "status": "coverage_gate",
+              "complete_species": 113,
+              "informative_blocks": 1
+            },
+            "family": {
+              "status": "coverage_gate",
+              "complete_species": 113,
+              "informative_blocks": 2
+            }
+          }
+        },
+        "pure_single_sex_only": {
+          "wood": {
+            "genus": {
+              "status": "exploratory",
+              "complete_species": 2741,
+              "informative_species": 1558,
+              "informative_blocks": 9,
+              "individual_count": 1095,
+              "flower_count": 1646,
+              "trait_positive": "W",
+              "OR_individual_vs_flower": 2.207838140126705,
+              "conditional_block_bootstrap_95": [
+                0.6755693139418779,
+                7.750563030814093
+              ],
+              "bootstrap_defined": 9993,
+              "conditional_permutation_p_two_sided": 0.0104,
+              "scope": "within block association conditional on trait and hierarchy margins; not phylogenetic regression or causal effect. Informative blocks only; genus/family bootstrap conditional on sampled species."
+            },
+            "family": {
+              "status": "exploratory",
+              "complete_species": 2741,
+              "informative_species": 1931,
+              "informative_blocks": 9,
+              "individual_count": 1095,
+              "flower_count": 1646,
+              "trait_positive": "W",
+              "OR_individual_vs_flower": 2.0876029893549726,
+              "conditional_block_bootstrap_95": [
+                1.002026111735666,
+                6.378266456765225
+              ],
+              "bootstrap_defined": 9994,
+              "conditional_permutation_p_two_sided": 0.0043,
+              "scope": "within block association conditional on trait and hierarchy margins; not phylogenetic regression or causal effect. Informative blocks only; genus/family bootstrap conditional on sampled species."
+            }
+          },
+          "growth": {
+            "genus": {
+              "status": "exploratory",
+              "complete_species": 2412,
+              "informative_species": 1469,
+              "informative_blocks": 8,
+              "individual_count": 916,
+              "flower_count": 1496,
+              "trait_positive": "W",
+              "OR_individual_vs_flower": 1.4051097427755057,
+              "conditional_block_bootstrap_95": [
+                0.42909044776969973,
+                5.206386687726271
+              ],
+              "bootstrap_defined": 9966,
+              "conditional_permutation_p_two_sided": 0.3768,
+              "scope": "within block association conditional on trait and hierarchy margins; not phylogenetic regression or causal effect. Informative blocks only; genus/family bootstrap conditional on sampled species."
+            },
+            "family": {
+              "status": "exploratory",
+              "complete_species": 2412,
+              "informative_species": 1746,
+              "informative_blocks": 6,
+              "individual_count": 916,
+              "flower_count": 1496,
+              "trait_positive": "W",
+              "OR_individual_vs_flower": 2.334031536746468,
+              "conditional_block_bootstrap_95": [
+                0.7666095847222059,
+                8.5982960080433
+              ],
+              "bootstrap_defined": 9836,
+              "conditional_permutation_p_two_sided": 0.0094,
+              "scope": "within block association conditional on trait and hierarchy margins; not phylogenetic regression or causal effect. Informative blocks only; genus/family bootstrap conditional on sampled species."
+            }
+          },
+          "wood_explicit": {
+            "genus": {
+              "status": "coverage_gate",
+              "complete_species": 707,
+              "informative_blocks": 4
+            },
+            "family": {
+              "status": "exploratory",
+              "complete_species": 707,
+              "informative_species": 254,
+              "informative_blocks": 6,
+              "individual_count": 404,
+              "flower_count": 303,
+              "trait_positive": "W",
+              "OR_individual_vs_flower": 1.7140369407350449,
+              "conditional_block_bootstrap_95": [
+                0.5592323921273953,
+                5.426917510853836
+              ],
+              "bootstrap_defined": 9161,
+              "conditional_permutation_p_two_sided": 0.206,
+              "scope": "within block association conditional on trait and hierarchy margins; not phylogenetic regression or causal effect. Informative blocks only; genus/family bootstrap conditional on sampled species."
+            }
+          },
+          "annual": {
+            "genus": {
+              "status": "exploratory",
+              "complete_species": 1689,
+              "informative_species": 915,
+              "informative_blocks": 7,
+              "individual_count": 649,
+              "flower_count": 1040,
+              "trait_positive": "annual",
+              "OR_individual_vs_flower": 0.17449378677840252,
+              "conditional_block_bootstrap_95": [
+                0.015748992796972283,
+                1.2408519153802173
+              ],
+              "bootstrap_defined": 9816,
+              "conditional_permutation_p_two_sided": 0.0006,
+              "scope": "within block association conditional on trait and hierarchy margins; not phylogenetic regression or causal effect. Informative blocks only; genus/family bootstrap conditional on sampled species."
+            },
+            "family": {
+              "status": "exploratory",
+              "complete_species": 1689,
+              "informative_species": 1346,
+              "informative_blocks": 8,
+              "individual_count": 649,
+              "flower_count": 1040,
+              "trait_positive": "annual",
+              "OR_individual_vs_flower": 0.29822101025657016,
+              "conditional_block_bootstrap_95": [
+                0.0519872639437857,
+                1.287402910928555
+              ],
+              "bootstrap_defined": 9963,
+              "conditional_permutation_p_two_sided": 0.0063,
+              "scope": "within block association conditional on trait and hierarchy margins; not phylogenetic regression or causal effect. Informative blocks only; genus/family bootstrap conditional on sampled species."
+            }
+          }
+        }
+      }
+    },
+    "all_exact_names_sensitivity": {
+      "qc": {
+        "source_rows": 25121,
+        "eligible_angiosperm_rows": 24138,
+        "accepted_only": false,
+        "unresolved_or_polymorphic_species": 219,
+        "conflicting_species": 1,
+        "species": 10474,
+        "state_counts": {
+          "H": 5764,
+          "M": 2394,
+          "D": 1762,
+          "GD": 244,
+          "AM": 183,
+          "PD": 85,
+          "AD": 24,
+          "GM": 13,
+          "PM": 5
+        },
+        "traits_nonmissing": {
+          "wood": 7770,
+          "growth": 7141,
+          "wood_explicit": 1532,
+          "annual": 4085
+        }
+      },
+      "wang_overlap": 7840,
+      "coarse_agreement": 7547,
+      "fine_by_coarse": {
+        "D": {
+          "AD": 17,
+          "AM": 2,
+          "D": 1346,
+          "GD": 150,
+          "GM": 0,
+          "H": 13,
+          "M": 11,
+          "PD": 68,
+          "PM": 0
+        },
+        "H": {
+          "AD": 0,
+          "AM": 86,
+          "D": 58,
+          "GD": 36,
+          "GM": 10,
+          "H": 3891,
+          "M": 3,
+          "PD": 5,
+          "PM": 2
+        },
+        "M": {
+          "AD": 0,
+          "AM": 65,
+          "D": 27,
+          "GD": 1,
+          "GM": 1,
+          "H": 39,
+          "M": 2006,
+          "PD": 0,
+          "PM": 3
+        }
+      },
+      "tests": {
+        "all_hierarchies": {
+          "wood": {
+            "genus": {
+              "status": "exploratory",
+              "complete_species": 3258,
+              "informative_species": 1727,
+              "informative_blocks": 12,
+              "individual_count": 1406,
+              "flower_count": 1852,
+              "trait_positive": "W",
+              "OR_individual_vs_flower": 1.5756325492171068,
+              "conditional_block_bootstrap_95": [
+                0.5826682175547069,
+                4.147251737626848
+              ],
+              "bootstrap_defined": 9999,
+              "conditional_permutation_p_two_sided": 0.0983,
+              "scope": "within block association conditional on trait and hierarchy margins; not phylogenetic regression or causal effect. Informative blocks only; genus/family bootstrap conditional on sampled species."
+            },
+            "family": {
+              "status": "exploratory",
+              "complete_species": 3258,
+              "informative_species": 2153,
+              "informative_blocks": 11,
+              "individual_count": 1406,
+              "flower_count": 1852,
+              "trait_positive": "W",
+              "OR_individual_vs_flower": 2.022402862631181,
+              "conditional_block_bootstrap_95": [
+                0.9902647302132425,
+                5.687174868521245
+              ],
+              "bootstrap_defined": 9999,
+              "conditional_permutation_p_two_sided": 0.0015,
+              "scope": "within block association conditional on trait and hierarchy margins; not phylogenetic regression or causal effect. Informative blocks only; genus/family bootstrap conditional on sampled species."
+            }
+          },
+          "growth": {
+            "genus": {
+              "status": "exploratory",
+              "complete_species": 2851,
+              "informative_species": 1626,
+              "informative_blocks": 10,
+              "individual_count": 1171,
+              "flower_count": 1680,
+              "trait_positive": "W",
+              "OR_individual_vs_flower": 1.1512042597853211,
+              "conditional_block_bootstrap_95": [
+                0.4386691173577917,
+                3.176052004593711
+              ],
+              "bootstrap_defined": 9999,
+              "conditional_permutation_p_two_sided": 0.7248,
+              "scope": "within block association conditional on trait and hierarchy margins; not phylogenetic regression or causal effect. Informative blocks only; genus/family bootstrap conditional on sampled species."
+            },
+            "family": {
+              "status": "exploratory",
+              "complete_species": 2851,
+              "informative_species": 1950,
+              "informative_blocks": 8,
+              "individual_count": 1171,
+              "flower_count": 1680,
+              "trait_positive": "W",
+              "OR_individual_vs_flower": 2.2180235728691464,
+              "conditional_block_bootstrap_95": [
+                0.9039991471110436,
+                8.414884756820241
+              ],
+              "bootstrap_defined": 9996,
+              "conditional_permutation_p_two_sided": 0.0027,
+              "scope": "within block association conditional on trait and hierarchy margins; not phylogenetic regression or causal effect. Informative blocks only; genus/family bootstrap conditional on sampled species."
+            }
+          },
+          "wood_explicit": {
+            "genus": {
+              "status": "exploratory",
+              "complete_species": 884,
+              "informative_species": 219,
+              "informative_blocks": 7,
+              "individual_count": 519,
+              "flower_count": 365,
+              "trait_positive": "W",
+              "OR_individual_vs_flower": 1.4926773827388164,
+              "conditional_block_bootstrap_95": [
+                0.19992347426822266,
+                6.751851010131215
+              ],
+              "bootstrap_defined": 9991,
+              "conditional_permutation_p_two_sided": 0.3372,
+              "scope": "within block association conditional on trait and hierarchy margins; not phylogenetic regression or causal effect. Informative blocks only; genus/family bootstrap conditional on sampled species."
+            },
+            "family": {
+              "status": "exploratory",
+              "complete_species": 884,
+              "informative_species": 302,
+              "informative_blocks": 8,
+              "individual_count": 519,
+              "flower_count": 365,
+              "trait_positive": "W",
+              "OR_individual_vs_flower": 1.5306191489229726,
+              "conditional_block_bootstrap_95": [
+                0.4166800597717464,
+                4.132682641027936
+              ],
+              "bootstrap_defined": 9999,
+              "conditional_permutation_p_two_sided": 0.244,
+              "scope": "within block association conditional on trait and hierarchy margins; not phylogenetic regression or causal effect. Informative blocks only; genus/family bootstrap conditional on sampled species."
+            }
+          },
+          "annual": {
+            "genus": {
+              "status": "exploratory",
+              "complete_species": 1994,
+              "informative_species": 1029,
+              "informative_blocks": 10,
+              "individual_count": 825,
+              "flower_count": 1169,
+              "trait_positive": "annual",
+              "OR_individual_vs_flower": 0.20386781342718405,
+              "conditional_block_bootstrap_95": [
+                0.019950671416826524,
+                1.0329179542460176
+              ],
+              "bootstrap_defined": 9944,
+              "conditional_permutation_p_two_sided": 0.0006,
+              "scope": "within block association conditional on trait and hierarchy margins; not phylogenetic regression or causal effect. Informative blocks only; genus/family bootstrap conditional on sampled species."
+            },
+            "family": {
+              "status": "exploratory",
+              "complete_species": 1994,
+              "informative_species": 1498,
+              "informative_blocks": 10,
+              "individual_count": 825,
+              "flower_count": 1169,
+              "trait_positive": "annual",
+              "OR_individual_vs_flower": 0.3037133426860847,
+              "conditional_block_bootstrap_95": [
+                0.07328267050610819,
+                1.1913818254941797
+              ],
+              "bootstrap_defined": 9992,
+              "conditional_permutation_p_two_sided": 0.0049,
+              "scope": "within block association conditional on trait and hierarchy margins; not phylogenetic regression or causal effect. Informative blocks only; genus/family bootstrap conditional on sampled species."
+            }
+          }
+        },
+        "mixed_sex_only": {
+          "wood": {
+            "genus": {
+              "status": "coverage_gate",
+              "complete_species": 317,
+              "informative_blocks": 1
+            },
+            "family": {
+              "status": "coverage_gate",
+              "complete_species": 317,
+              "informative_blocks": 2
+            }
+          },
+          "growth": {
+            "genus": {
+              "status": "coverage_gate",
+              "complete_species": 261,
+              "informative_blocks": 0
+            },
+            "family": {
+              "status": "coverage_gate",
+              "complete_species": 261,
+              "informative_blocks": 1
+            }
+          },
+          "wood_explicit": {
+            "genus": {
+              "status": "coverage_gate",
+              "complete_species": 135,
+              "informative_blocks": 1
+            },
+            "family": {
+              "status": "coverage_gate",
+              "complete_species": 135,
+              "informative_blocks": 2
+            }
+          },
+          "annual": {
+            "genus": {
+              "status": "coverage_gate",
+              "complete_species": 169,
+              "informative_blocks": 1
+            },
+            "family": {
+              "status": "coverage_gate",
+              "complete_species": 169,
+              "informative_blocks": 2
+            }
+          }
+        },
+        "pure_single_sex_only": {
+          "wood": {
+            "genus": {
+              "status": "exploratory",
+              "complete_species": 2941,
+              "informative_species": 1585,
+              "informative_blocks": 9,
+              "individual_count": 1249,
+              "flower_count": 1692,
+              "trait_positive": "W",
+              "OR_individual_vs_flower": 1.715319542881577,
+              "conditional_block_bootstrap_95": [
+                0.5814426969572885,
+                5.96299175278547
+              ],
+              "bootstrap_defined": 9998,
+              "conditional_permutation_p_two_sided": 0.0649,
+              "scope": "within block association conditional on trait and hierarchy margins; not phylogenetic regression or causal effect. Informative blocks only; genus/family bootstrap conditional on sampled species."
+            },
+            "family": {
+              "status": "exploratory",
+              "complete_species": 2941,
+              "informative_species": 1993,
+              "informative_blocks": 9,
+              "individual_count": 1249,
+              "flower_count": 1692,
+              "trait_positive": "W",
+              "OR_individual_vs_flower": 2.0428152306718426,
+              "conditional_block_bootstrap_95": [
+                0.8951894771059845,
+                7.540959040959041
+              ],
+              "bootstrap_defined": 9995,
+              "conditional_permutation_p_two_sided": 0.0034,
+              "scope": "within block association conditional on trait and hierarchy margins; not phylogenetic regression or causal effect. Informative blocks only; genus/family bootstrap conditional on sampled species."
+            }
+          },
+          "growth": {
+            "genus": {
+              "status": "exploratory",
+              "complete_species": 2590,
+              "informative_species": 1495,
+              "informative_blocks": 8,
+              "individual_count": 1058,
+              "flower_count": 1532,
+              "trait_positive": "W",
+              "OR_individual_vs_flower": 1.1052561824880909,
+              "conditional_block_bootstrap_95": [
+                0.37685167235536204,
+                3.7566284930744054
+              ],
+              "bootstrap_defined": 9995,
+              "conditional_permutation_p_two_sided": 0.8333,
+              "scope": "within block association conditional on trait and hierarchy margins; not phylogenetic regression or causal effect. Informative blocks only; genus/family bootstrap conditional on sampled species."
+            },
+            "family": {
+              "status": "exploratory",
+              "complete_species": 2590,
+              "informative_species": 1803,
+              "informative_blocks": 6,
+              "individual_count": 1058,
+              "flower_count": 1532,
+              "trait_positive": "W",
+              "OR_individual_vs_flower": 2.1864394428949065,
+              "conditional_block_bootstrap_95": [
+                0.7638236891121909,
+                12.226288862652499
+              ],
+              "bootstrap_defined": 9835,
+              "conditional_permutation_p_two_sided": 0.0086,
+              "scope": "within block association conditional on trait and hierarchy margins; not phylogenetic regression or causal effect. Informative blocks only; genus/family bootstrap conditional on sampled species."
+            }
+          },
+          "wood_explicit": {
+            "genus": {
+              "status": "coverage_gate",
+              "complete_species": 749,
+              "informative_blocks": 4
+            },
+            "family": {
+              "status": "exploratory",
+              "complete_species": 749,
+              "informative_species": 259,
+              "informative_blocks": 6,
+              "individual_count": 432,
+              "flower_count": 317,
+              "trait_positive": "W",
+              "OR_individual_vs_flower": 1.8812030080628697,
+              "conditional_block_bootstrap_95": [
+                0.3645006627284777,
+                6.152692690613912
+              ],
+              "bootstrap_defined": 9840,
+              "conditional_permutation_p_two_sided": 0.1375,
+              "scope": "within block association conditional on trait and hierarchy margins; not phylogenetic regression or causal effect. Informative blocks only; genus/family bootstrap conditional on sampled species."
+            }
+          },
+          "annual": {
+            "genus": {
+              "status": "exploratory",
+              "complete_species": 1825,
+              "informative_species": 926,
+              "informative_blocks": 8,
+              "individual_count": 763,
+              "flower_count": 1062,
+              "trait_positive": "annual",
+              "OR_individual_vs_flower": 0.14809045570928248,
+              "conditional_block_bootstrap_95": [
+                0.013621604498297298,
+                0.8560248925888144
+              ],
+              "bootstrap_defined": 9761,
+              "conditional_permutation_p_two_sided": 0.0003,
+              "scope": "within block association conditional on trait and hierarchy margins; not phylogenetic regression or causal effect. Informative blocks only; genus/family bootstrap conditional on sampled species."
+            },
+            "family": {
+              "status": "exploratory",
+              "complete_species": 1825,
+              "informative_species": 1388,
+              "informative_blocks": 8,
+              "individual_count": 763,
+              "flower_count": 1062,
+              "trait_positive": "annual",
+              "OR_individual_vs_flower": 0.26147581933544234,
+              "conditional_block_bootstrap_95": [
+                0.0466850104442661,
+                1.126629707523207
+              ],
+              "bootstrap_defined": 9968,
+              "conditional_permutation_p_two_sided": 0.0014,
+              "scope": "within block association conditional on trait and hierarchy margins; not phylogenetic regression or causal effect. Informative blocks only; genus/family bootstrap conditional on sampled species."
+            }
+          }
+        }
+      }
+    }
+  }
+}
