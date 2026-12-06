@@ -1,0 +1,33 @@
+name: v85 within-study reproductive direction uncertainty audit
+on:
+  push:
+    branches: [research/sex-function-transition-v68-20261127]
+    paths:
+      - scripts/quality_stage_direction_v85.py
+      - .github/workflows/quality-stage-v85.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  quality-stage:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install pandas==2.2.3 scipy==1.15.3 xlrd==2.0.1
+      - run: python scripts/quality_stage_direction_v85.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: quality-v85-direction-audit
+          path: analysis_results_quality_v85/
+  polemonium-summary:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          node scripts/polemonium_factorial_summary_v84.js > /tmp/v84.json
+          diff -u data/2026-12-06_polemonium_factorial_summary_v84.json /tmp/v84.json
