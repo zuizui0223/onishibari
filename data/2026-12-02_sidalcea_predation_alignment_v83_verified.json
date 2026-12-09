@@ -1,0 +1,432 @@
+{
+  "run": 46840291878,
+  "source_hashes": {
+    "weevil_predation_SIDCAM_final.xlsx": "5b67e5c6b04810b17d09357025acf0cf38c4360795c4d5131bf4b114bea078a9",
+    "Seed_predation_SIDCAM.Rmd": "c8aeffebf6e897c354a72f005dba7066bc15399f4e352a9bce3793593ac186a8",
+    "README_seed_predation.Rmd": "fe852f9a780c648066b96d65c3f373e6d2ed7f5e3b8e7ba5f5aee4fd4e4f68c5"
+  },
+  "pollination_hashes": {
+    "SIDCAM_pollinator_publication_data.xlsx": "814563b0f99ee922e53e770b9ca5f147937390b0963cc3d2d82e992cfc11ae23",
+    "SIDCAM_pollinator_publication_PDF.Rmd": "20c60d38b5b68bb62868fe051cb75262307ad81fac38b5e8f54fb66537243bf4",
+    "README.md": "79844874e7f6f8eae2bde887dd8161565da156a2b723440f7151c6ab37af84f3"
+  },
+  "qc": {
+    "rows": 1014,
+    "valid_counts": 1007,
+    "excluded": 7,
+    "sex_labels": {
+      "Hermaphrodite": 530,
+      "Female": 484
+    },
+    "positive_predation_rows": 450,
+    "exclusive_closure_all_rows": 546,
+    "exclusive_closure_positive_predation_rows": 1,
+    "inclusive_closure_positive_predation_rows": 443,
+    "duplicate_composite_fruit_keys": 0,
+    "harvest_year_records": {
+      "2024": 927,
+      "2025": 80
+    }
+  },
+  "predation_all_complete": {
+    "sites": 28,
+    "mean_rates": {
+      "F_predated": 0.18945425235213628,
+      "H_predated": 0.23379644010786213,
+      "F_developed": 0.4386480332752642,
+      "H_developed": 0.4950886972462935
+    },
+    "predation_gap_HminusF": {
+      "mean": 0.044342187755725855,
+      "site_bootstrap_95": [
+        0.0035726959127569797,
+        0.084372010617986
+      ],
+      "positive": 17,
+      "negative": 7,
+      "zero": 4
+    },
+    "developed_gap_FminusH": {
+      "mean": -0.05644066397102936,
+      "site_bootstrap_95": [
+        -0.10256842965057475,
+        -0.0059299039307086155
+      ],
+      "positive": 10,
+      "negative": 18,
+      "zero": 0
+    }
+  },
+  "predation_exclusive_closure_sensitivity": {
+    "sites": 27,
+    "mean_rates": {
+      "F_predated": 0,
+      "H_predated": 0.0007880220646178092,
+      "F_developed": 0.29969710980214614,
+      "H_developed": 0.3295303369918957
+    },
+    "predation_gap_HminusF": {
+      "mean": 0.0007880220646178092,
+      "site_bootstrap_95": [
+        0,
+        0.002364066193853428
+      ],
+      "positive": 1,
+      "negative": 0,
+      "zero": 26
+    },
+    "developed_gap_FminusH": {
+      "mean": -0.029833227189749546,
+      "site_bootstrap_95": [
+        -0.08123847925372583,
+        0.018556996078703626
+      ],
+      "positive": 9,
+      "negative": 14,
+      "zero": 4
+    },
+    "hypothetical_addback_equal_fraction": {
+      "0": {
+        "mean": -0.029833227189749546,
+        "site_bootstrap_95": [
+          -0.08010399880278866,
+          0.019377373321756854
+        ],
+        "positive": 9,
+        "negative": 14,
+        "zero": 4
+      },
+      "0.25": {
+        "mean": -0.030030232705904006,
+        "site_bootstrap_95": [
+          -0.08042059698556273,
+          0.019265984890771422
+        ],
+        "positive": 9,
+        "negative": 14,
+        "zero": 4
+      },
+      "0.5": {
+        "mean": -0.030227238222058455,
+        "site_bootstrap_95": [
+          -0.08078296294033521,
+          0.019196499672325475
+        ],
+        "positive": 9,
+        "negative": 14,
+        "zero": 4
+      },
+      "0.75": {
+        "mean": -0.030424243738212904,
+        "site_bootstrap_95": [
+          -0.08096780881303976,
+          0.019152288749653162
+        ],
+        "positive": 9,
+        "negative": 14,
+        "zero": 4
+      },
+      "1.0": {
+        "mean": -0.03062124925436736,
+        "site_bootstrap_95": [
+          -0.08124974063510204,
+          0.019152288749653162
+        ],
+        "positive": 9,
+        "negative": 14,
+        "zero": 4
+      }
+    },
+    "scenario_interpretation": "k fraction of recorded predated ovules added to developed count; equal k across sexes; no causal no-predator estimate",
+    "fertilized_proxy_denominator_sensitivity": {
+      "sites": 26,
+      "HminusF": {
+        "mean": 0.0021367521367521365,
+        "site_bootstrap_95": [
+          0,
+          0.00641025641025641
+        ],
+        "positive": 1,
+        "negative": 0,
+        "zero": 25
+      }
+    }
+  },
+  "author_denominator_accounting": {
+    "sites": 28,
+    "invalid_author_counts": 0,
+    "point": {
+      "fertilized_F": 0.5548206815998978,
+      "fertilized_H": 0.6023489197751278,
+      "unpredated_fertilized_F": 0.3653664292477615,
+      "unpredated_fertilized_H": 0.3685524796672656,
+      "predated_per_ovule_F": 0.18945425235213625,
+      "predated_per_ovule_H": 0.2337964401078621,
+      "FminusH_before_predation": -0.04752823817523,
+      "FminusH_after_predation": -0.003186050419504094,
+      "amplification_RD": 0.04434218775572585,
+      "escape_F": 0.6585306593009109,
+      "escape_H": 0.6118587874364507,
+      "escape_FminusH": 0.0466718718644602,
+      "initial_F_over_H": 0.9210951715610721,
+      "escape_F_over_H": 1.0762788290742782,
+      "remaining_F_over_H": 0.9913552327137223
+    },
+    "site_bootstrap": {
+      "fertilized_F": {
+        "95": [
+          0.5057328217348666,
+          0.6032099637394027
+        ],
+        "n_defined": 9999
+      },
+      "fertilized_H": {
+        "95": [
+          0.542980870132239,
+          0.6556373799354449
+        ],
+        "n_defined": 9999
+      },
+      "unpredated_fertilized_F": {
+        "95": [
+          0.28203220500079557,
+          0.4525618314525838
+        ],
+        "n_defined": 9999
+      },
+      "unpredated_fertilized_H": {
+        "95": [
+          0.27907877835485756,
+          0.4598014603830879
+        ],
+        "n_defined": 9999
+      },
+      "predated_per_ovule_F": {
+        "95": [
+          0.129742935124719,
+          0.25291261671742515
+        ],
+        "n_defined": 9999
+      },
+      "predated_per_ovule_H": {
+        "95": [
+          0.16225970224730482,
+          0.31084570890380187
+        ],
+        "n_defined": 9999
+      },
+      "FminusH_before_predation": {
+        "95": [
+          -0.09531936809596031,
+          0.002232326420444149
+        ],
+        "n_defined": 9999
+      },
+      "FminusH_after_predation": {
+        "95": [
+          -0.045012448303613894,
+          0.03622671732728807
+        ],
+        "n_defined": 9999
+      },
+      "amplification_RD": {
+        "95": [
+          0.0032680028582597227,
+          0.08498691980227789
+        ],
+        "n_defined": 9999
+      },
+      "escape_F": {
+        "95": [
+          0.5334639277054766,
+          0.7719156635914177
+        ],
+        "n_defined": 9999
+      },
+      "escape_H": {
+        "95": [
+          0.4807250751740113,
+          0.7357066849511926
+        ],
+        "n_defined": 9999
+      },
+      "escape_FminusH": {
+        "95": [
+          -0.010294445124644872,
+          0.1017104915502105
+        ],
+        "n_defined": 9999
+      },
+      "initial_F_over_H": {
+        "95": [
+          0.848137441832298,
+          1.0039704670786416
+        ],
+        "n_defined": 9999
+      },
+      "escape_F_over_H": {
+        "95": [
+          0.9841524405925156,
+          1.1872732643524697
+        ],
+        "n_defined": 9999
+      },
+      "remaining_F_over_H": {
+        "95": [
+          0.8866539530754927,
+          1.1123634561537012
+        ],
+        "n_defined": 9999
+      }
+    },
+    "paired_fertilized_proxy_positive_sites": 28,
+    "count_Fadvantage_before": 8,
+    "count_Fadvantage_after": 17,
+    "H_to_F_advantage_after_accounting": 9,
+    "F_to_H_advantage_after_accounting": 0,
+    "scope": "author-defined fertilized-class count minus recorded predation. Exact descriptive accounting, not viable seeds, observed prior/post individual transitions, or causal no-predator effect. No multiplication with v79.",
+    "site_equal_predation_given_fertilized_proxy": {
+      "F": 0.3680627396681469,
+      "H": 0.4037957659802589,
+      "HminusF": {
+        "mean": 0.035733026312111886,
+        "site_bootstrap_95": [
+          -0.023786781609269326,
+          0.09308262352567488
+        ],
+        "positive": 15,
+        "negative": 9,
+        "zero": 4
+      }
+    }
+  },
+  "joins": {
+    "predation_sites": 28,
+    "pollination_open_sites": 20,
+    "same_code_sites": 20,
+    "same_code_and_name_sites": 20,
+    "same_code_name_and_overlapping_year_sites": 19,
+    "pollination_initiation_years": {
+      "2024": 290
+    }
+  },
+  "alignment_code_only": {
+    "sites": 20,
+    "pollination_gap": {
+      "mean": 0.05295734969812268,
+      "site_bootstrap_95": [
+        -0.035542383793822754,
+        0.14192573534065017
+      ],
+      "positive": 13,
+      "negative": 7,
+      "zero": 0
+    },
+    "developed_gap": {
+      "mean": 0.026504810875940577,
+      "site_bootstrap_95": [
+        -0.028201433528216177,
+        0.08260450867329812
+      ],
+      "positive": 11,
+      "negative": 8,
+      "zero": 1
+    },
+    "predation_gap": {
+      "mean": 0.05098859688601669,
+      "site_bootstrap_95": [
+        -0.00619355093074751,
+        0.1068242383596307
+      ],
+      "positive": 12,
+      "negative": 6,
+      "zero": 2
+    },
+    "sign_table": {
+      "both_favor_F": 5,
+      "both_favor_H": 1,
+      "opposed_directions": 11,
+      "one_or_both_zero": 3
+    },
+    "rho_open_developed_vs_predation": {
+      "n": 20,
+      "rho": -0.4302369616028681,
+      "site_label_permutation_p_two_sided": 0.0615,
+      "scope": "exploratory exchangeable-site permutation; spatial/temporal dependence not addressed"
+    },
+    "rho_open_pollinated_vs_predation": {
+      "n": 20,
+      "rho": -0.3550207095743947,
+      "site_label_permutation_p_two_sided": 0.1267,
+      "scope": "exploratory exchangeable-site permutation; spatial/temporal dependence not addressed"
+    },
+    "scope": "different samples and possibly collection periods; association of site-level sex differences only. No multiplication or individual stage tracking."
+  },
+  "alignment_code_and_name": {
+    "sites": 20,
+    "pollination_gap": {
+      "mean": 0.05295734969812268,
+      "site_bootstrap_95": [
+        -0.035542383793822754,
+        0.14192573534065017
+      ],
+      "positive": 13,
+      "negative": 7,
+      "zero": 0
+    },
+    "developed_gap": {
+      "mean": 0.026504810875940577,
+      "site_bootstrap_95": [
+        -0.028201433528216177,
+        0.08260450867329812
+      ],
+      "positive": 11,
+      "negative": 8,
+      "zero": 1
+    },
+    "predation_gap": {
+      "mean": 0.05098859688601669,
+      "site_bootstrap_95": [
+        -0.00619355093074751,
+        0.1068242383596307
+      ],
+      "positive": 12,
+      "negative": 6,
+      "zero": 2
+    },
+    "sign_table": {
+      "both_favor_F": 5,
+      "both_favor_H": 1,
+      "opposed_directions": 11,
+      "one_or_both_zero": 3
+    },
+    "rho_open_developed_vs_predation": {
+      "n": 20,
+      "rho": -0.4302369616028681,
+      "site_label_permutation_p_two_sided": 0.0615,
+      "scope": "exploratory exchangeable-site permutation; spatial/temporal dependence not addressed"
+    },
+    "rho_open_pollinated_vs_predation": {
+      "n": 20,
+      "rho": -0.3550207095743947,
+      "site_label_permutation_p_two_sided": 0.1267,
+      "scope": "exploratory exchangeable-site permutation; spatial/temporal dependence not addressed"
+    },
+    "scope": "different samples and possibly collection periods; association of site-level sex differences only. No multiplication or individual stage tracking."
+  },
+  "author_matched_same_code_name": {
+    "sites": 20,
+    "pollination_developed_gap_vs_predation_gap": {
+      "n": 20,
+      "rho": -0.4302369616028681,
+      "site_label_permutation_p_two_sided": 0.0615,
+      "scope": "exploratory exchangeable-site permutation; spatial/temporal dependence not addressed"
+    },
+    "pollination_gap_vs_unpredated_fertilized_gap": {
+      "n": 20,
+      "rho": -0.2045112781954887,
+      "site_label_permutation_p_two_sided": 0.3952,
+      "scope": "exploratory exchangeable-site permutation; spatial/temporal dependence not addressed"
+    }
+  }
+}

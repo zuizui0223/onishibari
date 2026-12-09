@@ -1,0 +1,365 @@
+{
+  "checks": 48,
+  "interior_cases": 31,
+  "finite_difference_checks": 31,
+  "assumptions": "annual reproductive adults with density-regulated recruitment into fixed adult census; maternal dominant nuclear male sterility, independent dominant autosomal pistil-loss modifier, random outcrossing, fixed seed-stage self fraction, three route-specific constant germination and dormant survival; no adult overlap, CMS, seed aging, variable environment or realized natural field fit",
+  "table_anchor": "Richards et al. 2026, 10.1093/aobpla/plag031, Table 1; scarified, no chilling: 17/120 F vs 37/120 H. A=3 and t=.3 are hypothetical; species likely cytonuclear, not fitted by nuclear model.",
+  "female_invasion_survival_boundary_A3": 0.8143995278843317,
+  "common_survival_scenarios": [
+    {
+      "parameters": {
+        "A": 3,
+        "t": 0.3,
+        "routes": [
+          [
+            0.14166666666666666,
+            0
+          ],
+          [
+            0.30833333333333335,
+            0
+          ],
+          [
+            0.30833333333333335,
+            0
+          ]
+        ]
+      },
+      "effective_A": 1.3783783783783783,
+      "effective_self_fraction": 0.3,
+      "female_equilibrium": 0,
+      "pistil_loss_paternity_threshold": 1.8571428571428577,
+      "lambda_at_threshold_plus_15pp": 1.0525,
+      "log_growth": 0.051168286574399424,
+      "doubling_opportunities": 13.54642156234994
+    },
+    {
+      "parameters": {
+        "A": 3,
+        "t": 0.3,
+        "routes": [
+          [
+            0.14166666666666666,
+            0.25
+          ],
+          [
+            0.30833333333333335,
+            0.25
+          ],
+          [
+            0.30833333333333335,
+            0.25
+          ]
+        ]
+      },
+      "effective_A": 1.4515018997777618,
+      "effective_self_fraction": 0.3,
+      "female_equilibrium": 0,
+      "pistil_loss_paternity_threshold": 1.8571428571428572,
+      "lambda_at_threshold_plus_15pp": 1.043421875,
+      "log_growth": 0.04250557650044053,
+      "doubling_opportunities": 16.307205727529926
+    },
+    {
+      "parameters": {
+        "A": 3,
+        "t": 0.3,
+        "routes": [
+          [
+            0.14166666666666666,
+            0.5
+          ],
+          [
+            0.30833333333333335,
+            0.5
+          ],
+          [
+            0.30833333333333335,
+            0.5
+          ]
+        ]
+      },
+      "effective_A": 1.5796014993095284,
+      "effective_self_fraction": 0.3,
+      "female_equilibrium": 0,
+      "pistil_loss_paternity_threshold": 1.8571428571428572,
+      "lambda_at_threshold_plus_15pp": 1.0343437500000001,
+      "log_growth": 0.03376716764655228,
+      "doubling_opportunities": 20.527252620511614
+    },
+    {
+      "parameters": {
+        "A": 3,
+        "t": 0.3,
+        "routes": [
+          [
+            0.14166666666666666,
+            0.75
+          ],
+          [
+            0.30833333333333335,
+            0.75
+          ],
+          [
+            0.30833333333333335,
+            0.75
+          ]
+        ]
+      },
+      "effective_A": 1.8620199146514937,
+      "effective_self_fraction": 0.3,
+      "female_equilibrium": 0,
+      "pistil_loss_paternity_threshold": 1.8571428571428572,
+      "lambda_at_threshold_plus_15pp": 1.0252656249999998,
+      "log_growth": 0.02495172535922164,
+      "doubling_opportunities": 27.779529093917848
+    },
+    {
+      "parameters": {
+        "A": 3,
+        "t": 0.3,
+        "routes": [
+          [
+            0.14166666666666666,
+            0.9
+          ],
+          [
+            0.30833333333333335,
+            0.9
+          ],
+          [
+            0.30833333333333335,
+            0.9
+          ]
+        ]
+      },
+      "effective_A": 2.2871992871992877,
+      "effective_self_fraction": 0.3,
+      "female_equilibrium": 0.11155976003691753,
+      "pistil_loss_paternity_threshold": 1.3168567044736594,
+      "lambda_at_threshold_plus_15pp": 1.0149501121851154,
+      "log_growth": 0.014839460729285957,
+      "doubling_opportunities": 46.70972841971314
+    },
+    {
+      "parameters": {
+        "A": 3,
+        "t": 0.3,
+        "routes": [
+          [
+            0.14166666666666666,
+            0.95
+          ],
+          [
+            0.30833333333333335,
+            0.95
+          ],
+          [
+            0.30833333333333335,
+            0.95
+          ]
+        ]
+      },
+      "effective_A": 2.560734549447868,
+      "effective_self_fraction": 0.3,
+      "female_equilibrium": 0.17963802673754992,
+      "pistil_loss_paternity_threshold": 1.0311448992726722,
+      "lambda_at_threshold_plus_15pp": 1.0117776052771317,
+      "log_growth": 0.011708789083734536,
+      "doubling_opportunities": 59.19887834710786
+    },
+    {
+      "parameters": {
+        "A": 3,
+        "t": 0.3,
+        "routes": [
+          [
+            0.14166666666666666,
+            1
+          ],
+          [
+            0.30833333333333335,
+            1
+          ],
+          [
+            0.30833333333333335,
+            1
+          ]
+        ]
+      },
+      "effective_A": 3.0000000000000013,
+      "effective_self_fraction": 0.3,
+      "female_equilibrium": 0.25000000000000017,
+      "pistil_loss_paternity_threshold": 0.7647058823529405,
+      "lambda_at_threshold_plus_15pp": 1.009044670456198,
+      "log_growth": 0.009004012399620297,
+      "doubling_opportunities": 76.98203309773046
+    }
+  ],
+  "equal_eventual_recruitment": {
+    "noBank": {
+      "parameters": {
+        "A": 3,
+        "t": 0.3,
+        "routes": [
+          [
+            0.75,
+            0
+          ],
+          [
+            0.75,
+            0
+          ],
+          [
+            0.75,
+            0
+          ]
+        ]
+      },
+      "effective_A": 3.0000000000000004,
+      "effective_self_fraction": 0.3,
+      "female_equilibrium": 0.25000000000000006,
+      "pistil_loss_paternity_threshold": 0.7647058823529409,
+      "lambda_at_threshold_plus_15pp": 1.0539307011986934,
+      "log_growth": 0.052526699569314085,
+      "doubling_opportunities": 13.196092391932416
+    },
+    "longBank": {
+      "parameters": {
+        "A": 3,
+        "t": 0.3,
+        "routes": [
+          [
+            0.14166666666666666,
+            0.9449838187702265
+          ],
+          [
+            0.30833333333333335,
+            0.8514056224899598
+          ],
+          [
+            0.30833333333333335,
+            0.8514056224899598
+          ]
+        ]
+      },
+      "effective_A": 3.0000000000000004,
+      "effective_self_fraction": 0.3,
+      "female_equilibrium": 0.25000000000000006,
+      "pistil_loss_paternity_threshold": 0.7647058823529411,
+      "lambda_at_threshold_plus_15pp": 1.0120595606082639,
+      "log_growth": 0.011987423489416093,
+      "doubling_opportunities": 57.82286587037966
+    }
+  },
+  "self_route_sensitivity": [
+    {
+      "parameters": {
+        "A": 3,
+        "t": 0.5,
+        "routes": [
+          [
+            0.14166666666666666,
+            0.9
+          ],
+          [
+            0.30833333333333335,
+            0.9
+          ],
+          [
+            0.03,
+            0.9
+          ]
+        ]
+      },
+      "effective_A": 3.548217052013685,
+      "effective_self_fraction": 0.2243314625288874,
+      "female_equilibrium": 0.3037843755872823,
+      "pistil_loss_paternity_threshold": 0.526846703671122,
+      "lambda_at_threshold_plus_15pp": 1.0148294832031217,
+      "log_growth": 0.014720601536485111,
+      "doubling_opportunities": 47.086878810079554
+    },
+    {
+      "parameters": {
+        "A": 3,
+        "t": 0.5,
+        "routes": [
+          [
+            0.14166666666666666,
+            0.9
+          ],
+          [
+            0.30833333333333335,
+            0.9
+          ],
+          [
+            0.1,
+            0.9
+          ]
+        ]
+      },
+      "effective_A": 2.781835811247576,
+      "effective_self_fraction": 0.39186851211072665,
+      "female_equilibrium": 0.21939053147106838,
+      "pistil_loss_paternity_threshold": 1.0013678112967535,
+      "lambda_at_threshold_plus_15pp": 1.0125016825735775,
+      "log_growth": 0.012424181798240593,
+      "doubling_opportunities": 55.79016725738052
+    },
+    {
+      "parameters": {
+        "A": 3,
+        "t": 0.5,
+        "routes": [
+          [
+            0.14166666666666666,
+            0.9
+          ],
+          [
+            0.30833333333333335,
+            0.9
+          ],
+          [
+            0.3,
+            0.9
+          ]
+        ]
+      },
+      "effective_A": 2.295583448809256,
+      "effective_self_fraction": 0.4981671554252199,
+      "female_equilibrium": 0.11407348908359424,
+      "pistil_loss_paternity_threshold": 1.8787767040316816,
+      "lambda_at_threshold_plus_15pp": 1.0107718397286714,
+      "log_growth": 0.010714236753904557,
+      "doubling_opportunities": 64.69403248041385
+    },
+    {
+      "parameters": {
+        "A": 3,
+        "t": 0.5,
+        "routes": [
+          [
+            0.14166666666666666,
+            0.9
+          ],
+          [
+            0.30833333333333335,
+            0.9
+          ],
+          [
+            0.6,
+            0.9
+          ]
+        ]
+      },
+      "effective_A": 2.1298025607895847,
+      "effective_self_fraction": 0.5344081793157688,
+      "female_equilibrium": 0.05744479845171783,
+      "pistil_loss_paternity_threshold": 2.577129087979558,
+      "lambda_at_threshold_plus_15pp": 1.0106851652224096,
+      "log_growth": 0.010628482264837917,
+      "doubling_opportunities": 65.2160076376169
+    }
+  ]
+}

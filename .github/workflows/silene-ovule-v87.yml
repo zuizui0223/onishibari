@@ -1,0 +1,38 @@
+name: v86-v87 source-pinned ovule heterogeneity and decomposition reproduction
+on:
+  push:
+    branches: [research/sex-function-transition-v68-20261127]
+    paths:
+      - scripts/silene_ovule_heterogeneity_v86.js
+      - scripts/silene_ovule_decomposition_v87.js
+      - .github/workflows/silene-ovule-v87.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p analysis_results_silene_v87
+          node scripts/silene_ovule_heterogeneity_v86.js > analysis_results_silene_v87/v86.json
+          node scripts/silene_ovule_decomposition_v87.js > analysis_results_silene_v87/v87.json
+          python - <<'PY'
+          import json,math
+          def eq(a,b):
+              if isinstance(a,dict):return a.keys()==b.keys() and all(eq(v,b[k]) for k,v in a.items())
+              if isinstance(a,list):return len(a)==len(b) and all(eq(x,y) for x,y in zip(a,b))
+              if isinstance(a,(int,float)) and isinstance(b,(int,float)):return math.isclose(a,b,rel_tol=1e-9,abs_tol=1e-10)
+              return a==b
+          for tag,name in [('v86','silene_ovule_heterogeneity_v86'),('v87','silene_ovule_decomposition_v87')]:
+              a=json.load(open('data/2026-12-06_'+name+'.json'))
+              b=json.load(open('analysis_results_silene_v87/'+tag+'.json'))
+              assert eq(a,b),tag
+              print(tag,'SOURCE_PINNED_REPRODUCTION_SUCCESS')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: silene-v86-v87-reproduction
+          path: analysis_results_silene_v87/

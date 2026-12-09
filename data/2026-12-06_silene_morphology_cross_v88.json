@@ -1,0 +1,584 @@
+{
+  "source": {
+    "repo": "echandle2228/Silene_SexRatio_Mechanisms",
+    "ref": "a531a970286a31af254fe9c706d9c964e49af06e",
+    "files": [
+      {
+        "path": "Raw_Data/Data/Pollen_Deposition.csv",
+        "sha": "481c85b6187096fb988c991abb3f94f0049b9cfa"
+      },
+      {
+        "path": "Raw_Data/Data/Pollen_Deposition_Data_all.csv",
+        "sha": "ba1fe45f0a6bfb1159ae364f474f5a332d1750e7"
+      },
+      {
+        "path": "Raw_Data/Data/Pollination_Experiment.csv",
+        "sha": "a3548b7c2d57d602fc591a6c7e09e5f4eed51898"
+      },
+      {
+        "path": "Raw_Data/Data/Pollination_Experiment_Seeds.csv",
+        "sha": "6d4fb0413743d3fdf08662301ba2a67d958932d0"
+      }
+    ]
+  },
+  "source_rows": [
+    175,
+    525,
+    118,
+    405
+  ],
+  "usable_morphology_rows": 395,
+  "linked_plants": 83,
+  "qc": {
+    "unmatched_experiment": 2,
+    "ambiguous_hand_cross": 2,
+    "invalid_outcome": 0,
+    "missing_morphology": 29,
+    "date_missing": 1
+  },
+  "panels": {
+    "H_all_min2": {
+      "n": 34,
+      "plots": 34,
+      "flowers": 167,
+      "fruit_events": 17,
+      "site_counts": [
+        6,
+        28
+      ],
+      "all_morph_zero": 0,
+      "all_morph_zero_fruited": 0,
+      "mean_cross_fruit": 0.5,
+      "status": "exploratory",
+      "Brier": {
+        "baseline": 0.25219075284434755,
+        "presence": 0.2599163277384535,
+        "ovules": 0.2662627493967635,
+        "stigma": 0.26285097498119764,
+        "presence_stigma": 0.25871417778515704
+      },
+      "conditional_plot_bootstrap_gain_95": {
+        "presence": [
+          -0.035102282783100756,
+          0.015442883575995015
+        ],
+        "ovules": [
+          -0.03631546207531162,
+          0.0030345525532416797
+        ],
+        "stigma": [
+          -0.046860506770287816,
+          0.02005174336239579
+        ],
+        "presence_stigma": [
+          -0.052875279322799056,
+          0.037534320977392586
+        ]
+      },
+      "alpha_sensitivity": {
+        "10": {
+          "baseline": 0.25219075284434755,
+          "presence": 0.2572607689478416,
+          "ovules": 0.2626989216749293,
+          "stigma": 0.25905663614387997,
+          "presence_stigma": 0.2552548548162572
+        },
+        "0.1": {
+          "baseline": 0.25219075284434755,
+          "presence": 0.260302331184574,
+          "ovules": 0.2667515299731056,
+          "stigma": 0.2634125975135237,
+          "presence_stigma": 0.2595174635766263
+        }
+      },
+      "site_adjusted_presence_slopes": {
+        "fruit": {
+          "coefficient_per_unit_presence": 0.28909246438841063,
+          "conditional_plot_bootstrap_95": [
+            -0.3332942265714821,
+            1.047628884700951
+          ]
+        },
+        "seeds": {
+          "coefficient_per_unit_presence": 3.6533443599734596,
+          "conditional_plot_bootstrap_95": [
+            -5.277854887323639,
+            14.197944287435856
+          ]
+        },
+        "germinable": {
+          "coefficient_per_unit_presence": -0.337768141676861,
+          "conditional_plot_bootstrap_95": [
+            -6.862067294394516,
+            8.453543046233051
+          ]
+        }
+      }
+    },
+    "H_all_min3": {
+      "n": 32,
+      "plots": 32,
+      "flowers": 163,
+      "fruit_events": 16,
+      "site_counts": [
+        4,
+        28
+      ],
+      "all_morph_zero": 0,
+      "all_morph_zero_fruited": 0,
+      "mean_cross_fruit": 0.5,
+      "status": "coverage_gate"
+    },
+    "H_strict_min2": {
+      "n": 33,
+      "plots": 33,
+      "flowers": 146,
+      "fruit_events": 17,
+      "site_counts": [
+        5,
+        28
+      ],
+      "all_morph_zero": 1,
+      "all_morph_zero_fruited": 1,
+      "mean_cross_fruit": 0.5151515151515151,
+      "status": "exploratory",
+      "Brier": {
+        "baseline": 0.26134804838508535,
+        "presence": 0.2747998274679973,
+        "ovules": 0.27627051630835947,
+        "stigma": 0.2757531224100959,
+        "presence_stigma": 0.27760361975001036
+      },
+      "conditional_plot_bootstrap_gain_95": {
+        "presence": [
+          -0.04230461322294561,
+          0.010583739663304163
+        ],
+        "ovules": [
+          -0.028250682195758953,
+          -0.004113874197287454
+        ],
+        "stigma": [
+          -0.03951565742131475,
+          0.006942153279606857
+        ],
+        "presence_stigma": [
+          -0.06666874310095605,
+          0.02949438602371335
+        ]
+      },
+      "alpha_sensitivity": {
+        "10": {
+          "baseline": 0.26134804838508535,
+          "presence": 0.27091061350534945,
+          "ovules": 0.2728360449267665,
+          "stigma": 0.2718444678573156,
+          "presence_stigma": 0.2717599716732569
+        },
+        "0.1": {
+          "baseline": 0.26134804838508535,
+          "presence": 0.27535040902227037,
+          "ovules": 0.27672959702458544,
+          "stigma": 0.2762997487474134,
+          "presence_stigma": 0.2789469622349498
+        }
+      },
+      "site_adjusted_presence_slopes": {
+        "fruit": {
+          "coefficient_per_unit_presence": 0.2365239849161586,
+          "conditional_plot_bootstrap_95": [
+            -0.380965200524782,
+            1.031646029288357
+          ]
+        },
+        "seeds": {
+          "coefficient_per_unit_presence": -1.7197597360345558,
+          "conditional_plot_bootstrap_95": [
+            -20.112056428031128,
+            17.970385631664907
+          ]
+        },
+        "germinable": {
+          "coefficient_per_unit_presence": -5.445394467257751,
+          "conditional_plot_bootstrap_95": [
+            -23.74849427313631,
+            14.467933864222546
+          ]
+        }
+      }
+    },
+    "H_strict_min3": {
+      "n": 28,
+      "plots": 28,
+      "flowers": 136,
+      "fruit_events": 14,
+      "site_counts": [
+        3,
+        25
+      ],
+      "all_morph_zero": 0,
+      "all_morph_zero_fruited": 0,
+      "mean_cross_fruit": 0.5,
+      "status": "coverage_gate"
+    },
+    "H_before_min2": {
+      "n": 0,
+      "plots": 0,
+      "flowers": 0,
+      "fruit_events": 0,
+      "site_counts": [],
+      "all_morph_zero": 0,
+      "all_morph_zero_fruited": 0,
+      "mean_cross_fruit": null,
+      "status": "coverage_gate"
+    },
+    "H_before_min3": {
+      "n": 0,
+      "plots": 0,
+      "flowers": 0,
+      "fruit_events": 0,
+      "site_counts": [],
+      "all_morph_zero": 0,
+      "all_morph_zero_fruited": 0,
+      "mean_cross_fruit": null,
+      "status": "coverage_gate"
+    },
+    "F_all_min2": {
+      "n": 36,
+      "plots": 36,
+      "flowers": 171,
+      "fruit_events": 28,
+      "site_counts": [
+        10,
+        26
+      ],
+      "all_morph_zero": 1,
+      "all_morph_zero_fruited": 0,
+      "mean_cross_fruit": 0.7777777777777778,
+      "status": "exploratory",
+      "Brier": {
+        "baseline": 0.1845530864197531,
+        "presence": 0.15863165948420324,
+        "ovules": 0.13873028841931054,
+        "stigma": 0.19468309823958257,
+        "presence_stigma": 0.1614932352151312
+      },
+      "conditional_plot_bootstrap_gain_95": {
+        "presence": [
+          -0.02470301360460761,
+          0.07722659999711645
+        ],
+        "ovules": [
+          -0.007568230996583357,
+          0.09899700201739728
+        ],
+        "stigma": [
+          -0.02324572143592388,
+          -0.0005480464174533981
+        ],
+        "presence_stigma": [
+          -0.02499700429713331,
+          0.073837099031841
+        ]
+      },
+      "alpha_sensitivity": {
+        "10": {
+          "baseline": 0.1845530864197531,
+          "presence": 0.15894484324172156,
+          "ovules": 0.14112132434522712,
+          "stigma": 0.19227464611915124,
+          "presence_stigma": 0.161161719714984
+        },
+        "0.1": {
+          "baseline": 0.1845530864197531,
+          "presence": 0.15878464788891977,
+          "ovules": 0.13865178565185732,
+          "stigma": 0.19500829470873982,
+          "presence_stigma": 0.1618285279006827
+        }
+      },
+      "site_adjusted_presence_slopes": {
+        "fruit": {
+          "coefficient_per_unit_presence": 0.7083254297863125,
+          "conditional_plot_bootstrap_95": [
+            0.07591971932449766,
+            1.1376638966921637
+          ]
+        },
+        "seeds": {
+          "coefficient_per_unit_presence": 7.294125138987555,
+          "conditional_plot_bootstrap_95": [
+            -0.19421518160760515,
+            14.698648865441106
+          ]
+        },
+        "germinable": {
+          "coefficient_per_unit_presence": 1.7034027006490424,
+          "conditional_plot_bootstrap_95": [
+            -1.3131074406745094,
+            5.608702875175539
+          ]
+        }
+      }
+    },
+    "F_all_min3": {
+      "n": 31,
+      "plots": 31,
+      "flowers": 161,
+      "fruit_events": 24,
+      "site_counts": [
+        6,
+        25
+      ],
+      "all_morph_zero": 0,
+      "all_morph_zero_fruited": 0,
+      "mean_cross_fruit": 0.7741935483870968,
+      "status": "exploratory",
+      "Brier": {
+        "baseline": 0.19831989247311832,
+        "presence": 0.18515355969826075,
+        "ovules": 0.1593181441630005,
+        "stigma": 0.21207432389442418,
+        "presence_stigma": 0.1886906101047612
+      },
+      "conditional_plot_bootstrap_gain_95": {
+        "presence": [
+          -0.035449188813056115,
+          0.06131286892200105
+        ],
+        "ovules": [
+          -0.01934873500724353,
+          0.09588535323935378
+        ],
+        "stigma": [
+          -0.02794466118648525,
+          -0.00349569210078249
+        ],
+        "presence_stigma": [
+          -0.03790694816223375,
+          0.05669999823367048
+        ]
+      },
+      "alpha_sensitivity": {
+        "10": {
+          "baseline": 0.19831989247311832,
+          "presence": 0.1841323238210181,
+          "ovules": 0.16122267120835337,
+          "stigma": 0.2084684349175628,
+          "presence_stigma": 0.18708599235926696
+        },
+        "0.1": {
+          "baseline": 0.19831989247311832,
+          "presence": 0.18547386824406925,
+          "ovules": 0.15933280200425318,
+          "stigma": 0.21258053786206005,
+          "presence_stigma": 0.18929994129819705
+        }
+      },
+      "site_adjusted_presence_slopes": {
+        "fruit": {
+          "coefficient_per_unit_presence": 0.7000851249895456,
+          "conditional_plot_bootstrap_95": [
+            -0.0684026485847664,
+            1.3047087012425855
+          ]
+        },
+        "seeds": {
+          "coefficient_per_unit_presence": 7.974459429749822,
+          "conditional_plot_bootstrap_95": [
+            -1.8239797464068035,
+            16.978467471515728
+          ]
+        },
+        "germinable": {
+          "coefficient_per_unit_presence": 4.107706269783238,
+          "conditional_plot_bootstrap_95": [
+            0.2795475715190076,
+            8.287337069615107
+          ]
+        }
+      }
+    },
+    "F_strict_min2": {
+      "n": 36,
+      "plots": 36,
+      "flowers": 158,
+      "fruit_events": 28,
+      "site_counts": [
+        10,
+        26
+      ],
+      "all_morph_zero": 1,
+      "all_morph_zero_fruited": 0,
+      "mean_cross_fruit": 0.7777777777777778,
+      "status": "exploratory",
+      "Brier": {
+        "baseline": 0.1845530864197531,
+        "presence": 0.16046953168894723,
+        "ovules": 0.1544406353930149,
+        "stigma": 0.1958860007936917,
+        "presence_stigma": 0.16314890393382248
+      },
+      "conditional_plot_bootstrap_gain_95": {
+        "presence": [
+          -0.024633814378890014,
+          0.07406785138987367
+        ],
+        "ovules": [
+          -0.014706130891928584,
+          0.07699574248783354
+        ],
+        "stigma": [
+          -0.02530428495214705,
+          -0.0012374442960395434
+        ],
+        "presence_stigma": [
+          -0.025789786254915154,
+          0.0716606009017074
+        ]
+      },
+      "alpha_sensitivity": {
+        "10": {
+          "baseline": 0.1845530864197531,
+          "presence": 0.1606577018185399,
+          "ovules": 0.15547173555308658,
+          "stigma": 0.1932701580671467,
+          "presence_stigma": 0.16274412555158393
+        },
+        "0.1": {
+          "baseline": 0.1845530864197531,
+          "presence": 0.1606297833563778,
+          "ovules": 0.15447405245358217,
+          "stigma": 0.19623578231169597,
+          "presence_stigma": 0.1635200239824031
+        }
+      },
+      "site_adjusted_presence_slopes": {
+        "fruit": {
+          "coefficient_per_unit_presence": 0.6869624750105209,
+          "conditional_plot_bootstrap_95": [
+            0.0621560193059864,
+            1.1195945013003639
+          ]
+        },
+        "seeds": {
+          "coefficient_per_unit_presence": 7.293806233284545,
+          "conditional_plot_bootstrap_95": [
+            -0.535549594680452,
+            14.908476118035928
+          ]
+        },
+        "germinable": {
+          "coefficient_per_unit_presence": 1.7578768653715864,
+          "conditional_plot_bootstrap_95": [
+            -1.2082000963647181,
+            5.540381162444135
+          ]
+        }
+      }
+    },
+    "F_strict_min3": {
+      "n": 29,
+      "plots": 29,
+      "flowers": 144,
+      "fruit_events": 23,
+      "site_counts": [
+        6,
+        23
+      ],
+      "all_morph_zero": 0,
+      "all_morph_zero_fruited": 0,
+      "mean_cross_fruit": 0.7931034482758621,
+      "status": "exploratory",
+      "Brier": {
+        "baseline": 0.18885722428042187,
+        "presence": 0.15742628476433534,
+        "ovules": 0.15318460292270805,
+        "stigma": 0.2038172454732286,
+        "presence_stigma": 0.16667017612485752
+      },
+      "conditional_plot_bootstrap_gain_95": {
+        "presence": [
+          -0.02895420508360135,
+          0.0961446294642952
+        ],
+        "ovules": [
+          -0.0181624321398722,
+          0.09270252235347531
+        ],
+        "stigma": [
+          -0.030642309376786636,
+          -0.002763733394239377
+        ],
+        "presence_stigma": [
+          -0.03819406816670472,
+          0.08562782464813656
+        ]
+      },
+      "alpha_sensitivity": {
+        "10": {
+          "baseline": 0.18885722428042187,
+          "presence": 0.157957195830497,
+          "ovules": 0.15500158365717104,
+          "stigma": 0.1994992769019547,
+          "presence_stigma": 0.16534221686622386
+        },
+        "0.1": {
+          "baseline": 0.18885722428042187,
+          "presence": 0.15770467855527587,
+          "ovules": 0.15320947279067224,
+          "stigma": 0.20444900528138718,
+          "presence_stigma": 0.16733312731499297
+        }
+      },
+      "site_adjusted_presence_slopes": {
+        "fruit": {
+          "coefficient_per_unit_presence": 0.8967209943218118,
+          "conditional_plot_bootstrap_95": [
+            0.1622173753076885,
+            1.5030644810190443
+          ]
+        },
+        "seeds": {
+          "coefficient_per_unit_presence": 8.963314080528214,
+          "conditional_plot_bootstrap_95": [
+            -2.080392905218103,
+            19.6814462944743
+          ]
+        },
+        "germinable": {
+          "coefficient_per_unit_presence": 4.491830832210614,
+          "conditional_plot_bootstrap_95": [
+            0.4644258985246975,
+            9.351385942453454
+          ]
+        }
+      }
+    },
+    "F_before_min2": {
+      "n": 1,
+      "plots": 1,
+      "flowers": 2,
+      "fruit_events": 1,
+      "site_counts": [
+        1
+      ],
+      "all_morph_zero": 0,
+      "all_morph_zero_fruited": 0,
+      "mean_cross_fruit": 1,
+      "status": "coverage_gate"
+    },
+    "F_before_min3": {
+      "n": 0,
+      "plots": 0,
+      "flowers": 0,
+      "fruit_events": 0,
+      "site_counts": [],
+      "all_morph_zero": 0,
+      "all_morph_zero_fruited": 0,
+      "mean_cross_fruit": null,
+      "status": "coverage_gate"
+    }
+  },
+  "scope": "2024 same plant, distinct morphometry and cross-treatment flower. All dates descriptive; before subset strictly earlier morphology collection than Date_Applied. Site intercept, fixed ridge penalty, leave entire plot out, Brier loss; conditional bootstrap of OOF losses, not external-site validation. Morphology may not represent the experimental flower; observational predictor, not causal mediation. Germinable seeds projected, not adult recruitment."
+}

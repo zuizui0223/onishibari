@@ -1,0 +1,559 @@
+{
+  "run": 48309158924,
+  "sources": {
+    "torices": {
+      "record": 2565327,
+      "files": [
+        {
+          "file": "data_aster.txt",
+          "bytes": 10790,
+          "sha256": "fe4c06e8175065813eadc2f434c4c012a200b291279a19b5f9b3ee283a9a7ef6",
+          "md5": "a343638bd49f6b72c34d62c709a07145",
+          "tables": [
+            {
+              "sheet": "table",
+              "rows": 88,
+              "columns": [
+                "species",
+                "label",
+                "sexual.system",
+                "head.diameter",
+                "head_area",
+                "nflow",
+                "nofem",
+                "densflw",
+                "n.out",
+                "mean.size.out",
+                "sd.size.out",
+                "n.inn",
+                "mean.size.inn",
+                "sd.size.inn",
+                "effectsize",
+                "se.effectsize"
+              ],
+              "codes": {
+                "sexual.system": {
+                  "Hermaphroditism": 42,
+                  "Gynomonoecy": 28,
+                  "Monoecy": 18
+                }
+              },
+              "numeric": {
+                "head.diameter": {
+                  "n": 88,
+                  "min": 1.7,
+                  "max": 42.13
+                },
+                "head_area": {
+                  "n": 88,
+                  "min": 2.269800692,
+                  "max": 1394.032181
+                },
+                "densflw": {
+                  "n": 87,
+                  "min": 0.029769111,
+                  "max": 20.34953533
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "errors": [],
+      "status": "acquired"
+    },
+    "helichrysum": {
+      "record": 19231994,
+      "files": [
+        {
+          "file": "Table S6_ACR_trend_estimates.xlsx",
+          "bytes": 15281,
+          "sha256": "4b24db6f523fba0616867454e6ed6f2f4b313a0dd9c2a954e75c9695d8262a3c",
+          "md5": "b7e9e52f8f95b59372bb8e2f13040ac2",
+          "tables": [
+            {
+              "sheet": "fit_trend",
+              "rows": 184,
+              "columns": [
+                "New Phytologist Supporting Information",
+                "Unnamed: 1"
+              ]
+            }
+          ]
+        },
+        {
+          "file": "Table S10_AIC values_total flower PGLS.xlsx",
+          "bytes": 8987,
+          "sha256": "1e8e1685c6f9effa79beb77676cd4eaa2f7e578f2e738da862536a11328eae04",
+          "md5": "4f3e5a862ef5ecc45886c4c292fe8991",
+          "tables": [
+            {
+              "sheet": "Sheet1",
+              "rows": 10,
+              "columns": [
+                "New Phytologist Supporting Information",
+                "Unnamed: 1",
+                "Unnamed: 2"
+              ]
+            }
+          ]
+        },
+        {
+          "file": "Helichrysum_ML tree_pruned.tre",
+          "bytes": 6334,
+          "sha256": "17caf33b812346b8c9b9561c1811f5741b3db8baa793ac30d0e9ebf110bc62b4",
+          "md5": "8b89310cfd2257127f8269acf5c5701a",
+          "tree_candidate": true
+        },
+        {
+          "file": "Analysis.R",
+          "bytes": 43300,
+          "sha256": "be8d1570eb65c66ba029b3ac520be18bb05b63be0d35a74f803830f1776d72de",
+          "md5": "74335858e55d8349bb2530717de541d8",
+          "relevant_code": [
+            "dat <- read.csv(\"Helichrysum species list.csv\")",
+            "##add a column for sexual system in each species",
+            "(coalesce(no_pistillate_min, 0) == 0) & (coalesce(no_pistillate_max, 0) == 0) ~ \"b\",   #min fl 0 and max fl 0",
+            "(coalesce(no_pistillate_min, 0) == 0) & (coalesce(no_pistillate_max, 0) > 0) ~ \"bg\",   #min fl 0 and max fl >0",
+            "(coalesce(no_pistillate_min, 0) > 0) & (coalesce(no_pistillate_max, 0) > 0) ~ \"g\"      #min fl >0 and max fl >0",
+            "no_pistillate_mean <- rowMeans(data.frame(dat$no_pistillate_min, dat$no_pistillate_max), na.rm = TRUE)",
+            "fem <- no_pistillate_mean",
+            "data.frame(no_hermaphrodite_mean), data.frame(no_pistillate_mean),",
+            "#pie chart of sexual systems",
+            "#boxplot of no bract series by sexual system",
+            "#achene lengths by sexual system",
+            "xlab = \"Sexual system\", ylab = \"Achene length (mm)\",",
+            "legend = c(\"Gynomonoecious\", \"Bisexual\"),",
+            "legend = c(\"Gynomonoecious\", \"Bisexual\"),",
+            "tree <- read.tree(\"pruned_datedtree_ML_MPE2025.tre\")",
+            "## Flower packing density: total flowers###",
+            "m_bm  <- gls(log(no_florets_mean) ~ log(area),",
+            "m_lam <- gls(log(no_florets_mean) ~ log(area),",
+            "m_ou  <- gls(log(no_florets_mean) ~ log(area),",
+            "col = \"brown2\", pch = 16, xlab=expression(Log[10] ~ Receptacle~area~(mm^2)),",
+            "model_g <- gls(log(no_florets_mean) ~ log(area),",
+            "model_b <- gls(log(no_florets_mean) ~ log(area),",
+            "dat_reduced$sex_type <- factor(dat_reduced$sex_system_general)  # \"bisexual\" or \"gynomonoecious\"",
+            "model_combined <- gls(log(no_florets_mean) ~ log(area) * sex_type,",
+            "## Flower packing density: herm flowers###",
+            "m_bm  <- gls(log(no_hermaphrodite_mean) ~ log(area),",
+            "m_lam <- gls(log(no_hermaphrodite_mean) ~ log(area),",
+            "m_ou  <- gls(log(no_hermaphrodite_mean) ~ log(area),",
+            "col = \"brown2\", pch = 16, xlab=expression(Log[10] ~ Receptacle~area~(mm^2)),",
+            "ylab=expression(Log[10] ~ \"Number of bisexual flowers\" ), cex = 1.5,"
+          ]
+        },
+        {
+          "file": "Table S3_AIC values_ASR_3states.xlsx",
+          "bytes": 9075,
+          "sha256": "b52daa095f9062bf299c3612d3fe57fc6f1a40309ceab286049ad9a53c3e8fec",
+          "md5": "8cebb03741701d46181d4f6263b2797d",
+          "tables": [
+            {
+              "sheet": "Sheet1",
+              "rows": 9,
+              "columns": [
+                "New Phytologist Supporting Information",
+                "Unnamed: 1"
+              ]
+            }
+          ]
+        },
+        {
+          "file": "READ-ME.txt",
+          "bytes": 5696,
+          "sha256": "50e9600d98e5c65062b06e36b813b43cc9ddd6dd1447ba76e077f5217610245d",
+          "md5": "8cc46c9f8235785ed0689351ce091a0c"
+        },
+        {
+          "file": "Table S1_ASR_3states_likelihoods.xlsx",
+          "bytes": 17683,
+          "sha256": "9fa72f40862f4669d1da7bcb18649cd09771c86f99d54e73737f6dec3734d8fe",
+          "md5": "2922b137273e8ba41aaa7180a951c3ee",
+          "tables": [
+            {
+              "sheet": "Sheet1",
+              "rows": 201,
+              "columns": [
+                "New Phytologist Supporting Information",
+                "Unnamed: 1",
+                "Unnamed: 2",
+                "Unnamed: 3"
+              ]
+            }
+          ]
+        },
+        {
+          "file": "Table S4_AIC values_ASR_2states.xlsx",
+          "bytes": 9082,
+          "sha256": "c8f2006a5894f359953169f58b876c252f5c387cc21546e1d927c1426df2765e",
+          "md5": "e59a64aeee7075d3723757ad1b76c26f",
+          "tables": [
+            {
+              "sheet": "Sheet1",
+              "rows": 10,
+              "columns": [
+                "New Phytologist Supporting Information",
+                "Unnamed: 1"
+              ]
+            }
+          ]
+        },
+        {
+          "file": "Pruned_datedtree_ML_MPE2025.tre",
+          "bytes": 21989,
+          "sha256": "1d13edc9a8655878481c4f616ed257fbc644cf82ed8bcada05e858e0cc77a704",
+          "md5": "80edad09ac5c2a585f1168c4341f4d44",
+          "tree_candidate": true
+        },
+        {
+          "file": "Figure S2_ACR_BM.pdf",
+          "bytes": 409636,
+          "sha256": "c75b297a2df9d1198380eb661ca5e782a70307270f8371b9681c09ee2d9fb111",
+          "md5": "299038f2794433d5d3c9afdba0a97472"
+        },
+        {
+          "file": "Table S12_ANCOVA_total.xlsx",
+          "bytes": 9252,
+          "sha256": "8887b83a5ada253f01aef27cf4f03d91a16033063f9cb7d3f73859b2b4064975",
+          "md5": "f7dc6bd6dfa01472953803c454d9a3a7",
+          "tables": [
+            {
+              "sheet": "Sheet1",
+              "rows": 12,
+              "columns": [
+                "New Phytologist Supporting Information",
+                "Unnamed: 1",
+                "Unnamed: 2",
+                "Unnamed: 3"
+              ]
+            }
+          ]
+        },
+        {
+          "file": "Figure S3_ACR_trend.pdf",
+          "bytes": 411551,
+          "sha256": "c38f8ba72732bbb3a1573a77b4f20e53d20c7ed95c569632f9c9fdd4a6245448",
+          "md5": "06d03fed43609fada3e112e24a5722cf"
+        },
+        {
+          "file": "Table S2_ASR_2states_likelihoods.xlsx",
+          "bytes": 15376,
+          "sha256": "9c3d966a5500127f8200839491c7df4dbc9714dd93ff0a77d0c1a2cead52fc78",
+          "md5": "96343558062704e4f13eea9901d70eb0",
+          "tables": [
+            {
+              "sheet": "Sheet1",
+              "rows": 201,
+              "columns": [
+                "New Phytologist Supporting Information",
+                "Unnamed: 1",
+                "Unnamed: 2"
+              ]
+            }
+          ]
+        },
+        {
+          "file": "Figure S1_ASR tree_2states_nodelabels_scalebar.pdf",
+          "bytes": 250587,
+          "sha256": "29fd3b8a881cf6b85c17fc041b6b6b3869432edffcc690e7137d87f1069bc8e6",
+          "md5": "b3a7268bf44e78fe231835128146b591"
+        },
+        {
+          "file": "Figure S4_investigate allometry_gynomonoecious species.pdf",
+          "bytes": 56934,
+          "sha256": "a17996b9c1e727af2b6b6b92c82e62835941f3541cb085fd958892ba9755b4f3",
+          "md5": "db328acf77cafb42b05d4bdc58190a32"
+        },
+        {
+          "file": "Table S5_ACR_BM_estimates.xlsx",
+          "bytes": 15275,
+          "sha256": "0455d3d1e9e3befd4f5c096656f5c3666968757dd51ed9c8049cdf014af7bfd0",
+          "md5": "34f8be5b84226c6a93a5c1c3fa350a4a",
+          "tables": [
+            {
+              "sheet": "fit_bm",
+              "rows": 184,
+              "columns": [
+                "New Phytologist Supporting Information",
+                "Unnamed: 1"
+              ]
+            }
+          ]
+        },
+        {
+          "file": "Table S8_AIC values_achene length PGLS.xlsx",
+          "bytes": 9027,
+          "sha256": "2d27ca26b84b07ee3be3a3d07dd2280dfdecc20e0aba0a7e87920a33e4592027",
+          "md5": "5c82c25147e2a22d4381f329a8493899",
+          "tables": [
+            {
+              "sheet": "Sheet1",
+              "rows": 10,
+              "columns": [
+                "New Phytologist Supporting Information",
+                "Unnamed: 1",
+                "Unnamed: 2"
+              ]
+            }
+          ]
+        },
+        {
+          "file": "Table S9_AIC values_hermaphrodite flower PGLS.xlsx",
+          "bytes": 9041,
+          "sha256": "1233ed810fbcd63737a468931ea9e4e713c14956d28a94bd3fbc0637e76bf6cb",
+          "md5": "22992b0a1d4c14b3c53ebd5439a302c1",
+          "tables": [
+            {
+              "sheet": "Sheet1",
+              "rows": 10,
+              "columns": [
+                "New Phytologist Supporting Information",
+                "Unnamed: 1",
+                "Unnamed: 2"
+              ]
+            }
+          ]
+        },
+        {
+          "file": "Table S7_Helichrysum species list.csv",
+          "bytes": 31400,
+          "sha256": "a85e958571b3dcbcdefd4416330a52a24cb71b4f5230c899daf40c1d23f1ce32",
+          "md5": "adf87f1114c9045d31b99e6657cffedc",
+          "tables": [
+            {
+              "sheet": "table",
+              "rows": 302,
+              "columns": [
+                "New",
+                "Phytologist",
+                "Supporting",
+                "Information"
+              ]
+            }
+          ]
+        },
+        {
+          "file": "Table S15_PGLS_total flowers_receptacle area.xlsx",
+          "bytes": 10807,
+          "sha256": "ccafe374d6045077d601e55d5e005f585dbeaba4793a8acd096d92d3c6853d84",
+          "md5": "bed95f16222794382c7399be0f2a989c",
+          "tables": [
+            {
+              "sheet": "Gynomonoecious",
+              "rows": 26,
+              "columns": [
+                "Generalized least squares fit by REML"
+              ]
+            },
+            {
+              "sheet": "Hermaphroditic",
+              "rows": 33,
+              "columns": [
+                "New Phytologist Supporting Information"
+              ]
+            }
+          ]
+        },
+        {
+          "file": "Table S11_ANCOVA_herm.xlsx",
+          "bytes": 9224,
+          "sha256": "96ccbec3c08a3d1618e6ec7bb113464e61044cce8af0edadcd794f675777b5cc",
+          "md5": "4a238855c436fd45d80a1078eebf0194",
+          "tables": [
+            {
+              "sheet": "Sheet1",
+              "rows": 12,
+              "columns": [
+                "New Phytologist Supporting Information",
+                "Unnamed: 1",
+                "Unnamed: 2",
+                "Unnamed: 3"
+              ]
+            }
+          ]
+        },
+        {
+          "file": "Table S13_PGLS_achene length.xlsx",
+          "bytes": 9673,
+          "sha256": "ddc3411bb185f3dd1f4d24b110bddcad2250fab9b46b2870989fe3e826445fa2",
+          "md5": "1e3d61c65d79bf83b20d0dbcc5f0846a",
+          "tables": [
+            {
+              "sheet": "Sheet1",
+              "rows": 33,
+              "columns": [
+                "New Phytologist Supporting Information"
+              ]
+            }
+          ]
+        },
+        {
+          "file": "Table S16_AIC values_total flower PGLS.xlsx",
+          "bytes": 9059,
+          "sha256": "bdab721b553cd05121647d0d390f999a85e4f3fa25a76e189165008f2a59e33e",
+          "md5": "191a4c22480e0035ee25f0baf4a9eb98",
+          "tables": [
+            {
+              "sheet": "Sheet1",
+              "rows": 10,
+              "columns": [
+                "New Phytologist Supporting Information",
+                "Unnamed: 1",
+                "Unnamed: 2"
+              ]
+            }
+          ]
+        },
+        {
+          "file": "Table S18_AIC values_achene length PGLS.xlsx",
+          "bytes": 9051,
+          "sha256": "d3e8b8b70b1d92bb2132c566d88f3a6b3a3ce1aa0d2d5ff038d7772b92ea3a76",
+          "md5": "9b2f5c86819ffe8dfd71961b3ba5fb2d",
+          "tables": [
+            {
+              "sheet": "Sheet1",
+              "rows": 10,
+              "columns": [
+                "New Phytologist Supporting Information",
+                "Unnamed: 1",
+                "Unnamed: 2"
+              ]
+            }
+          ]
+        },
+        {
+          "file": "Table S14_PGLS_herm flowers_receptacle area.xlsx",
+          "bytes": 10809,
+          "sha256": "bb620b453af2cf8684cd68be1c9ef2e64f4dd596b0706db30c455d613d832bce",
+          "md5": "996c3d98740ba7b35040bb881ee8f4f3",
+          "tables": [
+            {
+              "sheet": "Gynomonoecious",
+              "rows": 26,
+              "columns": [
+                "Generalized least squares fit by REML"
+              ]
+            },
+            {
+              "sheet": "Hermaphroditic",
+              "rows": 33,
+              "columns": [
+                "New Phytologist Supporting Information"
+              ]
+            }
+          ]
+        },
+        {
+          "file": "Table S19_ANCOVA_total.xlsx",
+          "bytes": 12272,
+          "sha256": "ee3b5ed7665c218b2e08ae905cb63b242da9d863b4cf2f504169061157322395",
+          "md5": "b97efdc393408acdf2f3480542b4029d",
+          "tables": [
+            {
+              "sheet": "ANCOVA",
+              "rows": 5,
+              "columns": [
+                "Denom. DF: 174",
+                "Unnamed: 1",
+                "Unnamed: 2",
+                "Unnamed: 3"
+              ]
+            },
+            {
+              "sheet": "Model combined",
+              "rows": 36,
+              "columns": [
+                "Generalized least squares fit by REML"
+              ]
+            }
+          ]
+        },
+        {
+          "file": "Table S20_ANCOVA_herm.xlsx",
+          "bytes": 10956,
+          "sha256": "05be3dd08f199789e91e32b71d8497512d7ef1f0a6f8571cedcb7940736bf799",
+          "md5": "e34f1ce5cb6d8a43c582ba5aeee1f905",
+          "tables": [
+            {
+              "sheet": "ANCOVA",
+              "rows": 12,
+              "columns": [
+                "New Phytologist Supporting Information",
+                "Unnamed: 1",
+                "Unnamed: 2",
+                "Unnamed: 3"
+              ]
+            },
+            {
+              "sheet": "Model combined",
+              "rows": 30,
+              "columns": [
+                "Generalized least squares fit by REML"
+              ]
+            }
+          ]
+        },
+        {
+          "file": "Table S17_AIC values_hermaphrodite flower PGLS.xlsx",
+          "bytes": 9062,
+          "sha256": "d78d3e8d804f4833f7855b80680eb72ecb85708c95b50650a33ef5f4c76ee7d2",
+          "md5": "295a817a188aff1a8903ef283107e611",
+          "tables": [
+            {
+              "sheet": "Sheet1",
+              "rows": 10,
+              "columns": [
+                "New Phytologist Supporting Information",
+                "Unnamed: 1",
+                "Unnamed: 2"
+              ]
+            }
+          ]
+        }
+      ],
+      "errors": [
+        "Table S6_ACR_trend_estimates.xlsx: HTTPError",
+        "Table S10_AIC values_total flower PGLS.xlsx: HTTPError",
+        "Helichrysum_ML tree_pruned.tre: HTTPError",
+        "Analysis.R: HTTPError",
+        "Table S3_AIC values_ASR_3states.xlsx: HTTPError",
+        "READ-ME.txt: HTTPError",
+        "Table S1_ASR_3states_likelihoods.xlsx: HTTPError",
+        "Table S4_AIC values_ASR_2states.xlsx: HTTPError",
+        "Pruned_datedtree_ML_MPE2025.tre: HTTPError",
+        "Figure S2_ACR_BM.pdf: HTTPError",
+        "Table S12_ANCOVA_total.xlsx: HTTPError",
+        "Figure S3_ACR_trend.pdf: HTTPError",
+        "Table S2_ASR_2states_likelihoods.xlsx: HTTPError",
+        "Figure S1_ASR tree_2states_nodelabels_scalebar.pdf: HTTPError",
+        "Figure S4_investigate allometry_gynomonoecious species.pdf: HTTPError",
+        "Table S5_ACR_BM_estimates.xlsx: HTTPError",
+        "Table S8_AIC values_achene length PGLS.xlsx: HTTPError",
+        "Table S9_AIC values_hermaphrodite flower PGLS.xlsx: HTTPError",
+        "Table S7_Helichrysum species list.csv: HTTPError",
+        "Table S15_PGLS_total flowers_receptacle area.xlsx: HTTPError",
+        "Table S11_ANCOVA_herm.xlsx: HTTPError",
+        "Table S13_PGLS_achene length.xlsx: HTTPError",
+        "Table S16_AIC values_total flower PGLS.xlsx: HTTPError",
+        "Table S18_AIC values_achene length PGLS.xlsx: HTTPError",
+        "Table S14_PGLS_herm flowers_receptacle area.xlsx: HTTPError",
+        "Table S19_ANCOVA_total.xlsx: HTTPError",
+        "Table S20_ANCOVA_herm.xlsx: HTTPError",
+        "Table S17_AIC values_hermaphrodite flower PGLS.xlsx: HTTPError"
+      ],
+      "title": "Supporting information for \"Repeated evolutionary shifts from hermaphroditism to gynomonoecy in South African Helichrysum Mill. (Asteraceae) underpin capitulum architectural changes.\"",
+      "status": "acquired"
+    },
+    "helichrysum_supplement": {
+      "record": "PMC13831581",
+      "files": [],
+      "errors": [
+        "TimeoutError",
+        "HTTPError",
+        "HTTPError"
+      ],
+      "status": "not_acquired"
+    }
+  }
+}

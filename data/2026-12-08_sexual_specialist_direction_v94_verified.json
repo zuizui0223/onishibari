@@ -1,0 +1,970 @@
+{
+  "run": 48074569362,
+  "source_commit": "aec4af54cb961dfb954f9eae61a34cad2c7fe442",
+  "panels": {
+    "primary": {
+      "n": 370,
+      "raw_species": {
+        "counts": [
+          [
+            220,
+            24
+          ],
+          [
+            13,
+            113
+          ]
+        ],
+        "OR_individual_vs_flower_female_specialist": 79.67948717948718,
+        "female_fraction_individual": 0.9016393442622951,
+        "female_fraction_flower": 0.10317460317460317
+      },
+      "states": {
+        "GD": 220,
+        "AM": 113,
+        "AD": 24,
+        "GM": 13
+      },
+      "genus_counts_by_state": {
+        "AD": 8,
+        "AM": 10,
+        "GD": 19,
+        "GM": 3
+      },
+      "family_counts_by_state": {
+        "AD": 5,
+        "AM": 8,
+        "GD": 18,
+        "GM": 3
+      },
+      "one_reference_species": 278,
+      "genus": {
+        "blocks": 30,
+        "both_levels_blocks": 6,
+        "both_levels_species": 70,
+        "informative_blocks": 3,
+        "informative_species": 25,
+        "both_levels_tables": {
+          "bauhinia": [
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              12
+            ]
+          ],
+          "fraxinus": [
+            [
+              0,
+              11
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "garcinia": [
+            [
+              2,
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "olea": [
+            [
+              0,
+              6
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "poa": [
+            [
+              16,
+              0
+            ],
+            [
+              10,
+              0
+            ]
+          ],
+          "silene": [
+            [
+              5,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        "top5_by_state": {
+          "GD": [
+            {
+              "block": "ficus",
+              "n": 89
+            },
+            {
+              "block": "valeriana",
+              "n": 35
+            },
+            {
+              "block": "cirsium",
+              "n": 29
+            },
+            {
+              "block": "poa",
+              "n": 16
+            },
+            {
+              "block": "sidalcea",
+              "n": 16
+            }
+          ],
+          "AD": [
+            {
+              "block": "fraxinus",
+              "n": 11
+            },
+            {
+              "block": "olea",
+              "n": 6
+            },
+            {
+              "block": "phillyrea",
+              "n": 2
+            },
+            {
+              "block": "acer",
+              "n": 1
+            },
+            {
+              "block": "chionanthus",
+              "n": 1
+            }
+          ],
+          "GM": [
+            {
+              "block": "poa",
+              "n": 10
+            },
+            {
+              "block": "thalictrum",
+              "n": 2
+            },
+            {
+              "block": "silene",
+              "n": 1
+            }
+          ],
+          "AM": [
+            {
+              "block": "solanum",
+              "n": 54
+            },
+            {
+              "block": "aralia",
+              "n": 22
+            },
+            {
+              "block": "thalictrum",
+              "n": 14
+            },
+            {
+              "block": "bauhinia",
+              "n": 12
+            },
+            {
+              "block": "polyscias",
+              "n": 5
+            }
+          ]
+        },
+        "equal_block_female_fraction_difference": 0.3333333333333333,
+        "blocks_favoring_individual_female": 3,
+        "blocks_favoring_flower_female": 0,
+        "test_status": "coverage_gate"
+      },
+      "family": {
+        "blocks": 24,
+        "both_levels_blocks": 6,
+        "both_levels_species": 129,
+        "informative_blocks": 4,
+        "informative_species": 81,
+        "both_levels_tables": {
+          "Caryophyllaceae": [
+            [
+              5,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "Clusiaceae": [
+            [
+              2,
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "Fabaceae": [
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              12
+            ]
+          ],
+          "Oleaceae": [
+            [
+              0,
+              20
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "Poaceae": [
+            [
+              16,
+              0
+            ],
+            [
+              10,
+              0
+            ]
+          ],
+          "Solanaceae": [
+            [
+              2,
+              0
+            ],
+            [
+              0,
+              54
+            ]
+          ]
+        },
+        "top5_by_state": {
+          "GD": [
+            {
+              "block": "Moraceae",
+              "n": 89
+            },
+            {
+              "block": "Caprifoliaceae",
+              "n": 35
+            },
+            {
+              "block": "Asteraceae",
+              "n": 29
+            },
+            {
+              "block": "Malvaceae",
+              "n": 16
+            },
+            {
+              "block": "Poaceae",
+              "n": 16
+            }
+          ],
+          "AD": [
+            {
+              "block": "Oleaceae",
+              "n": 20
+            },
+            {
+              "block": "Begoniaceae",
+              "n": 1
+            },
+            {
+              "block": "Fabaceae",
+              "n": 1
+            },
+            {
+              "block": "Burseraceae",
+              "n": 1
+            },
+            {
+              "block": "Sapindaceae",
+              "n": 1
+            }
+          ],
+          "GM": [
+            {
+              "block": "Poaceae",
+              "n": 10
+            },
+            {
+              "block": "Ranunculaceae",
+              "n": 2
+            },
+            {
+              "block": "Caryophyllaceae",
+              "n": 1
+            }
+          ],
+          "AM": [
+            {
+              "block": "Solanaceae",
+              "n": 54
+            },
+            {
+              "block": "Araliaceae",
+              "n": 27
+            },
+            {
+              "block": "Ranunculaceae",
+              "n": 14
+            },
+            {
+              "block": "Fabaceae",
+              "n": 12
+            },
+            {
+              "block": "Clusiaceae",
+              "n": 2
+            }
+          ]
+        },
+        "equal_block_female_fraction_difference": 0.5,
+        "blocks_favoring_individual_female": 4,
+        "blocks_favoring_flower_female": 0,
+        "test_status": "coverage_gate"
+      },
+      "single_reference": {
+        "blocks": 84,
+        "both_levels_blocks": 1,
+        "both_levels_species": 10,
+        "informative_blocks": 0,
+        "informative_species": 0,
+        "both_levels_tables": {
+          "Anton1995": [
+            [
+              1,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ]
+        },
+        "top5_by_state": {
+          "GD": [
+            {
+              "block": "Berg1989",
+              "n": 55
+            },
+            {
+              "block": "Godin2013",
+              "n": 44
+            },
+            {
+              "block": "Weiblen2000",
+              "n": 8
+            },
+            {
+              "block": "Andreasen2012",
+              "n": 7
+            },
+            {
+              "block": "DrewSytsma2013",
+              "n": 6
+            }
+          ],
+          "AD": [
+            {
+              "block": "Wallender2008",
+              "n": 10
+            },
+            {
+              "block": "Green2002",
+              "n": 6
+            },
+            {
+              "block": "Doorenbos1998",
+              "n": 1
+            },
+            {
+              "block": "Finkeldey2007",
+              "n": 1
+            },
+            {
+              "block": "Lepart1992",
+              "n": 1
+            }
+          ],
+          "GM": [
+            {
+              "block": "Anton1995",
+              "n": 9
+            },
+            {
+              "block": "Soza2012",
+              "n": 2
+            },
+            {
+              "block": "Sloan2009",
+              "n": 1
+            },
+            {
+              "block": "Edgar2000",
+              "n": 1
+            }
+          ],
+          "AM": [
+            {
+              "block": "solsource",
+              "n": 16
+            },
+            {
+              "block": "http://mesh.biology.washington.edu/thalictrum/browse",
+              "n": 10
+            },
+            {
+              "block": "Wen2011",
+              "n": 5
+            },
+            {
+              "block": "Torres-Colin2009",
+              "n": 5
+            },
+            {
+              "block": "vorontsova2013",
+              "n": 5
+            }
+          ]
+        },
+        "equal_block_female_fraction_difference": 0,
+        "blocks_favoring_individual_female": 0,
+        "blocks_favoring_flower_female": 0,
+        "test_status": "coverage_gate"
+      },
+      "equal_genus_marginal": {
+        "F": 0.14772727272727273,
+        "I": 0.72
+      },
+      "equal_family_marginal": {
+        "F": 0.18055555555555555,
+        "I": 0.8095238095238095
+      },
+      "leave_family_out_raw_OR_range": [
+        41.22435897435897,
+        469.61538461538464
+      ]
+    },
+    "all_exact_names_sensitivity": {
+      "n": 464,
+      "raw_species": {
+        "counts": [
+          [
+            244,
+            24
+          ],
+          [
+            13,
+            183
+          ]
+        ],
+        "OR_individual_vs_flower_female_specialist": 143.1153846153846,
+        "female_fraction_individual": 0.9104477611940298,
+        "female_fraction_flower": 0.0663265306122449
+      },
+      "states": {
+        "GD": 244,
+        "AM": 183,
+        "AD": 24,
+        "GM": 13
+      },
+      "genus_counts_by_state": {
+        "AD": 8,
+        "AM": 10,
+        "GD": 20,
+        "GM": 3
+      },
+      "family_counts_by_state": {
+        "AD": 5,
+        "AM": 8,
+        "GD": 19,
+        "GM": 3
+      },
+      "one_reference_species": 351,
+      "genus": {
+        "blocks": 31,
+        "both_levels_blocks": 6,
+        "both_levels_species": 74,
+        "informative_blocks": 3,
+        "informative_species": 29,
+        "both_levels_tables": {
+          "bauhinia": [
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              13
+            ]
+          ],
+          "fraxinus": [
+            [
+              0,
+              11
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "garcinia": [
+            [
+              2,
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "olea": [
+            [
+              0,
+              6
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "poa": [
+            [
+              16,
+              0
+            ],
+            [
+              10,
+              0
+            ]
+          ],
+          "silene": [
+            [
+              8,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        "top5_by_state": {
+          "GD": [
+            {
+              "block": "ficus",
+              "n": 100
+            },
+            {
+              "block": "valeriana",
+              "n": 40
+            },
+            {
+              "block": "cirsium",
+              "n": 30
+            },
+            {
+              "block": "sidalcea",
+              "n": 19
+            },
+            {
+              "block": "poa",
+              "n": 16
+            }
+          ],
+          "AD": [
+            {
+              "block": "fraxinus",
+              "n": 11
+            },
+            {
+              "block": "olea",
+              "n": 6
+            },
+            {
+              "block": "phillyrea",
+              "n": 2
+            },
+            {
+              "block": "acer",
+              "n": 1
+            },
+            {
+              "block": "chionanthus",
+              "n": 1
+            }
+          ],
+          "GM": [
+            {
+              "block": "poa",
+              "n": 10
+            },
+            {
+              "block": "thalictrum",
+              "n": 2
+            },
+            {
+              "block": "silene",
+              "n": 1
+            }
+          ],
+          "AM": [
+            {
+              "block": "solanum",
+              "n": 118
+            },
+            {
+              "block": "aralia",
+              "n": 24
+            },
+            {
+              "block": "thalictrum",
+              "n": 17
+            },
+            {
+              "block": "bauhinia",
+              "n": 13
+            },
+            {
+              "block": "polyscias",
+              "n": 5
+            }
+          ]
+        },
+        "equal_block_female_fraction_difference": 0.3333333333333333,
+        "blocks_favoring_individual_female": 3,
+        "blocks_favoring_flower_female": 0,
+        "test_status": "coverage_gate"
+      },
+      "family": {
+        "blocks": 25,
+        "both_levels_blocks": 6,
+        "both_levels_species": 197,
+        "informative_blocks": 4,
+        "informative_species": 149,
+        "both_levels_tables": {
+          "Caryophyllaceae": [
+            [
+              8,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "Clusiaceae": [
+            [
+              2,
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "Fabaceae": [
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              13
+            ]
+          ],
+          "Oleaceae": [
+            [
+              0,
+              20
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "Poaceae": [
+            [
+              16,
+              0
+            ],
+            [
+              10,
+              0
+            ]
+          ],
+          "Solanaceae": [
+            [
+              2,
+              0
+            ],
+            [
+              0,
+              118
+            ]
+          ]
+        },
+        "top5_by_state": {
+          "GD": [
+            {
+              "block": "Moraceae",
+              "n": 100
+            },
+            {
+              "block": "Caprifoliaceae",
+              "n": 40
+            },
+            {
+              "block": "Asteraceae",
+              "n": 30
+            },
+            {
+              "block": "Malvaceae",
+              "n": 19
+            },
+            {
+              "block": "Poaceae",
+              "n": 16
+            }
+          ],
+          "AD": [
+            {
+              "block": "Oleaceae",
+              "n": 20
+            },
+            {
+              "block": "Begoniaceae",
+              "n": 1
+            },
+            {
+              "block": "Fabaceae",
+              "n": 1
+            },
+            {
+              "block": "Burseraceae",
+              "n": 1
+            },
+            {
+              "block": "Sapindaceae",
+              "n": 1
+            }
+          ],
+          "GM": [
+            {
+              "block": "Poaceae",
+              "n": 10
+            },
+            {
+              "block": "Ranunculaceae",
+              "n": 2
+            },
+            {
+              "block": "Caryophyllaceae",
+              "n": 1
+            }
+          ],
+          "AM": [
+            {
+              "block": "Solanaceae",
+              "n": 118
+            },
+            {
+              "block": "Araliaceae",
+              "n": 29
+            },
+            {
+              "block": "Ranunculaceae",
+              "n": 17
+            },
+            {
+              "block": "Fabaceae",
+              "n": 13
+            },
+            {
+              "block": "Clusiaceae",
+              "n": 2
+            }
+          ]
+        },
+        "equal_block_female_fraction_difference": 0.5,
+        "blocks_favoring_individual_female": 4,
+        "blocks_favoring_flower_female": 0,
+        "test_status": "coverage_gate"
+      },
+      "single_reference": {
+        "blocks": 89,
+        "both_levels_blocks": 1,
+        "both_levels_species": 10,
+        "informative_blocks": 0,
+        "informative_species": 0,
+        "both_levels_tables": {
+          "Anton1995": [
+            [
+              1,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ]
+        },
+        "top5_by_state": {
+          "GD": [
+            {
+              "block": "Berg1989",
+              "n": 62
+            },
+            {
+              "block": "Godin2013",
+              "n": 46
+            },
+            {
+              "block": "Weiblen2000",
+              "n": 11
+            },
+            {
+              "block": "Andreasen2012",
+              "n": 8
+            },
+            {
+              "block": "DrewSytsma2013",
+              "n": 6
+            }
+          ],
+          "AD": [
+            {
+              "block": "Wallender2008",
+              "n": 10
+            },
+            {
+              "block": "Green2002",
+              "n": 6
+            },
+            {
+              "block": "Gleiser2000",
+              "n": 1
+            },
+            {
+              "block": "Finkeldey2007",
+              "n": 1
+            },
+            {
+              "block": "Lepart1992",
+              "n": 1
+            }
+          ],
+          "GM": [
+            {
+              "block": "Anton1995",
+              "n": 9
+            },
+            {
+              "block": "Soza2012",
+              "n": 2
+            },
+            {
+              "block": "Sloan2009",
+              "n": 1
+            },
+            {
+              "block": "Edgar2000",
+              "n": 1
+            }
+          ],
+          "AM": [
+            {
+              "block": "solsource",
+              "n": 51
+            },
+            {
+              "block": "http://mesh.biology.washington.edu/thalictrum/browse",
+              "n": 12
+            },
+            {
+              "block": "vorontsova2013",
+              "n": 9
+            },
+            {
+              "block": "Wen2011",
+              "n": 6
+            },
+            {
+              "block": "bean2001",
+              "n": 5
+            }
+          ]
+        },
+        "equal_block_female_fraction_difference": 0,
+        "blocks_favoring_individual_female": 0,
+        "blocks_favoring_flower_female": 0,
+        "test_status": "coverage_gate"
+      },
+      "equal_genus_marginal": {
+        "F": 0.14593301435406697,
+        "I": 0.7307692307692307
+      },
+      "equal_family_marginal": {
+        "F": 0.1783625730994152,
+        "I": 0.8181818181818182
+      },
+      "leave_family_out_raw_OR_range": [
+        50.416666666666664,
+        849.3076923076923
+      ]
+    }
+  },
+  "aggregate_sensitivity": {
+    "remove_ficus_GD_only": {
+      "counts": [
+        [
+          131,
+          24
+        ],
+        [
+          13,
+          113
+        ]
+      ],
+      "OR": 47.44551282051282
+    },
+    "remove_ficus_and_solanum": {
+      "counts": [
+        [
+          131,
+          24
+        ],
+        [
+          13,
+          59
+        ]
+      ],
+      "OR": 24.772435897435898
+    }
+  }
+}

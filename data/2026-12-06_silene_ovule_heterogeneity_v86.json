@@ -1,0 +1,463 @@
+{
+  "source": {
+    "repo": "echandle2228/Silene_SexRatio_Mechanisms",
+    "ref": "a531a970286a31af254fe9c706d9c964e49af06e",
+    "files": [
+      {
+        "path": "Raw_Data/Data/Pollen_Deposition.csv",
+        "sha": "481c85b6187096fb988c991abb3f94f0049b9cfa"
+      },
+      {
+        "path": "Raw_Data/Data/Pollen_Deposition_Data_all.csv",
+        "sha": "ba1fe45f0a6bfb1159ae364f474f5a332d1750e7"
+      },
+      {
+        "path": "Raw_Data/Data/Ovule_Count_2025.csv",
+        "sha": "775dfd26c45ccb4ab9a6923a9ecaa33e414b539f"
+      },
+      {
+        "path": "Raw_Data/Data/Ovule_Count_2025_meta.csv",
+        "sha": "010ef5d56c9b9322e4a5d86b27109c85fc428cc1"
+      }
+    ]
+  },
+  "source_rows": [
+    175,
+    525,
+    429,
+    40
+  ],
+  "qc": {
+    "y24": {
+      "source_rows": 525,
+      "unmatched_or_ambiguous": 21,
+      "duplicate_count_rows": 6,
+      "damaged_or_missing": 101
+    },
+    "y25": {
+      "source_rows": 429,
+      "unmatched_or_ambiguous": 0,
+      "duplicate_count_rows": 2,
+      "damaged_or_missing": 58
+    }
+  },
+  "panels": {
+    "2024_intact": {
+      "F": {
+        "flowers": 201,
+        "plants": 53,
+        "ovule_present_flower_weighted": 0.8009950248756219,
+        "ovule_present_plant_weighted": 0.8402066486972148,
+        "mean_ovules_per_flower": 21.427860696517413,
+        "mean_ovules_given_positive": 26.751552795031056,
+        "plants_all_zero": 1,
+        "plants_all_positive": 32,
+        "plants_mixed": 20,
+        "plants_ge3": 35,
+        "plants_ge3_all_zero": 0,
+        "plants_ge3_all_positive": 17,
+        "plants_ge3_mixed": 18
+      },
+      "H": {
+        "flowers": 196,
+        "plants": 55,
+        "ovule_present_flower_weighted": 0.5918367346938775,
+        "ovule_present_plant_weighted": 0.6361399711399711,
+        "mean_ovules_per_flower": 15.28061224489796,
+        "mean_ovules_given_positive": 25.81896551724138,
+        "plants_all_zero": 6,
+        "plants_all_positive": 19,
+        "plants_mixed": 30,
+        "plants_ge3": 33,
+        "plants_ge3_all_zero": 0,
+        "plants_ge3_all_positive": 4,
+        "plants_ge3_mixed": 29
+      },
+      "H_presence_permutation": {
+        "n_plants_ge3": 33,
+        "observed": {
+          "all_zero": 0,
+          "all_positive": 4,
+          "mixed": 29,
+          "mean_squared_proportion": 0.4055626608106767
+        },
+        "null": {
+          "all_zero": {
+            "mean": 0.3136313631363136,
+            "interval": [
+              0,
+              2
+            ],
+            "p_upper": 1,
+            "p_lower": 0.7229
+          },
+          "all_positive": {
+            "mean": 3.985198519851985,
+            "interval": [
+              1,
+              7
+            ],
+            "p_upper": 0.6084,
+            "p_lower": 0.6441
+          },
+          "mixed": {
+            "mean": 28.701170117011703,
+            "interval": [
+              25,
+              32
+            ],
+            "p_upper": 0.564,
+            "p_lower": 0.6752
+          },
+          "mean_squared_proportion": {
+            "mean": 0.4085075995025714,
+            "interval": [
+              0.3619657497117814,
+              0.4575020184841612
+            ],
+            "p_upper": 0.5391,
+            "p_lower": 0.461
+          }
+        },
+        "scope": "within observed site/week permute ovule presence, conditional on number of sampled flowers per plant; nonindependent flowers and shared developmental conditions may produce clustering, not proof of fixed genetic sterility"
+      },
+      "H_stigma_association": {
+        "plants": 40,
+        "flowers": 180,
+        "plants_with_stigma_variation": 37,
+        "within_plant_ovule_presence_RD_per_mm": 0.24057672474811762,
+        "between_plant_site_adjusted_RD_per_mm": 0.1275726329261541,
+        "conditional_plant_bootstrap_95": [
+          [
+            0.18454438052405436,
+            0.31618184597489085
+          ],
+          [
+            0.06186889522027389,
+            0.21757512303469562
+          ]
+        ],
+        "scope": "descriptive linear probability association with measured stigma length, within and between plants; no causal inference or prediction from pollen output, no size measures in this test"
+      },
+      "H_crossweek": {
+        "plants": 28,
+        "first_week_all_zero": 1,
+        "first_week_all_zero_last_positive": 0,
+        "first_week_all_positive_last_zero": 8,
+        "mean_log_loss_gain_from_first_week": -0.011912534830542689,
+        "conditional_plant_bootstrap_95": [
+          -0.19522798720473206,
+          0.1745625529062546
+        ],
+        "scope": "first/last sampled weeks in 2024 only; prior from other plants' last observations at same site, fixed shrinkage strength 3; not a prospective or external-year validation; week/phenology and sample size confounding possible"
+      }
+    },
+    "2024_strict_unflagged": {
+      "F": {
+        "flowers": 186,
+        "plants": 53,
+        "ovule_present_flower_weighted": 0.8064516129032258,
+        "ovule_present_plant_weighted": 0.8433737646001797,
+        "mean_ovules_per_flower": 22.021505376344088,
+        "mean_ovules_given_positive": 27.30666666666667,
+        "plants_all_zero": 1,
+        "plants_all_positive": 33,
+        "plants_mixed": 19,
+        "plants_ge3": 32,
+        "plants_ge3_all_zero": 0,
+        "plants_ge3_all_positive": 16,
+        "plants_ge3_mixed": 16
+      },
+      "H": {
+        "flowers": 170,
+        "plants": 52,
+        "ovule_present_flower_weighted": 0.5647058823529412,
+        "ovule_present_plant_weighted": 0.6074099511599512,
+        "mean_ovules_per_flower": 15.158823529411764,
+        "mean_ovules_given_positive": 26.84375,
+        "plants_all_zero": 7,
+        "plants_all_positive": 17,
+        "plants_mixed": 28,
+        "plants_ge3": 28,
+        "plants_ge3_all_zero": 0,
+        "plants_ge3_all_positive": 3,
+        "plants_ge3_mixed": 25
+      },
+      "H_presence_permutation": {
+        "n_plants_ge3": 28,
+        "observed": {
+          "all_zero": 0,
+          "all_positive": 3,
+          "mixed": 25,
+          "mean_squared_proportion": 0.38252517839146255
+        },
+        "null": {
+          "all_zero": {
+            "mean": 0.47194719471947194,
+            "interval": [
+              0,
+              2
+            ],
+            "p_upper": 1,
+            "p_lower": 0.6065
+          },
+          "all_positive": {
+            "mean": 3.137013701370137,
+            "interval": [
+              1,
+              6
+            ],
+            "p_upper": 0.6739,
+            "p_lower": 0.6218
+          },
+          "mixed": {
+            "mean": 24.39103910391039,
+            "interval": [
+              21,
+              27
+            ],
+            "p_upper": 0.4952,
+            "p_lower": 0.7589
+          },
+          "mean_squared_proportion": {
+            "mean": 0.3788117049313139,
+            "interval": [
+              0.3278050001912141,
+              0.4324293407839325
+            ],
+            "p_upper": 0.4333,
+            "p_lower": 0.5669
+          }
+        },
+        "scope": "within observed site/week permute ovule presence, conditional on number of sampled flowers per plant; nonindependent flowers and shared developmental conditions may produce clustering, not proof of fixed genetic sterility"
+      },
+      "H_stigma_association": {
+        "plants": 37,
+        "flowers": 154,
+        "plants_with_stigma_variation": 35,
+        "within_plant_ovule_presence_RD_per_mm": 0.24623970871258563,
+        "between_plant_site_adjusted_RD_per_mm": 0.16673944127975587,
+        "conditional_plant_bootstrap_95": [
+          [
+            0.19554069909746505,
+            0.3154011940990885
+          ],
+          [
+            0.10576744852148419,
+            0.2788667177438415
+          ]
+        ],
+        "scope": "descriptive linear probability association with measured stigma length, within and between plants; no causal inference or prediction from pollen output, no size measures in this test"
+      },
+      "H_crossweek": {
+        "plants": 25,
+        "first_week_all_zero": 1,
+        "first_week_all_zero_last_positive": 0,
+        "first_week_all_positive_last_zero": 8,
+        "mean_log_loss_gain_from_first_week": -0.005304010766052345,
+        "conditional_plant_bootstrap_95": [
+          -0.1959624440643528,
+          0.18953097735625116
+        ],
+        "scope": "first/last sampled weeks in 2024 only; prior from other plants' last observations at same site, fixed shrinkage strength 3; not a prospective or external-year validation; week/phenology and sample size confounding possible"
+      }
+    },
+    "2025_intact": {
+      "F": {
+        "flowers": 178,
+        "plants": 20,
+        "ovule_present_flower_weighted": 0.949438202247191,
+        "ovule_present_plant_weighted": 0.9438492063492063,
+        "mean_ovules_per_flower": 29.98876404494382,
+        "mean_ovules_given_positive": 31.585798816568047,
+        "plants_all_zero": 0,
+        "plants_all_positive": 14,
+        "plants_mixed": 6,
+        "plants_ge3": 20,
+        "plants_ge3_all_zero": 0,
+        "plants_ge3_all_positive": 14,
+        "plants_ge3_mixed": 6
+      },
+      "H": {
+        "flowers": 191,
+        "plants": 20,
+        "ovule_present_flower_weighted": 0.6963350785340314,
+        "ovule_present_plant_weighted": 0.7140394327894328,
+        "mean_ovules_per_flower": 22.162303664921467,
+        "mean_ovules_given_positive": 31.827067669172934,
+        "plants_all_zero": 0,
+        "plants_all_positive": 5,
+        "plants_mixed": 15,
+        "plants_ge3": 20,
+        "plants_ge3_all_zero": 0,
+        "plants_ge3_all_positive": 5,
+        "plants_ge3_mixed": 15
+      },
+      "H_presence_permutation": {
+        "n_plants_ge3": 20,
+        "observed": {
+          "all_zero": 0,
+          "all_positive": 5,
+          "mixed": 15,
+          "mean_squared_proportion": 0.5857655827406182
+        },
+        "null": {
+          "all_zero": {
+            "mean": 0.0037003700370037006,
+            "interval": [
+              0,
+              0
+            ],
+            "p_upper": 1,
+            "p_lower": 0.9963
+          },
+          "all_positive": {
+            "mean": 1.4521452145214522,
+            "interval": [
+              0,
+              3
+            ],
+            "p_upper": 0.0023,
+            "p_lower": 1
+          },
+          "mixed": {
+            "mean": 18.544154415441543,
+            "interval": [
+              17,
+              20
+            ],
+            "p_upper": 1,
+            "p_lower": 0.0023
+          },
+          "mean_squared_proportion": {
+            "mean": 0.5301746101244742,
+            "interval": [
+              0.5174036809210897,
+              0.5470047407230146
+            ],
+            "p_upper": 0.0001,
+            "p_lower": 1
+          }
+        },
+        "scope": "within observed site/week permute ovule presence, conditional on number of sampled flowers per plant; nonindependent flowers and shared developmental conditions may produce clustering, not proof of fixed genetic sterility"
+      },
+      "H_stigma_association": {
+        "plants": 20,
+        "flowers": 190,
+        "plants_with_stigma_variation": 20,
+        "within_plant_ovule_presence_RD_per_mm": 0.12691693994748648,
+        "between_plant_site_adjusted_RD_per_mm": 0.25881866903727624,
+        "conditional_plant_bootstrap_95": [
+          [
+            0.09226292496262467,
+            0.1617923333072927
+          ],
+          [
+            0.12969425169113602,
+            0.36536548692767734
+          ]
+        ],
+        "scope": "descriptive linear probability association with measured stigma length, within and between plants; no causal inference or prediction from pollen output, no size measures in this test"
+      }
+    },
+    "2025_strict_unflagged": {
+      "F": {
+        "flowers": 152,
+        "plants": 20,
+        "ovule_present_flower_weighted": 0.9802631578947368,
+        "ovule_present_plant_weighted": 0.9785714285714286,
+        "mean_ovules_per_flower": 31.769736842105264,
+        "mean_ovules_given_positive": 32.40939597315436,
+        "plants_all_zero": 0,
+        "plants_all_positive": 18,
+        "plants_mixed": 2,
+        "plants_ge3": 20,
+        "plants_ge3_all_zero": 0,
+        "plants_ge3_all_positive": 18,
+        "plants_ge3_mixed": 2
+      },
+      "H": {
+        "flowers": 151,
+        "plants": 20,
+        "ovule_present_flower_weighted": 0.7483443708609272,
+        "ovule_present_plant_weighted": 0.7393055555555557,
+        "mean_ovules_per_flower": 24.364238410596027,
+        "mean_ovules_given_positive": 32.557522123893804,
+        "plants_all_zero": 0,
+        "plants_all_positive": 8,
+        "plants_mixed": 12,
+        "plants_ge3": 20,
+        "plants_ge3_all_zero": 0,
+        "plants_ge3_all_positive": 8,
+        "plants_ge3_mixed": 12
+      },
+      "H_presence_permutation": {
+        "n_plants_ge3": 20,
+        "observed": {
+          "all_zero": 0,
+          "all_positive": 8,
+          "mixed": 12,
+          "mean_squared_proportion": 0.6322797067901235
+        },
+        "null": {
+          "all_zero": {
+            "mean": 0.0268026802680268,
+            "interval": [
+              0,
+              1
+            ],
+            "p_upper": 1,
+            "p_lower": 0.9732
+          },
+          "all_positive": {
+            "mean": 4.3072307230723075,
+            "interval": [
+              2,
+              7
+            ],
+            "p_upper": 0.003,
+            "p_lower": 0.9998
+          },
+          "mixed": {
+            "mean": 15.665966596659667,
+            "interval": [
+              13,
+              18
+            ],
+            "p_upper": 0.9997,
+            "p_lower": 0.0038
+          },
+          "mean_squared_proportion": {
+            "mean": 0.6181427856134397,
+            "interval": [
+              0.5971092013888889,
+              0.6429811535493828
+            ],
+            "p_upper": 0.119,
+            "p_lower": 0.8811
+          }
+        },
+        "scope": "within observed site/week permute ovule presence, conditional on number of sampled flowers per plant; nonindependent flowers and shared developmental conditions may produce clustering, not proof of fixed genetic sterility"
+      },
+      "H_stigma_association": {
+        "plants": 20,
+        "flowers": 150,
+        "plants_with_stigma_variation": 20,
+        "within_plant_ovule_presence_RD_per_mm": 0.12652164425616444,
+        "between_plant_site_adjusted_RD_per_mm": 0.2481906365441158,
+        "conditional_plant_bootstrap_95": [
+          [
+            0.07639044824138776,
+            0.18981257024146578
+          ],
+          [
+            0.1116618969982118,
+            0.36582847157780113
+          ]
+        ],
+        "scope": "descriptive linear probability association with measured stigma length, within and between plants; no causal inference or prediction from pollen output, no size measures in this test"
+      }
+    }
+  },
+  "scope": "2024 and 2025 independent plant samples, not linked genets. One species and study. Ovule count zero is a measured structural/developmental proxy, not proof of permanent female sterility or pollen fertility. Exclude missing/degraded records, inspect stricter all-unflagged subset; note filters may select against real biological abortion. 2024 site-week and 2025 site conditional permutation."
+}

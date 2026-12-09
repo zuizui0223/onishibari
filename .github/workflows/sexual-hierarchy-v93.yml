@@ -1,0 +1,26 @@
+name: v93 corrected plant-only sex hierarchy and life history
+on:
+  push:
+    branches: [research/sex-function-transition-v68-20261127]
+    paths:
+      - scripts/sexual_hierarchy_lifehistory_v93.py
+      - .github/workflows/sexual-hierarchy-v93.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  hierarchy:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 9
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install pandas==2.2.3 scipy==1.15.3 openpyxl==3.1.5 xlrd==2.0.1
+      - run: python scripts/sexual_hierarchy_lifehistory_v93.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: hierarchy-v93-aggregate
+          path: analysis_results_hierarchy_v93/
