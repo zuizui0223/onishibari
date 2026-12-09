@@ -1,0 +1,26 @@
+name: v98 capitulum architecture source audit
+on:
+  push:
+    branches: [research/sex-function-transition-v68-20261127]
+    paths:
+      - scripts/capitulum_sources_v98.py
+      - .github/workflows/capitulum-v98.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  sources:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install pandas==2.2.3 scipy==1.15.3 openpyxl==3.1.5 xlrd==2.0.1
+      - run: python scripts/capitulum_sources_v98.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: capitulum-v98-source-audit
+          path: analysis_results_capitulum_v98/
