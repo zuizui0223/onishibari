@@ -1,0 +1,982 @@
+{
+  "checks": 108,
+  "example": {
+    "A": {
+      "nhead": 4,
+      "m": 5,
+      "rB": 0.2,
+      "rW": 0.2,
+      "rbar": 0.19999999999999998,
+      "b": 0.5,
+      "W_plant": 1.1704788208007812,
+      "W_head": 1.25,
+      "W_flower": 1.5,
+      "head_gain": 0.07952117919921875,
+      "flower_extra_gain": 0.25,
+      "flower_total_gain": 0.32952117919921875,
+      "cost_head": 0.05,
+      "extra_cost_flower": 0.1,
+      "net": {
+        "plant": 1.1704788208007812,
+        "head": 1.2,
+        "flower": 1.3499999999999999
+      },
+      "maximizers": [
+        "flower"
+      ]
+    },
+    "B": {
+      "nhead": 4,
+      "m": 5,
+      "rB": 0,
+      "rW": 0.95,
+      "rbar": 0.19999999999999998,
+      "b": 0.5,
+      "W_plant": 1.187043882906437,
+      "W_head": 1.484375,
+      "W_flower": 1.5,
+      "head_gain": 0.2973311170935631,
+      "flower_extra_gain": 0.015625,
+      "flower_total_gain": 0.3129561170935631,
+      "cost_head": 0.05,
+      "extra_cost_flower": 0.1,
+      "net": {
+        "plant": 1.187043882906437,
+        "head": 1.434375,
+        "flower": 1.3499999999999999
+      },
+      "maximizers": [
+        "head"
+      ]
+    }
+  },
+  "sweep": [
+    {
+      "nhead": 4,
+      "m": 5,
+      "rB": 0,
+      "rW": 0.9500000000000001,
+      "rbar": 0.2,
+      "b": 0.5,
+      "W_plant": 1.187043882906437,
+      "W_head": 1.484375,
+      "W_flower": 1.5,
+      "head_gain": 0.2973311170935631,
+      "flower_extra_gain": 0.015625,
+      "flower_total_gain": 0.3129561170935631,
+      "cost_head": 0.05,
+      "extra_cost_flower": 0.1,
+      "net": {
+        "plant": 1.187043882906437,
+        "head": 1.434375,
+        "flower": 1.3499999999999999
+      },
+      "maximizers": [
+        "head"
+      ]
+    },
+    {
+      "nhead": 4,
+      "m": 5,
+      "rB": 0.01,
+      "rW": 0.9125000000000001,
+      "rbar": 0.2,
+      "b": 0.5,
+      "W_plant": 1.1892595297241515,
+      "W_head": 1.47265625,
+      "W_flower": 1.5,
+      "head_gain": 0.2833967202758485,
+      "flower_extra_gain": 0.02734375,
+      "flower_total_gain": 0.3107404702758485,
+      "cost_head": 0.05,
+      "extra_cost_flower": 0.1,
+      "net": {
+        "plant": 1.1892595297241515,
+        "head": 1.42265625,
+        "flower": 1.3499999999999999
+      },
+      "maximizers": [
+        "head"
+      ]
+    },
+    {
+      "nhead": 4,
+      "m": 5,
+      "rB": 0.02,
+      "rW": 0.8750000000000001,
+      "rbar": 0.2,
+      "b": 0.5,
+      "W_plant": 1.1910271068318194,
+      "W_head": 1.4609375,
+      "W_flower": 1.5,
+      "head_gain": 0.26991039316818055,
+      "flower_extra_gain": 0.0390625,
+      "flower_total_gain": 0.30897289316818055,
+      "cost_head": 0.05,
+      "extra_cost_flower": 0.1,
+      "net": {
+        "plant": 1.1910271068318194,
+        "head": 1.4109375,
+        "flower": 1.3499999999999999
+      },
+      "maximizers": [
+        "head"
+      ]
+    },
+    {
+      "nhead": 4,
+      "m": 5,
+      "rB": 0.030000000000000006,
+      "rW": 0.8375,
+      "rbar": 0.2,
+      "b": 0.5,
+      "W_plant": 1.1923803473952517,
+      "W_head": 1.44921875,
+      "W_flower": 1.5,
+      "head_gain": 0.25683840260474833,
+      "flower_extra_gain": 0.05078125,
+      "flower_total_gain": 0.30761965260474833,
+      "cost_head": 0.05,
+      "extra_cost_flower": 0.1,
+      "net": {
+        "plant": 1.1923803473952517,
+        "head": 1.39921875,
+        "flower": 1.3499999999999999
+      },
+      "maximizers": [
+        "head"
+      ]
+    },
+    {
+      "nhead": 4,
+      "m": 5,
+      "rB": 0.04,
+      "rW": 0.8,
+      "rbar": 0.2,
+      "b": 0.5,
+      "W_plant": 1.1933520518243315,
+      "W_head": 1.4375,
+      "W_flower": 1.5,
+      "head_gain": 0.24414794817566854,
+      "flower_extra_gain": 0.0625,
+      "flower_total_gain": 0.30664794817566854,
+      "cost_head": 0.05,
+      "extra_cost_flower": 0.1,
+      "net": {
+        "plant": 1.1933520518243315,
+        "head": 1.3875,
+        "flower": 1.3499999999999999
+      },
+      "maximizers": [
+        "head"
+      ]
+    },
+    {
+      "nhead": 4,
+      "m": 5,
+      "rB": 0.05,
+      "rW": 0.7625000000000001,
+      "rbar": 0.2,
+      "b": 0.5,
+      "W_plant": 1.1939736809581518,
+      "W_head": 1.42578125,
+      "W_flower": 1.5,
+      "head_gain": 0.23180756904184818,
+      "flower_extra_gain": 0.07421875,
+      "flower_total_gain": 0.3060263190418482,
+      "cost_head": 0.05,
+      "extra_cost_flower": 0.1,
+      "net": {
+        "plant": 1.1939736809581518,
+        "head": 1.37578125,
+        "flower": 1.3499999999999999
+      },
+      "maximizers": [
+        "head"
+      ]
+    },
+    {
+      "nhead": 4,
+      "m": 5,
+      "rB": 0.06000000000000001,
+      "rW": 0.7250000000000001,
+      "rbar": 0.20000000000000004,
+      "b": 0.5,
+      "W_plant": 1.1942748849931752,
+      "W_head": 1.4140625,
+      "W_flower": 1.5,
+      "head_gain": 0.21978761500682475,
+      "flower_extra_gain": 0.0859375,
+      "flower_total_gain": 0.30572511500682475,
+      "cost_head": 0.05,
+      "extra_cost_flower": 0.1,
+      "net": {
+        "plant": 1.1942748849931752,
+        "head": 1.3640625,
+        "flower": 1.3499999999999999
+      },
+      "maximizers": [
+        "head"
+      ]
+    },
+    {
+      "nhead": 4,
+      "m": 5,
+      "rB": 0.07,
+      "rW": 0.6875,
+      "rbar": 0.19999999999999998,
+      "b": 0.5,
+      "W_plant": 1.1942829592349429,
+      "W_head": 1.40234375,
+      "W_flower": 1.5,
+      "head_gain": 0.20806079076505712,
+      "flower_extra_gain": 0.09765625,
+      "flower_total_gain": 0.3057170407650571,
+      "cost_head": 0.05,
+      "extra_cost_flower": 0.1,
+      "net": {
+        "plant": 1.1942829592349429,
+        "head": 1.35234375,
+        "flower": 1.3499999999999999
+      },
+      "maximizers": [
+        "head"
+      ]
+    },
+    {
+      "nhead": 4,
+      "m": 5,
+      "rB": 0.08,
+      "rW": 0.6500000000000001,
+      "rbar": 0.20000000000000004,
+      "b": 0.5,
+      "W_plant": 1.19402221651541,
+      "W_head": 1.390625,
+      "W_flower": 1.5,
+      "head_gain": 0.19660278348459004,
+      "flower_extra_gain": 0.109375,
+      "flower_total_gain": 0.30597778348459004,
+      "cost_head": 0.05,
+      "extra_cost_flower": 0.1,
+      "net": {
+        "plant": 1.19402221651541,
+        "head": 1.340625,
+        "flower": 1.3499999999999999
+      },
+      "maximizers": [
+        "flower"
+      ]
+    },
+    {
+      "nhead": 4,
+      "m": 5,
+      "rB": 0.09,
+      "rW": 0.6125,
+      "rbar": 0.19999999999999998,
+      "b": 0.5,
+      "W_plant": 1.1935132647002593,
+      "W_head": 1.37890625,
+      "W_flower": 1.5,
+      "head_gain": 0.1853929852997407,
+      "flower_extra_gain": 0.12109375,
+      "flower_total_gain": 0.3064867352997407,
+      "cost_head": 0.05,
+      "extra_cost_flower": 0.1,
+      "net": {
+        "plant": 1.1935132647002593,
+        "head": 1.32890625,
+        "flower": 1.3499999999999999
+      },
+      "maximizers": [
+        "flower"
+      ]
+    },
+    {
+      "nhead": 4,
+      "m": 5,
+      "rB": 0.1,
+      "rW": 0.5750000000000001,
+      "rbar": 0.2,
+      "b": 0.5,
+      "W_plant": 1.1927721760860441,
+      "W_head": 1.3671875,
+      "W_flower": 1.5,
+      "head_gain": 0.17441532391395587,
+      "flower_extra_gain": 0.1328125,
+      "flower_total_gain": 0.30722782391395587,
+      "cost_head": 0.05,
+      "extra_cost_flower": 0.1,
+      "net": {
+        "plant": 1.1927721760860441,
+        "head": 1.3171875,
+        "flower": 1.3499999999999999
+      },
+      "maximizers": [
+        "flower"
+      ]
+    },
+    {
+      "nhead": 4,
+      "m": 5,
+      "rB": 0.11000000000000001,
+      "rW": 0.5375000000000001,
+      "rbar": 0.20000000000000004,
+      "b": 0.5,
+      "W_plant": 1.1918095336237806,
+      "W_head": 1.35546875,
+      "W_flower": 1.5,
+      "head_gain": 0.16365921637621939,
+      "flower_extra_gain": 0.14453125,
+      "flower_total_gain": 0.3081904663762194,
+      "cost_head": 0.05,
+      "extra_cost_flower": 0.1,
+      "net": {
+        "plant": 1.1918095336237806,
+        "head": 1.30546875,
+        "flower": 1.3499999999999999
+      },
+      "maximizers": [
+        "flower"
+      ]
+    },
+    {
+      "nhead": 4,
+      "m": 5,
+      "rB": 0.12000000000000002,
+      "rW": 0.5,
+      "rbar": 0.2,
+      "b": 0.5,
+      "W_plant": 1.1906293367663332,
+      "W_head": 1.34375,
+      "W_flower": 1.5,
+      "head_gain": 0.1531206632336668,
+      "flower_extra_gain": 0.15625,
+      "flower_total_gain": 0.3093706632336668,
+      "cost_head": 0.05,
+      "extra_cost_flower": 0.1,
+      "net": {
+        "plant": 1.1906293367663332,
+        "head": 1.29375,
+        "flower": 1.3499999999999999
+      },
+      "maximizers": [
+        "flower"
+      ]
+    },
+    {
+      "nhead": 4,
+      "m": 5,
+      "rB": 0.13,
+      "rW": 0.4625,
+      "rbar": 0.2,
+      "b": 0.5,
+      "W_plant": 1.189227747278178,
+      "W_head": 1.33203125,
+      "W_flower": 1.5,
+      "head_gain": 0.14280350272182196,
+      "flower_extra_gain": 0.16796875,
+      "flower_total_gain": 0.31077225272182196,
+      "cost_head": 0.05,
+      "extra_cost_flower": 0.1,
+      "net": {
+        "plant": 1.189227747278178,
+        "head": 1.28203125,
+        "flower": 1.3499999999999999
+      },
+      "maximizers": [
+        "flower"
+      ]
+    },
+    {
+      "nhead": 4,
+      "m": 5,
+      "rB": 0.14,
+      "rW": 0.42500000000000004,
+      "rbar": 0.2,
+      "b": 0.5,
+      "W_plant": 1.1875916525170442,
+      "W_head": 1.3203125,
+      "W_flower": 1.5,
+      "head_gain": 0.13272084748295576,
+      "flower_extra_gain": 0.1796875,
+      "flower_total_gain": 0.31240834748295576,
+      "cost_head": 0.05,
+      "extra_cost_flower": 0.1,
+      "net": {
+        "plant": 1.1875916525170442,
+        "head": 1.2703125,
+        "flower": 1.3499999999999999
+      },
+      "maximizers": [
+        "flower"
+      ]
+    },
+    {
+      "nhead": 4,
+      "m": 5,
+      "rB": 0.15,
+      "rW": 0.38750000000000007,
+      "rbar": 0.2,
+      "b": 0.5,
+      "W_plant": 1.1856970204381243,
+      "W_head": 1.30859375,
+      "W_flower": 1.5,
+      "head_gain": 0.1228967295618757,
+      "flower_extra_gain": 0.19140625,
+      "flower_total_gain": 0.3143029795618757,
+      "cost_head": 0.05,
+      "extra_cost_flower": 0.1,
+      "net": {
+        "plant": 1.1856970204381243,
+        "head": 1.25859375,
+        "flower": 1.3499999999999999
+      },
+      "maximizers": [
+        "flower"
+      ]
+    },
+    {
+      "nhead": 4,
+      "m": 5,
+      "rB": 0.16,
+      "rW": 0.3500000000000001,
+      "rbar": 0.2,
+      "b": 0.5,
+      "W_plant": 1.183507016813307,
+      "W_head": 1.296875,
+      "W_flower": 1.5,
+      "head_gain": 0.11336798318669294,
+      "flower_extra_gain": 0.203125,
+      "flower_total_gain": 0.31649298318669294,
+      "cost_head": 0.05,
+      "extra_cost_flower": 0.1,
+      "net": {
+        "plant": 1.183507016813307,
+        "head": 1.246875,
+        "flower": 1.3499999999999999
+      },
+      "maximizers": [
+        "flower"
+      ]
+    },
+    {
+      "nhead": 4,
+      "m": 5,
+      "rB": 0.17,
+      "rW": 0.3125,
+      "rbar": 0.2,
+      "b": 0.5,
+      "W_plant": 1.1809698508185198,
+      "W_head": 1.28515625,
+      "W_flower": 1.5,
+      "head_gain": 0.1041863991814802,
+      "flower_extra_gain": 0.21484375,
+      "flower_total_gain": 0.3190301491814802,
+      "cost_head": 0.05,
+      "extra_cost_flower": 0.1,
+      "net": {
+        "plant": 1.1809698508185198,
+        "head": 1.23515625,
+        "flower": 1.3499999999999999
+      },
+      "maximizers": [
+        "flower"
+      ]
+    },
+    {
+      "nhead": 4,
+      "m": 5,
+      "rB": 0.18,
+      "rW": 0.27500000000000013,
+      "rbar": 0.2,
+      "b": 0.5,
+      "W_plant": 1.1780163101256291,
+      "W_head": 1.2734375,
+      "W_flower": 1.5,
+      "head_gain": 0.09542118987437087,
+      "flower_extra_gain": 0.2265625,
+      "flower_total_gain": 0.32198368987437087,
+      "cost_head": 0.05,
+      "extra_cost_flower": 0.1,
+      "net": {
+        "plant": 1.1780163101256291,
+        "head": 1.2234375,
+        "flower": 1.3499999999999999
+      },
+      "maximizers": [
+        "flower"
+      ]
+    },
+    {
+      "nhead": 4,
+      "m": 5,
+      "rB": 0.19,
+      "rW": 0.23750000000000004,
+      "rbar": 0.2,
+      "b": 0.5,
+      "W_plant": 1.174556940828351,
+      "W_head": 1.26171875,
+      "W_flower": 1.5,
+      "head_gain": 0.08716180917164906,
+      "flower_extra_gain": 0.23828125,
+      "flower_total_gain": 0.32544305917164906,
+      "cost_head": 0.05,
+      "extra_cost_flower": 0.1,
+      "net": {
+        "plant": 1.174556940828351,
+        "head": 1.21171875,
+        "flower": 1.3499999999999999
+      },
+      "maximizers": [
+        "flower"
+      ]
+    },
+    {
+      "nhead": 4,
+      "m": 5,
+      "rB": 0.2,
+      "rW": 0.20000000000000007,
+      "rbar": 0.2,
+      "b": 0.5,
+      "W_plant": 1.1704788208007812,
+      "W_head": 1.25,
+      "W_flower": 1.5,
+      "head_gain": 0.07952117919921875,
+      "flower_extra_gain": 0.25,
+      "flower_total_gain": 0.32952117919921875,
+      "cost_head": 0.05,
+      "extra_cost_flower": 0.1,
+      "net": {
+        "plant": 1.1704788208007812,
+        "head": 1.2,
+        "flower": 1.3499999999999999
+      },
+      "maximizers": [
+        "flower"
+      ]
+    }
+  ],
+  "costgrid": [
+    {
+      "cH": 0,
+      "cF": 0,
+      "A": [
+        "flower"
+      ],
+      "B": [
+        "flower"
+      ]
+    },
+    {
+      "cH": 0,
+      "cF": 0.025,
+      "A": [
+        "flower"
+      ],
+      "B": [
+        "head"
+      ]
+    },
+    {
+      "cH": 0,
+      "cF": 0.05,
+      "A": [
+        "flower"
+      ],
+      "B": [
+        "head"
+      ]
+    },
+    {
+      "cH": 0,
+      "cF": 0.075,
+      "A": [
+        "flower"
+      ],
+      "B": [
+        "head"
+      ]
+    },
+    {
+      "cH": 0,
+      "cF": 0.1,
+      "A": [
+        "flower"
+      ],
+      "B": [
+        "head"
+      ]
+    },
+    {
+      "cH": 0,
+      "cF": 0.15,
+      "A": [
+        "flower"
+      ],
+      "B": [
+        "head"
+      ]
+    },
+    {
+      "cH": 0,
+      "cF": 0.2,
+      "A": [
+        "flower"
+      ],
+      "B": [
+        "head"
+      ]
+    },
+    {
+      "cH": 0.02,
+      "cF": 0,
+      "A": [
+        "flower"
+      ],
+      "B": [
+        "flower"
+      ]
+    },
+    {
+      "cH": 0.02,
+      "cF": 0.025,
+      "A": [
+        "flower"
+      ],
+      "B": [
+        "head"
+      ]
+    },
+    {
+      "cH": 0.02,
+      "cF": 0.05,
+      "A": [
+        "flower"
+      ],
+      "B": [
+        "head"
+      ]
+    },
+    {
+      "cH": 0.02,
+      "cF": 0.075,
+      "A": [
+        "flower"
+      ],
+      "B": [
+        "head"
+      ]
+    },
+    {
+      "cH": 0.02,
+      "cF": 0.1,
+      "A": [
+        "flower"
+      ],
+      "B": [
+        "head"
+      ]
+    },
+    {
+      "cH": 0.02,
+      "cF": 0.15,
+      "A": [
+        "flower"
+      ],
+      "B": [
+        "head"
+      ]
+    },
+    {
+      "cH": 0.02,
+      "cF": 0.2,
+      "A": [
+        "flower"
+      ],
+      "B": [
+        "head"
+      ]
+    },
+    {
+      "cH": 0.05,
+      "cF": 0,
+      "A": [
+        "flower"
+      ],
+      "B": [
+        "flower"
+      ]
+    },
+    {
+      "cH": 0.05,
+      "cF": 0.025,
+      "A": [
+        "flower"
+      ],
+      "B": [
+        "head"
+      ]
+    },
+    {
+      "cH": 0.05,
+      "cF": 0.05,
+      "A": [
+        "flower"
+      ],
+      "B": [
+        "head"
+      ]
+    },
+    {
+      "cH": 0.05,
+      "cF": 0.075,
+      "A": [
+        "flower"
+      ],
+      "B": [
+        "head"
+      ]
+    },
+    {
+      "cH": 0.05,
+      "cF": 0.1,
+      "A": [
+        "flower"
+      ],
+      "B": [
+        "head"
+      ]
+    },
+    {
+      "cH": 0.05,
+      "cF": 0.15,
+      "A": [
+        "flower"
+      ],
+      "B": [
+        "head"
+      ]
+    },
+    {
+      "cH": 0.05,
+      "cF": 0.2,
+      "A": [
+        "flower"
+      ],
+      "B": [
+        "head"
+      ]
+    },
+    {
+      "cH": 0.1,
+      "cF": 0,
+      "A": [
+        "flower"
+      ],
+      "B": [
+        "flower"
+      ]
+    },
+    {
+      "cH": 0.1,
+      "cF": 0.025,
+      "A": [
+        "flower"
+      ],
+      "B": [
+        "head"
+      ]
+    },
+    {
+      "cH": 0.1,
+      "cF": 0.05,
+      "A": [
+        "flower"
+      ],
+      "B": [
+        "head"
+      ]
+    },
+    {
+      "cH": 0.1,
+      "cF": 0.075,
+      "A": [
+        "flower"
+      ],
+      "B": [
+        "head"
+      ]
+    },
+    {
+      "cH": 0.1,
+      "cF": 0.1,
+      "A": [
+        "flower"
+      ],
+      "B": [
+        "head"
+      ]
+    },
+    {
+      "cH": 0.1,
+      "cF": 0.15,
+      "A": [
+        "flower"
+      ],
+      "B": [
+        "head"
+      ]
+    },
+    {
+      "cH": 0.1,
+      "cF": 0.2,
+      "A": [
+        "flower"
+      ],
+      "B": [
+        "head"
+      ]
+    },
+    {
+      "cH": 0.15,
+      "cF": 0,
+      "A": [
+        "flower"
+      ],
+      "B": [
+        "flower"
+      ]
+    },
+    {
+      "cH": 0.15,
+      "cF": 0.025,
+      "A": [
+        "flower"
+      ],
+      "B": [
+        "head"
+      ]
+    },
+    {
+      "cH": 0.15,
+      "cF": 0.05,
+      "A": [
+        "flower"
+      ],
+      "B": [
+        "head"
+      ]
+    },
+    {
+      "cH": 0.15,
+      "cF": 0.075,
+      "A": [
+        "flower"
+      ],
+      "B": [
+        "head"
+      ]
+    },
+    {
+      "cH": 0.15,
+      "cF": 0.1,
+      "A": [
+        "flower"
+      ],
+      "B": [
+        "head"
+      ]
+    },
+    {
+      "cH": 0.15,
+      "cF": 0.15,
+      "A": [
+        "flower"
+      ],
+      "B": [
+        "head"
+      ]
+    },
+    {
+      "cH": 0.15,
+      "cF": 0.2,
+      "A": [
+        "plant"
+      ],
+      "B": [
+        "head"
+      ]
+    },
+    {
+      "cH": 0.2,
+      "cF": 0,
+      "A": [
+        "flower"
+      ],
+      "B": [
+        "flower"
+      ]
+    },
+    {
+      "cH": 0.2,
+      "cF": 0.025,
+      "A": [
+        "flower"
+      ],
+      "B": [
+        "head"
+      ]
+    },
+    {
+      "cH": 0.2,
+      "cF": 0.05,
+      "A": [
+        "flower"
+      ],
+      "B": [
+        "head"
+      ]
+    },
+    {
+      "cH": 0.2,
+      "cF": 0.075,
+      "A": [
+        "flower"
+      ],
+      "B": [
+        "head"
+      ]
+    },
+    {
+      "cH": 0.2,
+      "cF": 0.1,
+      "A": [
+        "flower"
+      ],
+      "B": [
+        "head"
+      ]
+    },
+    {
+      "cH": 0.2,
+      "cF": 0.15,
+      "A": [
+        "plant"
+      ],
+      "B": [
+        "head"
+      ]
+    },
+    {
+      "cH": 0.2,
+      "cF": 0.2,
+      "A": [
+        "plant"
+      ],
+      "B": [
+        "head"
+      ]
+    }
+  ],
+  "scope": "Nested binary opportunity signs, fixed marginal reproductive values 1±b; perfect-information choice at plant, head, or flower scale; equal floral costs apart from hypothetical flexibility costs cH and cF; all flowers single-sex choices, no bisexual allocation, no frequency dependence or inheritance, no actual sex-system ESS, no empirically estimated correlation."
+}
