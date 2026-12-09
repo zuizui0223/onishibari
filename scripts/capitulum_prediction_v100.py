@@ -128,7 +128,7 @@ def select_col(d,candidates,role):
     a=[c for c in d.columns if norm(c) in candidates]
     if len(a)!=1:raise RuntimeError("column gate "+role+" "+str(a))
     return a[0]
-def helicrysum():
+def helichrysum():
     f=fetch(19231994,HEL)
     code=f["Analysis.R"].decode("utf-8-sig",errors="replace")
     # Only author code and published dictionary, no raw plant records.
