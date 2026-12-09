@@ -1,0 +1,1697 @@
+{
+  "run": 48281010965,
+  "panels": {
+    "primary_all_flora_taxa": {
+      "composition": {
+        "rows": 2080,
+        "counts": {
+          "GD": 135,
+          "GM": 95,
+          "AM": 29
+        },
+        "female_fraction_within_flower_division": 0.7661290322580645,
+        "female_specialists_individual_fraction": 0.5869565217391305,
+        "genus_counts_by_state": {
+          "AM": 8,
+          "GD": 27,
+          "GM": 11
+        },
+        "family_counts_by_state": {
+          "AM": 4,
+          "GD": 24,
+          "GM": 5
+        },
+        "top_families_by_state": {
+          "AM": {
+            "cyperaceae": 18,
+            "poaceae": 9,
+            "myrtaceae": 1,
+            "urticaceae": 1
+          },
+          "GD": {
+            "thymelaeceae": 33,
+            "plantaginaceae": 30,
+            "apiaceae": 13,
+            "pittosporaceae": 12,
+            "ericaceae": 8,
+            "poaceae": 6
+          },
+          "GM": {
+            "asteraceae": 85,
+            "amaranthaceae": 4,
+            "centrolepidaceae": 3,
+            "gentianaceae": 2,
+            "poaceae": 1
+          }
+        },
+        "female_fraction_flower_equal_genus": 0.5789473684210527,
+        "female_hierarchy_both_genus": {
+          "n": 1,
+          "rows": 3,
+          "counts": {
+            "gentianella": {
+              "GD": 1,
+              "GM": 2
+            }
+          }
+        },
+        "female_fraction_flower_equal_family": 0.5125,
+        "female_hierarchy_both_family": {
+          "n": 4,
+          "rows": 103,
+          "counts": {
+            "amaranthaceae": {
+              "GD": 1,
+              "GM": 4
+            },
+            "asteraceae": {
+              "GD": 3,
+              "GM": 85
+            },
+            "gentianaceae": {
+              "GD": 1,
+              "GM": 2
+            },
+            "poaceae": {
+              "GD": 6,
+              "GM": 1
+            }
+          }
+        }
+      },
+      "tests": {
+        "female_only_GD_vs_GM": {
+          "wood": {
+            "complete_rows": 230,
+            "raw_trait_fractions": {
+              "GD": 0.7555555555555555,
+              "GM": 0.29473684210526313
+            },
+            "genus": {
+              "status": "coverage_gate",
+              "complete_species": 230,
+              "informative_blocks": 0
+            },
+            "family": {
+              "status": "coverage_gate",
+              "complete_species": 230,
+              "informative_blocks": 1
+            }
+          },
+          "pollination": {
+            "complete_rows": 230,
+            "raw_trait_fractions": {
+              "GD": 0.9481481481481482,
+              "GM": 0.9157894736842105
+            },
+            "genus": {
+              "status": "coverage_gate",
+              "complete_species": 230,
+              "informative_blocks": 0
+            },
+            "family": {
+              "status": "coverage_gate",
+              "complete_species": 230,
+              "informative_blocks": 0
+            }
+          },
+          "annual": {
+            "complete_rows": 230,
+            "raw_trait_fractions": {
+              "GD": 0,
+              "GM": 0.23157894736842105
+            },
+            "genus": {
+              "status": "coverage_gate",
+              "complete_species": 230,
+              "informative_blocks": 0
+            },
+            "family": {
+              "status": "coverage_gate",
+              "complete_species": 230,
+              "informative_blocks": 2
+            }
+          },
+          "fleshy": {
+            "complete_rows": 0,
+            "raw_trait_fractions": {},
+            "genus": {
+              "status": "coverage_gate",
+              "complete_species": 0,
+              "informative_blocks": 0
+            },
+            "family": {
+              "status": "coverage_gate",
+              "complete_species": 0,
+              "informative_blocks": 0
+            }
+          },
+          "height": {
+            "genus": {
+              "informative_blocks": 0,
+              "complete_rows": 131,
+              "mean_log_ratio": null,
+              "status": "coverage_gate"
+            },
+            "family": {
+              "informative_blocks": 0,
+              "complete_rows": 131,
+              "mean_log_ratio": null,
+              "status": "coverage_gate"
+            }
+          },
+          "flower_size": {
+            "genus": {
+              "informative_blocks": 1,
+              "complete_rows": 127,
+              "mean_log_ratio": 0.43801126194167583,
+              "status": "coverage_gate"
+            },
+            "family": {
+              "informative_blocks": 1,
+              "complete_rows": 127,
+              "mean_log_ratio": 0.43801126194167583,
+              "status": "coverage_gate"
+            }
+          }
+        },
+        "pure_D_vs_M": {
+          "wood": {
+            "complete_rows": 442,
+            "raw_trait_fractions": {
+              "D": 0.6125461254612546,
+              "M": 0.07017543859649122
+            },
+            "genus": {
+              "status": "coverage_gate",
+              "complete_species": 442,
+              "informative_blocks": 2
+            },
+            "family": {
+              "status": "coverage_gate",
+              "complete_species": 442,
+              "informative_blocks": 3
+            }
+          },
+          "pollination": {
+            "complete_rows": 442,
+            "raw_trait_fractions": {
+              "D": 0.7011070110701108,
+              "M": 0.17543859649122806
+            },
+            "genus": {
+              "status": "coverage_gate",
+              "complete_species": 442,
+              "informative_blocks": 0
+            },
+            "family": {
+              "status": "coverage_gate",
+              "complete_species": 442,
+              "informative_blocks": 1
+            }
+          },
+          "annual": {
+            "complete_rows": 442,
+            "raw_trait_fractions": {
+              "D": 0,
+              "M": 0.05263157894736842
+            },
+            "genus": {
+              "status": "coverage_gate",
+              "complete_species": 442,
+              "informative_blocks": 4
+            },
+            "family": {
+              "status": "exploratory",
+              "complete_species": 442,
+              "informative_species": 48,
+              "informative_blocks": 5,
+              "individual_count": 271,
+              "flower_count": 171,
+              "trait_positive": "annual",
+              "OR_individual_vs_flower": null,
+              "conditional_block_bootstrap_95": null,
+              "bootstrap_defined": 0,
+              "conditional_permutation_p_two_sided": 0.059,
+              "scope": "within block association conditional on trait and hierarchy margins; not phylogenetic regression or causal effect. Informative blocks only; genus/family bootstrap conditional on sampled species."
+            }
+          },
+          "fleshy": {
+            "complete_rows": 0,
+            "raw_trait_fractions": {},
+            "genus": {
+              "status": "coverage_gate",
+              "complete_species": 0,
+              "informative_blocks": 0
+            },
+            "family": {
+              "status": "coverage_gate",
+              "complete_species": 0,
+              "informative_blocks": 0
+            }
+          },
+          "height": {
+            "genus": {
+              "informative_blocks": 0,
+              "complete_rows": 179,
+              "mean_log_ratio": null,
+              "status": "coverage_gate"
+            },
+            "family": {
+              "informative_blocks": 3,
+              "complete_rows": 179,
+              "mean_log_ratio": 0.8035723120606537,
+              "status": "coverage_gate"
+            }
+          },
+          "flower_size": {
+            "genus": {
+              "informative_blocks": 1,
+              "complete_rows": 197,
+              "mean_log_ratio": 0,
+              "status": "coverage_gate"
+            },
+            "family": {
+              "informative_blocks": 4,
+              "complete_rows": 197,
+              "mean_log_ratio": -0.6339159414395563,
+              "status": "coverage_gate"
+            }
+          }
+        },
+        "flower_specialist_GM_vs_AM": {
+          "wood": {
+            "complete_rows": 124,
+            "raw_trait_fractions": {
+              "AM": 0.034482758620689655,
+              "GM": 0.29473684210526313
+            },
+            "genus": {
+              "status": "coverage_gate",
+              "complete_species": 124,
+              "informative_blocks": 0
+            },
+            "family": {
+              "status": "coverage_gate",
+              "complete_species": 124,
+              "informative_blocks": 0
+            }
+          },
+          "pollination": {
+            "complete_rows": 124,
+            "raw_trait_fractions": {
+              "AM": 0.034482758620689655,
+              "GM": 0.9157894736842105
+            },
+            "genus": {
+              "status": "coverage_gate",
+              "complete_species": 124,
+              "informative_blocks": 0
+            },
+            "family": {
+              "status": "coverage_gate",
+              "complete_species": 124,
+              "informative_blocks": 0
+            }
+          },
+          "annual": {
+            "complete_rows": 124,
+            "raw_trait_fractions": {
+              "AM": 0.034482758620689655,
+              "GM": 0.23157894736842105
+            },
+            "genus": {
+              "status": "coverage_gate",
+              "complete_species": 124,
+              "informative_blocks": 0
+            },
+            "family": {
+              "status": "coverage_gate",
+              "complete_species": 124,
+              "informative_blocks": 1
+            }
+          },
+          "fleshy": {
+            "complete_rows": 0,
+            "raw_trait_fractions": {},
+            "genus": {
+              "status": "coverage_gate",
+              "complete_species": 0,
+              "informative_blocks": 0
+            },
+            "family": {
+              "status": "coverage_gate",
+              "complete_species": 0,
+              "informative_blocks": 0
+            }
+          },
+          "height": {
+            "genus": {
+              "informative_blocks": 0,
+              "complete_rows": 29,
+              "mean_log_ratio": null,
+              "status": "coverage_gate"
+            },
+            "family": {
+              "informative_blocks": 0,
+              "complete_rows": 29,
+              "mean_log_ratio": null,
+              "status": "coverage_gate"
+            }
+          },
+          "flower_size": {
+            "genus": {
+              "informative_blocks": 0,
+              "complete_rows": 3,
+              "mean_log_ratio": null,
+              "status": "coverage_gate"
+            },
+            "family": {
+              "informative_blocks": 0,
+              "complete_rows": 3,
+              "mean_log_ratio": null,
+              "status": "coverage_gate"
+            }
+          }
+        }
+      },
+      "architecture_family_sensitivity": {
+        "asteraceae": {
+          "rows": 1783,
+          "counts": {
+            "GD": 132,
+            "GM": 10,
+            "AM": 29
+          },
+          "female_fraction_within_flower_division": 0.2564102564102564,
+          "female_specialists_individual_fraction": 0.9295774647887324,
+          "genus_counts_by_state": {
+            "AM": 8,
+            "GD": 26,
+            "GM": 5
+          },
+          "family_counts_by_state": {
+            "AM": 4,
+            "GD": 23,
+            "GM": 4
+          },
+          "top_families_by_state": {
+            "AM": {
+              "cyperaceae": 18,
+              "poaceae": 9,
+              "myrtaceae": 1,
+              "urticaceae": 1
+            },
+            "GD": {
+              "thymelaeceae": 33,
+              "plantaginaceae": 30,
+              "apiaceae": 13,
+              "pittosporaceae": 12,
+              "ericaceae": 8,
+              "poaceae": 6
+            },
+            "GM": {
+              "amaranthaceae": 4,
+              "centrolepidaceae": 3,
+              "gentianaceae": 2,
+              "poaceae": 1
+            }
+          },
+          "female_fraction_flower_equal_genus": 0.38461538461538464,
+          "female_hierarchy_both_genus": {
+            "n": 1,
+            "rows": 3,
+            "counts": {
+              "gentianella": {
+                "GD": 1,
+                "GM": 2
+              }
+            }
+          },
+          "female_fraction_flower_equal_family": 0.4428571428571429,
+          "female_hierarchy_both_family": {
+            "n": 3,
+            "rows": 15,
+            "counts": {
+              "amaranthaceae": {
+                "GD": 1,
+                "GM": 4
+              },
+              "gentianaceae": {
+                "GD": 1,
+                "GM": 2
+              },
+              "poaceae": {
+                "GD": 6,
+                "GM": 1
+              }
+            }
+          }
+        },
+        "cyperaceae": {
+          "rows": 1904,
+          "counts": {
+            "GD": 135,
+            "GM": 95,
+            "AM": 11
+          },
+          "female_fraction_within_flower_division": 0.8962264150943396,
+          "female_specialists_individual_fraction": 0.5869565217391305,
+          "genus_counts_by_state": {
+            "AM": 5,
+            "GD": 27,
+            "GM": 11
+          },
+          "family_counts_by_state": {
+            "AM": 3,
+            "GD": 24,
+            "GM": 5
+          },
+          "top_families_by_state": {
+            "AM": {
+              "poaceae": 9,
+              "myrtaceae": 1,
+              "urticaceae": 1
+            },
+            "GD": {
+              "thymelaeceae": 33,
+              "plantaginaceae": 30,
+              "apiaceae": 13,
+              "pittosporaceae": 12,
+              "ericaceae": 8,
+              "poaceae": 6
+            },
+            "GM": {
+              "asteraceae": 85,
+              "amaranthaceae": 4,
+              "centrolepidaceae": 3,
+              "gentianaceae": 2,
+              "poaceae": 1
+            }
+          },
+          "female_fraction_flower_equal_genus": 0.6875,
+          "female_hierarchy_both_genus": {
+            "n": 1,
+            "rows": 3,
+            "counts": {
+              "gentianella": {
+                "GD": 1,
+                "GM": 2
+              }
+            }
+          },
+          "female_fraction_flower_equal_family": 0.5857142857142856,
+          "female_hierarchy_both_family": {
+            "n": 4,
+            "rows": 103,
+            "counts": {
+              "amaranthaceae": {
+                "GD": 1,
+                "GM": 4
+              },
+              "asteraceae": {
+                "GD": 3,
+                "GM": 85
+              },
+              "gentianaceae": {
+                "GD": 1,
+                "GM": 2
+              },
+              "poaceae": {
+                "GD": 6,
+                "GM": 1
+              }
+            }
+          }
+        },
+        "poaceae": {
+          "rows": 1886,
+          "counts": {
+            "GD": 129,
+            "GM": 94,
+            "AM": 20
+          },
+          "female_fraction_within_flower_division": 0.8245614035087719,
+          "female_specialists_individual_fraction": 0.57847533632287,
+          "genus_counts_by_state": {
+            "AM": 5,
+            "GD": 25,
+            "GM": 10
+          },
+          "family_counts_by_state": {
+            "AM": 3,
+            "GD": 23,
+            "GM": 4
+          },
+          "top_families_by_state": {
+            "AM": {
+              "cyperaceae": 18,
+              "myrtaceae": 1,
+              "urticaceae": 1
+            },
+            "GD": {
+              "thymelaeceae": 33,
+              "plantaginaceae": 30,
+              "apiaceae": 13,
+              "pittosporaceae": 12,
+              "ericaceae": 8,
+              "primulaceae": 5
+            },
+            "GM": {
+              "asteraceae": 85,
+              "amaranthaceae": 4,
+              "centrolepidaceae": 3,
+              "gentianaceae": 2
+            }
+          },
+          "female_fraction_flower_equal_genus": 0.6666666666666666,
+          "female_hierarchy_both_genus": {
+            "n": 1,
+            "rows": 3,
+            "counts": {
+              "gentianella": {
+                "GD": 1,
+                "GM": 2
+              }
+            }
+          },
+          "female_fraction_flower_equal_family": 0.5714285714285714,
+          "female_hierarchy_both_family": {
+            "n": 3,
+            "rows": 96,
+            "counts": {
+              "amaranthaceae": {
+                "GD": 1,
+                "GM": 4
+              },
+              "asteraceae": {
+                "GD": 3,
+                "GM": 85
+              },
+              "gentianaceae": {
+                "GD": 1,
+                "GM": 2
+              }
+            }
+          }
+        }
+      },
+      "exclude_asteraceae_poaceae_cyperaceae": {
+        "rows": 1413,
+        "counts": {
+          "GD": 126,
+          "GM": 9,
+          "AM": 2
+        },
+        "female_fraction_within_flower_division": 0.8181818181818182,
+        "female_specialists_individual_fraction": 0.9333333333333333,
+        "genus_counts_by_state": {
+          "AM": 2,
+          "GD": 24,
+          "GM": 4
+        },
+        "family_counts_by_state": {
+          "AM": 2,
+          "GD": 22,
+          "GM": 3
+        },
+        "top_families_by_state": {
+          "AM": {
+            "myrtaceae": 1,
+            "urticaceae": 1
+          },
+          "GD": {
+            "thymelaeceae": 33,
+            "plantaginaceae": 30,
+            "apiaceae": 13,
+            "pittosporaceae": 12,
+            "ericaceae": 8,
+            "primulaceae": 5
+          },
+          "GM": {
+            "amaranthaceae": 4,
+            "centrolepidaceae": 3,
+            "gentianaceae": 2
+          }
+        },
+        "female_fraction_flower_equal_genus": 0.6666666666666666,
+        "female_hierarchy_both_genus": {
+          "n": 1,
+          "rows": 3,
+          "counts": {
+            "gentianella": {
+              "GD": 1,
+              "GM": 2
+            }
+          }
+        },
+        "female_fraction_flower_equal_family": 0.6,
+        "female_hierarchy_both_family": {
+          "n": 2,
+          "rows": 8,
+          "counts": {
+            "amaranthaceae": {
+              "GD": 1,
+              "GM": 4
+            },
+            "gentianaceae": {
+              "GD": 1,
+              "GM": 2
+            }
+          }
+        }
+      }
+    },
+    "strict_exact_species": {
+      "composition": {
+        "rows": 2080,
+        "counts": {
+          "GD": 135,
+          "GM": 95,
+          "AM": 29
+        },
+        "female_fraction_within_flower_division": 0.7661290322580645,
+        "female_specialists_individual_fraction": 0.5869565217391305,
+        "genus_counts_by_state": {
+          "AM": 8,
+          "GD": 27,
+          "GM": 11
+        },
+        "family_counts_by_state": {
+          "AM": 4,
+          "GD": 24,
+          "GM": 5
+        },
+        "top_families_by_state": {
+          "AM": {
+            "cyperaceae": 18,
+            "poaceae": 9,
+            "myrtaceae": 1,
+            "urticaceae": 1
+          },
+          "GD": {
+            "thymelaeceae": 33,
+            "plantaginaceae": 30,
+            "apiaceae": 13,
+            "pittosporaceae": 12,
+            "ericaceae": 8,
+            "poaceae": 6
+          },
+          "GM": {
+            "asteraceae": 85,
+            "amaranthaceae": 4,
+            "centrolepidaceae": 3,
+            "gentianaceae": 2,
+            "poaceae": 1
+          }
+        },
+        "female_fraction_flower_equal_genus": 0.5789473684210527,
+        "female_hierarchy_both_genus": {
+          "n": 1,
+          "rows": 3,
+          "counts": {
+            "gentianella": {
+              "GD": 1,
+              "GM": 2
+            }
+          }
+        },
+        "female_fraction_flower_equal_family": 0.5125,
+        "female_hierarchy_both_family": {
+          "n": 4,
+          "rows": 103,
+          "counts": {
+            "amaranthaceae": {
+              "GD": 1,
+              "GM": 4
+            },
+            "asteraceae": {
+              "GD": 3,
+              "GM": 85
+            },
+            "gentianaceae": {
+              "GD": 1,
+              "GM": 2
+            },
+            "poaceae": {
+              "GD": 6,
+              "GM": 1
+            }
+          }
+        }
+      },
+      "tests": {
+        "female_only_GD_vs_GM": {
+          "wood": {
+            "complete_rows": 230,
+            "raw_trait_fractions": {
+              "GD": 0.7555555555555555,
+              "GM": 0.29473684210526313
+            },
+            "genus": {
+              "status": "coverage_gate",
+              "complete_species": 230,
+              "informative_blocks": 0
+            },
+            "family": {
+              "status": "coverage_gate",
+              "complete_species": 230,
+              "informative_blocks": 1
+            }
+          },
+          "pollination": {
+            "complete_rows": 230,
+            "raw_trait_fractions": {
+              "GD": 0.9481481481481482,
+              "GM": 0.9157894736842105
+            },
+            "genus": {
+              "status": "coverage_gate",
+              "complete_species": 230,
+              "informative_blocks": 0
+            },
+            "family": {
+              "status": "coverage_gate",
+              "complete_species": 230,
+              "informative_blocks": 0
+            }
+          },
+          "annual": {
+            "complete_rows": 230,
+            "raw_trait_fractions": {
+              "GD": 0,
+              "GM": 0.23157894736842105
+            },
+            "genus": {
+              "status": "coverage_gate",
+              "complete_species": 230,
+              "informative_blocks": 0
+            },
+            "family": {
+              "status": "coverage_gate",
+              "complete_species": 230,
+              "informative_blocks": 2
+            }
+          },
+          "fleshy": {
+            "complete_rows": 0,
+            "raw_trait_fractions": {},
+            "genus": {
+              "status": "coverage_gate",
+              "complete_species": 0,
+              "informative_blocks": 0
+            },
+            "family": {
+              "status": "coverage_gate",
+              "complete_species": 0,
+              "informative_blocks": 0
+            }
+          },
+          "height": {
+            "genus": {
+              "informative_blocks": 0,
+              "complete_rows": 131,
+              "mean_log_ratio": null,
+              "status": "coverage_gate"
+            },
+            "family": {
+              "informative_blocks": 0,
+              "complete_rows": 131,
+              "mean_log_ratio": null,
+              "status": "coverage_gate"
+            }
+          },
+          "flower_size": {
+            "genus": {
+              "informative_blocks": 1,
+              "complete_rows": 127,
+              "mean_log_ratio": 0.43801126194167583,
+              "status": "coverage_gate"
+            },
+            "family": {
+              "informative_blocks": 1,
+              "complete_rows": 127,
+              "mean_log_ratio": 0.43801126194167583,
+              "status": "coverage_gate"
+            }
+          }
+        },
+        "pure_D_vs_M": {
+          "wood": {
+            "complete_rows": 442,
+            "raw_trait_fractions": {
+              "D": 0.6125461254612546,
+              "M": 0.07017543859649122
+            },
+            "genus": {
+              "status": "coverage_gate",
+              "complete_species": 442,
+              "informative_blocks": 2
+            },
+            "family": {
+              "status": "coverage_gate",
+              "complete_species": 442,
+              "informative_blocks": 3
+            }
+          },
+          "pollination": {
+            "complete_rows": 442,
+            "raw_trait_fractions": {
+              "D": 0.7011070110701108,
+              "M": 0.17543859649122806
+            },
+            "genus": {
+              "status": "coverage_gate",
+              "complete_species": 442,
+              "informative_blocks": 0
+            },
+            "family": {
+              "status": "coverage_gate",
+              "complete_species": 442,
+              "informative_blocks": 1
+            }
+          },
+          "annual": {
+            "complete_rows": 442,
+            "raw_trait_fractions": {
+              "D": 0,
+              "M": 0.05263157894736842
+            },
+            "genus": {
+              "status": "coverage_gate",
+              "complete_species": 442,
+              "informative_blocks": 4
+            },
+            "family": {
+              "status": "exploratory",
+              "complete_species": 442,
+              "informative_species": 48,
+              "informative_blocks": 5,
+              "individual_count": 271,
+              "flower_count": 171,
+              "trait_positive": "annual",
+              "OR_individual_vs_flower": null,
+              "conditional_block_bootstrap_95": null,
+              "bootstrap_defined": 0,
+              "conditional_permutation_p_two_sided": 0.059,
+              "scope": "within block association conditional on trait and hierarchy margins; not phylogenetic regression or causal effect. Informative blocks only; genus/family bootstrap conditional on sampled species."
+            }
+          },
+          "fleshy": {
+            "complete_rows": 0,
+            "raw_trait_fractions": {},
+            "genus": {
+              "status": "coverage_gate",
+              "complete_species": 0,
+              "informative_blocks": 0
+            },
+            "family": {
+              "status": "coverage_gate",
+              "complete_species": 0,
+              "informative_blocks": 0
+            }
+          },
+          "height": {
+            "genus": {
+              "informative_blocks": 0,
+              "complete_rows": 179,
+              "mean_log_ratio": null,
+              "status": "coverage_gate"
+            },
+            "family": {
+              "informative_blocks": 3,
+              "complete_rows": 179,
+              "mean_log_ratio": 0.8035723120606537,
+              "status": "coverage_gate"
+            }
+          },
+          "flower_size": {
+            "genus": {
+              "informative_blocks": 1,
+              "complete_rows": 197,
+              "mean_log_ratio": 0,
+              "status": "coverage_gate"
+            },
+            "family": {
+              "informative_blocks": 4,
+              "complete_rows": 197,
+              "mean_log_ratio": -0.6339159414395563,
+              "status": "coverage_gate"
+            }
+          }
+        },
+        "flower_specialist_GM_vs_AM": {
+          "wood": {
+            "complete_rows": 124,
+            "raw_trait_fractions": {
+              "AM": 0.034482758620689655,
+              "GM": 0.29473684210526313
+            },
+            "genus": {
+              "status": "coverage_gate",
+              "complete_species": 124,
+              "informative_blocks": 0
+            },
+            "family": {
+              "status": "coverage_gate",
+              "complete_species": 124,
+              "informative_blocks": 0
+            }
+          },
+          "pollination": {
+            "complete_rows": 124,
+            "raw_trait_fractions": {
+              "AM": 0.034482758620689655,
+              "GM": 0.9157894736842105
+            },
+            "genus": {
+              "status": "coverage_gate",
+              "complete_species": 124,
+              "informative_blocks": 0
+            },
+            "family": {
+              "status": "coverage_gate",
+              "complete_species": 124,
+              "informative_blocks": 0
+            }
+          },
+          "annual": {
+            "complete_rows": 124,
+            "raw_trait_fractions": {
+              "AM": 0.034482758620689655,
+              "GM": 0.23157894736842105
+            },
+            "genus": {
+              "status": "coverage_gate",
+              "complete_species": 124,
+              "informative_blocks": 0
+            },
+            "family": {
+              "status": "coverage_gate",
+              "complete_species": 124,
+              "informative_blocks": 1
+            }
+          },
+          "fleshy": {
+            "complete_rows": 0,
+            "raw_trait_fractions": {},
+            "genus": {
+              "status": "coverage_gate",
+              "complete_species": 0,
+              "informative_blocks": 0
+            },
+            "family": {
+              "status": "coverage_gate",
+              "complete_species": 0,
+              "informative_blocks": 0
+            }
+          },
+          "height": {
+            "genus": {
+              "informative_blocks": 0,
+              "complete_rows": 29,
+              "mean_log_ratio": null,
+              "status": "coverage_gate"
+            },
+            "family": {
+              "informative_blocks": 0,
+              "complete_rows": 29,
+              "mean_log_ratio": null,
+              "status": "coverage_gate"
+            }
+          },
+          "flower_size": {
+            "genus": {
+              "informative_blocks": 0,
+              "complete_rows": 3,
+              "mean_log_ratio": null,
+              "status": "coverage_gate"
+            },
+            "family": {
+              "informative_blocks": 0,
+              "complete_rows": 3,
+              "mean_log_ratio": null,
+              "status": "coverage_gate"
+            }
+          }
+        }
+      },
+      "architecture_family_sensitivity": {
+        "asteraceae": {
+          "rows": 1783,
+          "counts": {
+            "GD": 132,
+            "GM": 10,
+            "AM": 29
+          },
+          "female_fraction_within_flower_division": 0.2564102564102564,
+          "female_specialists_individual_fraction": 0.9295774647887324,
+          "genus_counts_by_state": {
+            "AM": 8,
+            "GD": 26,
+            "GM": 5
+          },
+          "family_counts_by_state": {
+            "AM": 4,
+            "GD": 23,
+            "GM": 4
+          },
+          "top_families_by_state": {
+            "AM": {
+              "cyperaceae": 18,
+              "poaceae": 9,
+              "myrtaceae": 1,
+              "urticaceae": 1
+            },
+            "GD": {
+              "thymelaeceae": 33,
+              "plantaginaceae": 30,
+              "apiaceae": 13,
+              "pittosporaceae": 12,
+              "ericaceae": 8,
+              "poaceae": 6
+            },
+            "GM": {
+              "amaranthaceae": 4,
+              "centrolepidaceae": 3,
+              "gentianaceae": 2,
+              "poaceae": 1
+            }
+          },
+          "female_fraction_flower_equal_genus": 0.38461538461538464,
+          "female_hierarchy_both_genus": {
+            "n": 1,
+            "rows": 3,
+            "counts": {
+              "gentianella": {
+                "GD": 1,
+                "GM": 2
+              }
+            }
+          },
+          "female_fraction_flower_equal_family": 0.4428571428571429,
+          "female_hierarchy_both_family": {
+            "n": 3,
+            "rows": 15,
+            "counts": {
+              "amaranthaceae": {
+                "GD": 1,
+                "GM": 4
+              },
+              "gentianaceae": {
+                "GD": 1,
+                "GM": 2
+              },
+              "poaceae": {
+                "GD": 6,
+                "GM": 1
+              }
+            }
+          }
+        },
+        "cyperaceae": {
+          "rows": 1904,
+          "counts": {
+            "GD": 135,
+            "GM": 95,
+            "AM": 11
+          },
+          "female_fraction_within_flower_division": 0.8962264150943396,
+          "female_specialists_individual_fraction": 0.5869565217391305,
+          "genus_counts_by_state": {
+            "AM": 5,
+            "GD": 27,
+            "GM": 11
+          },
+          "family_counts_by_state": {
+            "AM": 3,
+            "GD": 24,
+            "GM": 5
+          },
+          "top_families_by_state": {
+            "AM": {
+              "poaceae": 9,
+              "myrtaceae": 1,
+              "urticaceae": 1
+            },
+            "GD": {
+              "thymelaeceae": 33,
+              "plantaginaceae": 30,
+              "apiaceae": 13,
+              "pittosporaceae": 12,
+              "ericaceae": 8,
+              "poaceae": 6
+            },
+            "GM": {
+              "asteraceae": 85,
+              "amaranthaceae": 4,
+              "centrolepidaceae": 3,
+              "gentianaceae": 2,
+              "poaceae": 1
+            }
+          },
+          "female_fraction_flower_equal_genus": 0.6875,
+          "female_hierarchy_both_genus": {
+            "n": 1,
+            "rows": 3,
+            "counts": {
+              "gentianella": {
+                "GD": 1,
+                "GM": 2
+              }
+            }
+          },
+          "female_fraction_flower_equal_family": 0.5857142857142856,
+          "female_hierarchy_both_family": {
+            "n": 4,
+            "rows": 103,
+            "counts": {
+              "amaranthaceae": {
+                "GD": 1,
+                "GM": 4
+              },
+              "asteraceae": {
+                "GD": 3,
+                "GM": 85
+              },
+              "gentianaceae": {
+                "GD": 1,
+                "GM": 2
+              },
+              "poaceae": {
+                "GD": 6,
+                "GM": 1
+              }
+            }
+          }
+        },
+        "poaceae": {
+          "rows": 1886,
+          "counts": {
+            "GD": 129,
+            "GM": 94,
+            "AM": 20
+          },
+          "female_fraction_within_flower_division": 0.8245614035087719,
+          "female_specialists_individual_fraction": 0.57847533632287,
+          "genus_counts_by_state": {
+            "AM": 5,
+            "GD": 25,
+            "GM": 10
+          },
+          "family_counts_by_state": {
+            "AM": 3,
+            "GD": 23,
+            "GM": 4
+          },
+          "top_families_by_state": {
+            "AM": {
+              "cyperaceae": 18,
+              "myrtaceae": 1,
+              "urticaceae": 1
+            },
+            "GD": {
+              "thymelaeceae": 33,
+              "plantaginaceae": 30,
+              "apiaceae": 13,
+              "pittosporaceae": 12,
+              "ericaceae": 8,
+              "primulaceae": 5
+            },
+            "GM": {
+              "asteraceae": 85,
+              "amaranthaceae": 4,
+              "centrolepidaceae": 3,
+              "gentianaceae": 2
+            }
+          },
+          "female_fraction_flower_equal_genus": 0.6666666666666666,
+          "female_hierarchy_both_genus": {
+            "n": 1,
+            "rows": 3,
+            "counts": {
+              "gentianella": {
+                "GD": 1,
+                "GM": 2
+              }
+            }
+          },
+          "female_fraction_flower_equal_family": 0.5714285714285714,
+          "female_hierarchy_both_family": {
+            "n": 3,
+            "rows": 96,
+            "counts": {
+              "amaranthaceae": {
+                "GD": 1,
+                "GM": 4
+              },
+              "asteraceae": {
+                "GD": 3,
+                "GM": 85
+              },
+              "gentianaceae": {
+                "GD": 1,
+                "GM": 2
+              }
+            }
+          }
+        }
+      },
+      "exclude_asteraceae_poaceae_cyperaceae": {
+        "rows": 1413,
+        "counts": {
+          "GD": 126,
+          "GM": 9,
+          "AM": 2
+        },
+        "female_fraction_within_flower_division": 0.8181818181818182,
+        "female_specialists_individual_fraction": 0.9333333333333333,
+        "genus_counts_by_state": {
+          "AM": 2,
+          "GD": 24,
+          "GM": 4
+        },
+        "family_counts_by_state": {
+          "AM": 2,
+          "GD": 22,
+          "GM": 3
+        },
+        "top_families_by_state": {
+          "AM": {
+            "myrtaceae": 1,
+            "urticaceae": 1
+          },
+          "GD": {
+            "thymelaeceae": 33,
+            "plantaginaceae": 30,
+            "apiaceae": 13,
+            "pittosporaceae": 12,
+            "ericaceae": 8,
+            "primulaceae": 5
+          },
+          "GM": {
+            "amaranthaceae": 4,
+            "centrolepidaceae": 3,
+            "gentianaceae": 2
+          }
+        },
+        "female_fraction_flower_equal_genus": 0.6666666666666666,
+        "female_hierarchy_both_genus": {
+          "n": 1,
+          "rows": 3,
+          "counts": {
+            "gentianella": {
+              "GD": 1,
+              "GM": 2
+            }
+          }
+        },
+        "female_fraction_flower_equal_family": 0.6,
+        "female_hierarchy_both_family": {
+          "n": 2,
+          "rows": 8,
+          "counts": {
+            "amaranthaceae": {
+              "GD": 1,
+              "GM": 4
+            },
+            "gentianaceae": {
+              "GD": 1,
+              "GM": 2
+            }
+          }
+        }
+      }
+    }
+  },
+  "qc": {
+    "rows": 2080,
+    "gender_counts": {
+      "H": 1379,
+      "D": 271,
+      "M": 171,
+      "GD": 135,
+      "GM": 95,
+      "AM": 29
+    },
+    "coarse_consistency": 2080,
+    "exact_name_rows": 2080,
+    "duplicate_exact_name_rows": 0,
+    "n_genus": 358,
+    "n_family": 122,
+    "flags": {
+      "Dimorphic": {
+        "values": {
+          "0": 1674,
+          "1": 406
+        },
+        "by_gender": {
+          "0": {
+            "AM": 29,
+            "D": 0,
+            "GD": 0,
+            "GM": 95,
+            "H": 1379,
+            "M": 171
+          },
+          "1": {
+            "AM": 0,
+            "D": 271,
+            "GD": 135,
+            "GM": 0,
+            "H": 0,
+            "M": 0
+          }
+        }
+      },
+      "Dioecious": {
+        "values": {
+          "0": 1809,
+          "1": 271
+        },
+        "by_gender": {
+          "0": {
+            "AM": 29,
+            "D": 0,
+            "GD": 135,
+            "GM": 95,
+            "H": 1379,
+            "M": 171
+          },
+          "1": {
+            "AM": 0,
+            "D": 271,
+            "GD": 0,
+            "GM": 0,
+            "H": 0,
+            "M": 0
+          }
+        }
+      },
+      "Hermap": {
+        "values": {
+          "0": 701,
+          "1": 1379
+        },
+        "by_gender": {
+          "0": {
+            "AM": 29,
+            "D": 271,
+            "GD": 135,
+            "GM": 95,
+            "H": 0,
+            "M": 171
+          },
+          "1": {
+            "AM": 0,
+            "D": 0,
+            "GD": 0,
+            "GM": 0,
+            "H": 1379,
+            "M": 0
+          }
+        }
+      },
+      "GynoD": {
+        "values": {
+          "0": 1945,
+          "1": 135
+        },
+        "by_gender": {
+          "0": {
+            "AM": 29,
+            "D": 271,
+            "GD": 0,
+            "GM": 95,
+            "H": 1379,
+            "M": 171
+          },
+          "1": {
+            "AM": 0,
+            "D": 0,
+            "GD": 135,
+            "GM": 0,
+            "H": 0,
+            "M": 0
+          }
+        }
+      },
+      "Mono": {
+        "values": {
+          "0": 1909,
+          "1": 171
+        },
+        "by_gender": {
+          "0": {
+            "AM": 29,
+            "D": 271,
+            "GD": 135,
+            "GM": 95,
+            "H": 1379,
+            "M": 0
+          },
+          "1": {
+            "AM": 0,
+            "D": 0,
+            "GD": 0,
+            "GM": 0,
+            "H": 0,
+            "M": 171
+          }
+        }
+      },
+      "GynoM": {
+        "values": {
+          "0": 1985,
+          "1": 95
+        },
+        "by_gender": {
+          "0": {
+            "AM": 29,
+            "D": 271,
+            "GD": 135,
+            "GM": 0,
+            "H": 1379,
+            "M": 171
+          },
+          "1": {
+            "AM": 0,
+            "D": 0,
+            "GD": 0,
+            "GM": 95,
+            "H": 0,
+            "M": 0
+          }
+        }
+      },
+      "AndroM": {
+        "values": {
+          "0": 2051,
+          "1": 29
+        },
+        "by_gender": {
+          "0": {
+            "AM": 0,
+            "D": 271,
+            "GD": 135,
+            "GM": 95,
+            "H": 1379,
+            "M": 171
+          },
+          "1": {
+            "AM": 29,
+            "D": 0,
+            "GD": 0,
+            "GM": 0,
+            "H": 0,
+            "M": 0
+          }
+        }
+      },
+      "Woody": {
+        "values": {
+          "0": 1430,
+          "1": 650
+        },
+        "by_gender": {
+          "0": {
+            "AM": 28,
+            "D": 105,
+            "GD": 33,
+            "GM": 67,
+            "H": 1038,
+            "M": 159
+          },
+          "1": {
+            "AM": 1,
+            "D": 166,
+            "GD": 102,
+            "GM": 28,
+            "H": 341,
+            "M": 12
+          }
+        }
+      },
+      "Fleshy": {
+        "values": {
+          "NotFleshy": 1752,
+          "Fleshy": 328
+        },
+        "by_gender": {
+          "Fleshy": {
+            "AM": 0,
+            "D": 151,
+            "GD": 66,
+            "GM": 1,
+            "H": 102,
+            "M": 8
+          },
+          "NotFleshy": {
+            "AM": 29,
+            "D": 120,
+            "GD": 69,
+            "GM": 94,
+            "H": 1277,
+            "M": 163
+          }
+        }
+      }
+    },
+    "trait_coverage": {
+      "wood": 2080,
+      "pollination": 2080,
+      "annual": 2080,
+      "height": 661,
+      "flower_size": 1307,
+      "fleshy": 0
+    }
+  },
+  "crosswalk": {
+    "ToS_species": 8503,
+    "exact_overlap": 114,
+    "same_fine_state": 108,
+    "cross_tab": {
+      "D": {
+        "D": 55,
+        "GD": 0,
+        "GM": 0,
+        "H": 0,
+        "M": 0
+      },
+      "GD": {
+        "D": 0,
+        "GD": 7,
+        "GM": 0,
+        "H": 0,
+        "M": 0
+      },
+      "GM": {
+        "D": 0,
+        "GD": 0,
+        "GM": 1,
+        "H": 2,
+        "M": 0
+      },
+      "H": {
+        "D": 1,
+        "GD": 0,
+        "GM": 0,
+        "H": 29,
+        "M": 0
+      },
+      "M": {
+        "D": 1,
+        "GD": 0,
+        "GM": 0,
+        "H": 0,
+        "M": 16
+      },
+      "PD": {
+        "D": 0,
+        "GD": 2,
+        "GM": 0,
+        "H": 0,
+        "M": 0
+      }
+    },
+    "NZ_nonoverlap_names": 1966,
+    "NZ_nonoverlap_mixed_counts": {
+      "GD": 126,
+      "GM": 94,
+      "AM": 29
+    },
+    "new_name_composition": {
+      "rows": 1966,
+      "counts": {
+        "GD": 126,
+        "GM": 94,
+        "AM": 29
+      },
+      "female_fraction_within_flower_division": 0.7642276422764228,
+      "female_specialists_individual_fraction": 0.5727272727272728,
+      "genus_counts_by_state": {
+        "AM": 8,
+        "GD": 27,
+        "GM": 10
+      },
+      "family_counts_by_state": {
+        "AM": 4,
+        "GD": 24,
+        "GM": 4
+      },
+      "top_families_by_state": {
+        "AM": {
+          "cyperaceae": 18,
+          "poaceae": 9,
+          "myrtaceae": 1,
+          "urticaceae": 1
+        },
+        "GD": {
+          "plantaginaceae": 30,
+          "thymelaeceae": 26,
+          "apiaceae": 13,
+          "pittosporaceae": 12,
+          "ericaceae": 8,
+          "poaceae": 6
+        },
+        "GM": {
+          "asteraceae": 85,
+          "amaranthaceae": 4,
+          "centrolepidaceae": 3,
+          "gentianaceae": 2
+        }
+      },
+      "female_fraction_flower_equal_genus": 0.5555555555555556,
+      "female_hierarchy_both_genus": {
+        "n": 1,
+        "rows": 3,
+        "counts": {
+          "gentianella": {
+            "GD": 1,
+            "GM": 2
+          }
+        }
+      },
+      "female_fraction_flower_equal_family": 0.5,
+      "female_hierarchy_both_family": {
+        "n": 3,
+        "rows": 94,
+        "counts": {
+          "amaranthaceae": {
+            "GD": 1,
+            "GM": 4
+          },
+          "asteraceae": {
+            "GD": 1,
+            "GM": 85
+          },
+          "gentianaceae": {
+            "GD": 1,
+            "GM": 2
+          }
+        }
+      }
+    },
+    "scope": "exact names only, not proof of taxonomic or source independence. No merge of conflicted states; NZ has no independent AD category."
+  }
+}
